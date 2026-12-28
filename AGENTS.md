@@ -1,6 +1,6 @@
 # Project rules
 
-HyperPDF is a local PDF viewer for Linux, Windows and macOS. Its primary users are people with ADHD or autism; improve low-vision access alongside. Follow the [research](docs/research/README.md). Keep controls clear, stable and adjustable.
+WispPDF is a local PDF viewer for Linux, Windows and macOS. Its primary users are people with ADHD or autism; improve low-vision access alongside. Follow the [research](docs/research/README.md). Keep controls clear, stable and adjustable.
 
 - **Frozen collections are banned.** Use `Dictionary` or `HashSet`. The global long-running-application exception does not apply.
 - **Use HyperPresentation JSON controls and native backends.** No XAML, Avalonia, MAUI, GTK, Qt or wrapper library.
@@ -36,15 +36,15 @@ HyperPDF is a local PDF viewer for Linux, Windows and macOS. Its primary users a
 ## Layout
 
 - The PDF engine and renderers come from published NuGet packages. Make engine changes in [HyperPDFLibrary](https://github.com/glennawatson/HyperPDFLibrary).
-- `src/HyperPdf.Core`: viewer domain logic. `src/HyperPdf.Core/Pdf` uses the library's public API for the app. `HyperPdf.Engine` is deleted: general PDF work belongs in HyperPDFLibrary as public API, and so do benchmarks of library code.
-- `src/HyperPdf.ViewModels`: toolkit-free view models and services; what a head supplies comes through `IRenderHead`.
-- Windowing, render backends, platform windows, accessibility, controls, binding, page canvases and UI text come from the HyperPresentation NuGet packages. Report missing shared features in [HyperPresentation](https://github.com/glennawatson/HyperPresentation/issues) and add them there. HyperPDF may define its own controls composed from HyperPresentation's, with their dependencies passed in; each must add structure or behaviour, not just forward. Drawing, icon pipeline, accessibility machinery, canvas and platform code stay in HyperPresentation.
-- `src/HyperPdf.Desktop`: the `.ui.json` views in `Views/`, each bound to a view model by HyperPresentation's generator, and the start-up the heads share.
-- `src/HyperPdf.Head.Linux`, `.Windows`, `.MacOS`: the executables. Each references its system's `HyperPresentation.Platform.*` package, which supplies the window and render backends, and the start-up in `HyperPdf.Desktop` shows the main view.
-- `HyperPdf.Presentation`, `HyperPdf.Viewer` and `HyperPdf.Viewer.Generator` are deleted for good. Do not bring them back.
-- `src/HyperPdf.Platform.*`: operating system services (printing, audio, shell, spelling).
+- `src/WispPdf.Core`: viewer domain logic. `src/WispPdf.Core/Pdf` uses the library's public API for the app. `WispPdf.Engine` is deleted: general PDF work belongs in HyperPDFLibrary as public API, and so do benchmarks of library code.
+- `src/WispPdf.ViewModels`: toolkit-free view models and services; what a head supplies comes through `IRenderHead`.
+- Windowing, render backends, platform windows, accessibility, controls, binding, page canvases and UI text come from the HyperPresentation NuGet packages. Report missing shared features in [HyperPresentation](https://github.com/glennawatson/HyperPresentation/issues) and add them there. WispPDF may define its own controls composed from HyperPresentation's, with their dependencies passed in; each must add structure or behaviour, not just forward. Drawing, icon pipeline, accessibility machinery, canvas and platform code stay in HyperPresentation.
+- `src/WispPdf.Desktop`: the `.ui.json` views in `Views/`, each bound to a view model by HyperPresentation's generator, and the start-up the heads share.
+- `src/WispPdf.Head.Linux`, `.Windows`, `.MacOS`: the executables. Each references its system's `HyperPresentation.Platform.*` package, which supplies the window and render backends, and the start-up in `WispPdf.Desktop` shows the main view.
+- `WispPdf.Presentation`, `WispPdf.Viewer` and `WispPdf.Viewer.Generator` are deleted for good. Do not bring them back.
+- `src/WispPdf.Platform.*`: operating system services (printing, audio, shell, spelling).
 - Tests are in `src/tests`, benchmarks in `src/benchmarks`, single-file tools in `src/tools`.
-- Tests for one operating system go in its own project (`HyperPdf.Platform.Linux.Tests`, `.Windows.Tests`, `.MacOS.Tests`, `HyperPdf.ViewModels.Linux.Tests`), never behind a runtime OS check. The project sets `TestHostPlatform`, so every system builds it and only that one runs it. Tests common to several platforms live in `HyperPdf.Platform.SharedTests` and are linked with `Compile Include`.
+- Tests for one operating system go in its own project (`WispPdf.Platform.Linux.Tests`, `.Windows.Tests`, `.MacOS.Tests`, `WispPdf.ViewModels.Linux.Tests`), never behind a runtime OS check. The project sets `TestHostPlatform`, so every system builds it and only that one runs it. Tests common to several platforms live in `WispPdf.Platform.SharedTests` and are linked with `Compile Include`.
 
 ## HyperPdfLibrary
 
@@ -60,10 +60,10 @@ HyperPDF is a local PDF viewer for Linux, Windows and macOS. Its primary users a
 Always pass `-v q --nologo` (and `--no-restore` after the first build). Filter tests to the class or method being worked on until final verification. Warnings are failures. With SDK 11, use absolute paths for `--project`; runner arguments follow `--`. Never read raw `.pdf` fixtures, `.ttf.z` fonts, `verapdf-results.tsv`, `PdfARules.tsv`, `Fonts/Data/*Data.cs`, `src/licenses/notices/*` or the whole `allocations-explained.json` into context; query lines with `git grep`.
 
 ```console
-dotnet build src/HyperPdf.slnx -v q --nologo
+dotnet build src/WispPdf.slnx -v q --nologo
 # Run tests from ./src, where global.json selects the test runner.
-dotnet test --project "$PWD/tests/HyperPdf.Core.Tests/HyperPdf.Core.Tests.csproj" -f net11.0 -v q --nologo --no-restore -- --treenode-filter '/*/*/ClassName/*'
-dotnet run -c Release -f net11.0 --project src/benchmarks/HyperPdf.Benchmarks -- --filter '*Relevant*'
+dotnet test --project "$PWD/tests/WispPdf.Core.Tests/WispPdf.Core.Tests.csproj" -f net11.0 -v q --nologo --no-restore -- --treenode-filter '/*/*/ClassName/*'
+dotnet run -c Release -f net11.0 --project src/benchmarks/WispPdf.Benchmarks -- --filter '*Relevant*'
 dotnet run --file src/tools/AuditAllocations.cs -- '*Relevant*'
 ```
 

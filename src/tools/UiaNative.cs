@@ -4,7 +4,7 @@
 
 using System.Runtime.InteropServices;
 
-namespace HyperPdf.Scripts;
+namespace WispPdf.Scripts;
 
 /// <summary>The operating system calls the UI Automation test tool makes: finding a process's top-level window.</summary>
 internal static partial class UiaNative

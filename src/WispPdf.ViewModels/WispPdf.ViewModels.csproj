@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>View models, services and render hub for the WispPDF viewer, which HyperPresentation layouts bind to.</Description>
+    <RootNamespace>WispPdf.ViewModels</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Localisation\WispPdf.Localisation.csproj" />
+    <ProjectReference Include="..\WispPdf.Core\WispPdf.Core.csproj" />
+    <ProjectReference Include="..\WispPdf.Ocr\WispPdf.Ocr.csproj" />
+    <ProjectReference Include="..\WispPdf.Http\WispPdf.Http.csproj" />
+    <ProjectReference Include="..\WispPdf.Speech\WispPdf.Speech.csproj" />
+    <ProjectReference Include="..\WispPdf.Vision\WispPdf.Vision.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HyperPresentation.Controls" />
+    <PackageReference Include="ReactiveUI" />
+    <PackageReference Include="ReactiveUI.Binding" />
+    <PackageReference Include="ReactiveUI.Primitives.ObservableEvents" PrivateAssets="all" />
+    <!-- ReactiveUI's own dependency on the generators excludes analyzers, so they only run when referenced here. -->
+    <PackageReference Include="ReactiveUI.SourceGenerators" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WispPdf.ViewModels.Tests" />
+    <InternalsVisibleTo Include="WispPdf.Desktop.Tests" />
+    <InternalsVisibleTo Include="WispPdf.ViewModels.Linux.Tests" />
+    <InternalsVisibleTo Include="WispPdf.Benchmarks" />
+  </ItemGroup>
+
+  <ItemGroup Label="Reactive namespaces">
+    <Using Include="ReactiveUI" />
+    <Using Include="ReactiveUI.Primitives" />
+    <Using Include="ReactiveUI.Primitives.Concurrency" />
+    <Using Include="ReactiveUI.Primitives.Disposables" />
+    <Using Include="ReactiveUI.Primitives.Disposables.CancellingDisposable" Alias="CancellationDisposable" />
+    <Using Include="ReactiveUI.Primitives.Signals" />
+    <Using Include="WispPdf.Core.Reactive" />
+  </ItemGroup>
+
+  <ItemGroup Label="View model namespaces">
+    <Using Include="WispPdf.ViewModels.Dialogs" />
+    <Using Include="WispPdf.ViewModels.Finding" />
+    <Using Include="WispPdf.ViewModels.FormFilling" />
+    <Using Include="WispPdf.ViewModels.Help" />
+    <Using Include="WispPdf.ViewModels.Markup" />
+    <Using Include="WispPdf.ViewModels.Output" />
+    <Using Include="WispPdf.ViewModels.Preferences" />
+    <Using Include="WispPdf.ViewModels.Reading" />
+    <Using Include="WispPdf.ViewModels.Rendering" />
+    <Using Include="WispPdf.ViewModels.Security" />
+    <Using Include="WispPdf.ViewModels.Services" />
+    <Using Include="WispPdf.ViewModels.Sidebar" />
+    <Using Include="WispPdf.ViewModels.Signing" />
+    <Using Include="WispPdf.ViewModels.Viewing" />
+  </ItemGroup>
+</Project>

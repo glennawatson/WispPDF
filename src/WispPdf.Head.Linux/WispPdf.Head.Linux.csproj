@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\WispPdf.Desktop\Head.props" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <Description>WispPDF for Linux uses HyperPresentation's Wayland and X11 windows with CPU or GPU rendering.</Description>
+    <RootNamespace>WispPdf.Head.Linux</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Platform.Linux\WispPdf.Platform.Linux.csproj" />
+    <PackageReference Include="HyperPresentation.Platform.Linux" />  </ItemGroup>
+</Project>

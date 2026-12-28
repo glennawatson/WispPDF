@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Linux desktop integration (D-Bus single instance, KDE colours, recent files, file manager, CUPS and portal printing) for WispPDF.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Core\WispPdf.Core.csproj" />
+    <ProjectReference Include="..\WispPdf.Platform.Cups\WispPdf.Platform.Cups.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HyperCodecs.Platform.Linux" />
+    <PackageReference Include="Tmds.DBus.Protocol" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WispPdf.Platform.Linux.Tests" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://github.com/glennawatson/HyperPresentation/blob/main/src/HyperPresentation.Controls/Declarative/hyperpresentation-layout.schema.json",
+  "class": "WispPdf.Desktop.Views.FlattenCopyView",
+  "viewModel": "WispPdf.ViewModels.Output.FlattenCopyViewModel",
+  "interactions": [
+    { "bind": "SaveInteraction", "files": { "title": "Save the flattened copy as", "save": true, "filters": [ { "name": "PDF documents", "patterns": [ "*.pdf" ] } ] } }
+  ],
+  "root": {
+    "type": "Dialog",
+    "title": "Save a flattened copy",
+    "children": [
+      {
+        "type": "Column",
+        "children": [
+          { "type": "Label", "name": "fileName", "kind": "heading", "text": { "bind": "FileName", "mode": "oneTime" } },
+          { "type": "Label", "text": "What to draw into the pages" },
+          { "type": "ComboBox", "name": "scope", "toolTip": "Choose what becomes part of the page. Use the arrow keys to move between the choices.", "itemList": { "bind": "Scopes", "text": "Name", "selected": "SelectedScope" } },
+          { "type": "Label", "wraps": true, "maxLineChars": 72, "name": "scopeAbout", "text": { "bind": "SelectedScope.Description" } },
+          { "type": "Label", "text": "How the marks look" },
+          { "type": "ComboBox", "name": "look", "toolTip": "Choose whether the copy keeps the screen look or the print look. Use the arrow keys to move between the choices.", "itemList": { "bind": "Looks", "text": "Name", "selected": "SelectedLook" } },
+          { "type": "Label", "wraps": true, "maxLineChars": 72, "name": "lookAbout", "text": { "bind": "SelectedLook.Description" } },
+          { "type": "CheckBox", "name": "upright", "text": "Turn pages upright", "toolTip": "Save pages that are shown turned the right way up, with the turn built into the page. Links and bookmarks on turned pages may land in a different place.", "isChecked": { "bind": "TurnPagesUpright", "mode": "twoWay" } },
+          { "type": "ProgressBar", "name": "progress", "isVisible": { "bind": "IsRunning" }, "value": { "bind": "ProgressPercent", "convert": "WispPdf.Desktop.Views.PercentValues.Fraction" } },
+          { "type": "Label", "wraps": true, "maxLineChars": 72, "name": "status", "text": { "bind": "StatusText" }, "isVisible": { "bind": "StatusText", "convert": "WispPdf.Desktop.Views.TextValues.HasText" } },
+          { "type": "WispPdf.Desktop.Controls.NoticeBar", "name": "error", "kind": "error", "message": { "bind": "Error" } },
+          { "type": "WispPdf.Desktop.Controls.NoticeBar", "name": "result", "kind": "success", "message": { "bind": "ResultText" } },
+          {
+            "type": "DialogButtons",
+            "children": [
+              { "type": "Button", "name": "save", "text": "Save copy…", "isDefault": true, "clicked": { "command": "SaveCommand" } },
+              { "type": "Button", "name": "stop", "text": "Stop", "isVisible": { "bind": "IsRunning" }, "clicked": { "command": "CancelCommand" } },
+              { "type": "Button", "name": "close", "text": "Close", "clicked": { "command": "CloseCommand" }, "dialogAction": "cancel" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

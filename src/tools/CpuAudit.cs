@@ -24,9 +24,9 @@ using System.Text;
 using Microsoft.Diagnostics.Tracing;
 using Microsoft.Diagnostics.Tracing.Etlx;
 
-return HyperPdf.Scripts.CpuAudit.Run(args);
+return WispPdf.Scripts.CpuAudit.Run(args);
 
-namespace HyperPdf.Scripts
+namespace WispPdf.Scripts
 {
     /// <summary>
     /// Attributes the CPU samples taken while BenchmarkDotNet runs its measured iterations to the methods on their
@@ -44,16 +44,16 @@ namespace HyperPdf.Scripts
         private const int Usage = 2;
 
         /// <summary>The namespace prefix of the code under audit.</summary>
-        private const string LibraryPrefix = "HyperPdf.";
+        private const string LibraryPrefix = "WispPdf.";
 
         /// <summary>The namespace prefix of the managed PDF engine and its drawing backend.</summary>
-        private const string HyperPdfPrefix = "HyperPdfLibrary.";
+        private const string WispPdfPrefix = "HyperPdfLibrary.";
 
         /// <summary>The namespace prefix of the HyperPresentation windowing and render backends.</summary>
         private const string UiPrefix = "HyperPresentation.";
 
         /// <summary>The namespace prefix of the benchmark classes.</summary>
-        private const string BenchmarkPrefix = "HyperPdf.Benchmarks.";
+        private const string BenchmarkPrefix = "WispPdf.Benchmarks.";
 
         /// <summary>The option naming the baseline traces.</summary>
         private const string BaselineOption = "--baseline";
@@ -163,7 +163,7 @@ namespace HyperPdf.Scripts
                 return;
             }
 
-            output.WriteLine("  by source line (the innermost HyperPDF line on the stack, including the time of the calls it makes):");
+            output.WriteLine("  by source line (the innermost WispPDF line on the stack, including the time of the calls it makes):");
             List(output, benchmark.Lines);
         }
 
@@ -247,7 +247,7 @@ namespace HyperPdf.Scripts
         }
 
         /// <summary>
-        /// Lists HyperPDF methods that grew out of proportion in every pair: more than the leeway beyond the
+        /// Lists WispPDF methods that grew out of proportion in every pair: more than the leeway beyond the
         /// benchmark's own change, so a machine that ran slower does not make every method look worse. Runtime methods
         /// are left out: the JIT inlines them differently from build to build, which moves their samples between frames.
         /// </summary>
@@ -321,11 +321,11 @@ namespace HyperPdf.Scripts
             return (false, true);
         }
 
-        /// <summary>Gets whether a method is HyperPDF code under audit, not a benchmark or the runtime.</summary>
+        /// <summary>Gets whether a method is WispPDF code under audit, not a benchmark or the runtime.</summary>
         /// <param name="name">The method.</param>
         /// <returns><see langword="true"/> for library code.</returns>
         private static bool IsLibrary(string name) =>
-            name.StartsWith(HyperPdfPrefix, StringComparison.Ordinal)
+            name.StartsWith(WispPdfPrefix, StringComparison.Ordinal)
             || name.StartsWith(UiPrefix, StringComparison.Ordinal)
             || (name.StartsWith(LibraryPrefix, StringComparison.Ordinal) && !name.StartsWith(BenchmarkPrefix, StringComparison.Ordinal));
 
@@ -446,7 +446,7 @@ namespace HyperPdf.Scripts
             /// <summary>Gets the samples each method was the sampled frame for.</summary>
             internal Dictionary<string, long> Self { get; } = [];
 
-            /// <summary>Gets the samples each source line was the innermost HyperPDF line for.</summary>
+            /// <summary>Gets the samples each source line was the innermost WispPDF line for.</summary>
             internal Dictionary<string, long> Lines { get; } = [];
 
             /// <summary>Reads one event.</summary>
@@ -465,14 +465,14 @@ namespace HyperPdf.Scripts
                 }
             }
 
-            /// <summary>Gets whether a frame is HyperPDF or HyperPresentation code, benchmarks included, whose source line a sample is counted against.</summary>
+            /// <summary>Gets whether a frame is WispPDF or HyperPresentation code, benchmarks included, whose source line a sample is counted against.</summary>
             /// <param name="name">The method.</param>
-            /// <returns><see langword="true"/> for HyperPDF or HyperPresentation code.</returns>
+            /// <returns><see langword="true"/> for WispPDF or HyperPresentation code.</returns>
             private static bool IsSourceLineFrame(string name) =>
-                name.StartsWith("HyperPdf", StringComparison.Ordinal) || name.StartsWith(UiPrefix, StringComparison.Ordinal);
+                name.StartsWith("WispPdf", StringComparison.Ordinal) || name.StartsWith(UiPrefix, StringComparison.Ordinal);
 
-            /// <summary>Counts a sample for the source line of the innermost HyperPDF frame, when the build's PDB files are available.</summary>
-            /// <param name="library">The innermost HyperPDF frame, or <see langword="null"/> when there is none.</param>
+            /// <summary>Counts a sample for the source line of the innermost WispPDF frame, when the build's PDB files are available.</summary>
+            /// <param name="library">The innermost WispPDF frame, or <see langword="null"/> when there is none.</param>
             private void CountLine(TraceCodeAddress? library)
             {
                 if (library is null || _sourceLines?.Find(library) is not { } line)

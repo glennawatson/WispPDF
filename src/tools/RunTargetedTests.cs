@@ -7,7 +7,7 @@
 // See the LICENSE file in the project root for full license information.
 
 using System.Diagnostics;
-using HyperPdf.Scripts;
+using WispPdf.Scripts;
 
 const int usageError = 2;
 

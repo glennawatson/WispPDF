@@ -1,0 +1,34 @@
+// Copyright (c) Glenn Watson and Contributors. All rights reserved.
+// Glenn Watson and Contributors licenses this file to you under the MIT license.
+// See the LICENSE file in the project root for full license information.
+
+using HyperPdfLibrary.Document;
+namespace WispPdf.Engine;
+
+/// <summary>Performs WispPdfAnnotationOptimization annotation operations.</summary>
+internal static class WispPdfAnnotationOptimization
+{
+    /// <summary>Takes a snapshot of the document with its unsaved edits, leaving out annotations removed but kept.</summary>
+    /// <param name="annotationState">The annotation state.</param>
+    /// <returns>The snapshot, or <see langword="null"/> when the document is closed.</returns>
+    internal static PdfDocument? OpenSnapshot(WispPdfAnnotations annotationState)
+    {
+        lock (annotationState.Gate)
+        {
+            if (annotationState.Document.IsDisposed)
+            {
+                return null;
+            }
+
+            var hidden = WispPdfAnnotationSaving.HideRemoved(annotationState);
+            try
+            {
+                return PdfDocumentOptimizing.OpenWorkingCopy(annotationState.Document);
+            }
+            finally
+            {
+                WispPdfAnnotationSaving.Restore(annotationState, hidden);
+            }
+        }
+    }
+}

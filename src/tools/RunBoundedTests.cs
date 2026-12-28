@@ -7,7 +7,7 @@
 // See the LICENSE file in the project root for full license information.
 
 using System.Globalization;
-using HyperPdf.Scripts;
+using WispPdf.Scripts;
 
 const string usage = "Usage: RunBoundedTests.cs <project or solution> <net11.0 or all> <results> <test timeout, e.g. 25m> <process timeout, e.g. 00:28:00>."
     + " Build the target first. Solution diagnostics stay in the test hosts' default TestResults directories.";

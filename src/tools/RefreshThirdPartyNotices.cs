@@ -8,7 +8,7 @@
 // Glenn Watson and Contributors licenses this file to you under the MIT license.
 // See the LICENSE file in the project root for full license information.
 
-using HyperPdf.Scripts;
+using WispPdf.Scripts;
 
 // Rebuilds the viewer's notices from the restored NuGet graph. With --push, a changed result is committed to a branch
 // and sent as an auto-merging pull request using the repository's GitHub App.
@@ -16,7 +16,7 @@ using HyperPdf.Scripts;
 const int TimeoutMinutes = 20;
 
 // The three heads share one notices file, so its packages are the union of what each head restores. The Linux head names the data components.
-string[] appProjects = ["src/HyperPdf.Head.Linux/HyperPdf.Head.Linux.csproj", "src/HyperPdf.Head.Windows/HyperPdf.Head.Windows.csproj", "src/HyperPdf.Head.MacOS/HyperPdf.Head.MacOS.csproj"];
+string[] appProjects = ["src/WispPdf.Head.Linux/WispPdf.Head.Linux.csproj", "src/WispPdf.Head.Windows/WispPdf.Head.Windows.csproj", "src/WispPdf.Head.MacOS/WispPdf.Head.MacOS.csproj"];
 
 const string CommitMessage = "chore(deps): refresh third-party notices";
 
@@ -33,7 +33,7 @@ const string PullRequestBody = """
     None.
     """;
 
-const string ViewerNotices = "src/licenses/notices/HyperPdf.md";
+const string ViewerNotices = "src/licenses/notices/WispPdf.md";
 
 const string RepositoryNotices = "LICENSE_THIRDPARTY";
 
@@ -41,7 +41,7 @@ var root = ScriptProcess.Root();
 
 var push = args.Contains("--push");
 
-var scratch = Path.Combine(Path.GetTempPath(), $"hyperpdf-notices-{Environment.ProcessId}");
+var scratch = Path.Combine(Path.GetTempPath(), $"wisppdf-notices-{Environment.ProcessId}");
 
 using var cancellation = new CancellationTokenSource(TimeSpan.FromMinutes(TimeoutMinutes));
 
@@ -89,7 +89,7 @@ async Task<int> GenerateAsync(string[] projects)
         "--out", Path.Combine(root, ViewerNotices),
         "--licences", Path.Combine(root, "src", "licenses"),
         "--project-licence", Path.Combine(root, "LICENSE"),
-        "--project-name", "HyperPDF",
+        "--project-name", "WispPDF",
     };
     foreach (var assetsFile in assets)
     {

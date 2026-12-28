@@ -3,7 +3,7 @@
 // See the LICENSE file in the project root for full license information.
 
 using System.Diagnostics;
-namespace HyperPdf.Scripts;
+namespace WispPdf.Scripts;
 
 /// <summary>
 /// A headless stand-in for a screen reader such as Orca. It watches the accessibility bus for focus announcements, moves focus to every element that can take it, as a reader or

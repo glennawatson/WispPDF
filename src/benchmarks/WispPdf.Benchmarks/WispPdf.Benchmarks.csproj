@@ -1,0 +1,73 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <Description>Allocation and throughput benchmarks for WispPDF.</Description>
+    <UsesRecognitionData>true</UsesRecognitionData>
+  </PropertyGroup>
+
+  <!-- The layout benchmarks use the page measurement cache and the layout reuse when Core has them, so one definition measures the baseline too. -->
+  <PropertyGroup Condition="Exists('$(MSBuildThisFileDirectory)..\..\WispPdf.Core\Layout\PageFitExtentsCache.cs')">
+    <DefineConstants>$(DefineConstants);WISPPDF_FIT_EXTENTS_CACHE</DefineConstants>
+  </PropertyGroup>
+
+  <!-- Newer refs keep the view models and the toolkit-free Skia tiles in their own projects; a baseline ref keeps them in the app, so the sources are linked from there. -->
+  <PropertyGroup Condition="Exists('$(MSBuildThisFileDirectory)..\..\WispPdf.ViewModels\WispPdf.ViewModels.csproj')">
+    <DefineConstants>$(DefineConstants);WISPPDF_VIEWMODELS_PROJECT</DefineConstants>
+    <ViewModelsProject>true</ViewModelsProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\tools\ToolPath.cs" Link="ToolPath.cs" />
+    <ProjectReference Include="..\..\WispPdf.Core\WispPdf.Core.csproj" />
+    <PackageReference Include="HyperPresentation.Windowing" />
+    <PackageReference Include="HyperPresentation.Rendering.Cpu" />
+    <PackageReference Include="HyperPresentation.Rendering.Vulkan" />
+    <PackageReference Include="HyperPresentation.Rendering.Direct3D" />
+    <PackageReference Include="HyperPresentation.Rendering.Direct3D12" />
+    <ProjectReference Include="..\..\WispPdf.Localisation\WispPdf.Localisation.csproj" />
+    <ProjectReference Include="..\..\WispPdf.Desktop\WispPdf.Desktop.csproj" />
+    <ProjectReference Include="..\..\WispPdf.Platform.Cups\WispPdf.Platform.Cups.csproj" />
+    <ProjectReference Include="..\..\WispPdf.Platform.Linux\WispPdf.Platform.Linux.csproj" />
+    <PackageReference Include="HyperPdfLibrary" />
+    <PackageReference Include="HyperPdfLibrary.Render.Managed" />
+    <PackageReference Include="HyperPdfLibrary.Render.Skia" />
+    <ProjectReference Include="..\..\WispPdf.Ocr\WispPdf.Ocr.csproj" />
+    <ProjectReference Include="..\..\WispPdf.Speech\WispPdf.Speech.csproj" />
+    <ProjectReference Include="..\..\WispPdf.Http\WispPdf.Http.csproj" />
+    <ProjectReference Include="..\..\tests\WispPdf.TestAssets\WispPdf.TestAssets.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="!$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)..\..\tests\WispPdf.TestAssets\TestPdf.cs').Contains('CreateTextFilled'))">
+    <Compile Remove="SelectionRectsBenchmarks.cs" />
+  </ItemGroup>
+
+  <!-- Newer refs have the view models, so their sources are referenced and not linked. -->
+  <ItemGroup Condition="'$(ViewModelsProject)' == 'true'">
+
+    <!-- The view model tests' services with a fake render head, so a benchmark can open a document in a tab without a window. -->
+    <Compile Include="..\..\tests\WispPdf.ViewModels.Tests\TestServices.cs" Link="ViewModelSupport\TestServices.cs" />
+    <Compile Include="..\..\tests\WispPdf.ViewModels.Tests\TestHeads.cs" Link="ViewModelSupport\TestHeads.cs" />
+    <Compile Include="..\..\tests\WispPdf.ViewModels.Tests\TestWait.cs" Link="ViewModelSupport\TestWait.cs" />
+    <Compile Include="..\..\tests\WispPdf.ViewModels.Tests\Fake*.cs" Link="ViewModelSupport\%(Filename)%(Extension)" />
+    <Compile Include="..\..\tests\WispPdf.Core.Tests\Fakes\*.cs" Link="ViewModelSupport\Fakes\%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <!-- Lists the benchmarks for the allocation harness, so no reflection finds or calls them. -->
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Benchmarks.Generator\WispPdf.Benchmarks.Generator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BenchmarkDotNet" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="WispPdf.ViewModels.Services" />
+    <Using Include="WispPdf.ViewModels.Rendering" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverageAttribute" />
+  </ItemGroup>
+</Project>

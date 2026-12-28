@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Localisation\WispPdf.Localisation.csproj" />
+  </ItemGroup>
+  <PropertyGroup>
+    <Description>UI-agnostic document model, settings, themes and search for WispPDF.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HyperPresentation.Core" />
+    <PackageReference Include="HyperPdfLibrary" />
+    <PackageReference Include="HyperPdfLibrary.Render.Managed" />
+    <PackageReference Include="HyperCodecs.Imaging" />
+    <PackageReference Include="HyperCodecs.Managed" />
+    <PackageReference Include="HyperCodecs.Playback" />
+    <PackageReference Include="Microsoft.Extensions.Logging" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" />
+    <PackageReference Include="ReactiveUI.Primitives" />
+    <PackageReference Include="ReactiveUI.Primitives.ObservableEvents" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Pdf\ScriptFonts\*.ttf.z" LogicalName="WispPdf.Engine.ScriptFonts.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Pdf\ScriptFonts\LICENSE.txt" LogicalName="WispPdf.Engine.ScriptFonts.LICENSE.txt" />
+    <EmbeddedResource Include="Pdf\Samples\settings-sample.pdf" LogicalName="WispPdf.Engine.Samples.settings-sample.pdf" />
+    <None Include="Pdf\ScriptFonts\LICENSE.txt" Pack="true" PackagePath="ScriptFonts-LICENSE.txt" Visible="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="ReactiveUI.Primitives.Disposables.CancellingDisposable" Alias="CancellationDisposable" />
+    <InternalsVisibleTo Include="WispPdf.Core.Tests" />
+    <InternalsVisibleTo Include="WispPdf.Platform.MacOS.Tests" />
+    <InternalsVisibleTo Include="WispPdf.Benchmarks" />
+  </ItemGroup>
+</Project>

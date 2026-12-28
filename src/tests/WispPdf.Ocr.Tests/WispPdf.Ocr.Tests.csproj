@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <UsesRecognitionData>true</UsesRecognitionData>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\WispPdf.Ocr\WispPdf.Ocr.csproj" />
+    <ProjectReference Include="..\WispPdf.TestAssets\WispPdf.TestAssets.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverageAttribute" />
+  </ItemGroup>
+</Project>

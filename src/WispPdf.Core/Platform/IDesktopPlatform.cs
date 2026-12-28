@@ -1,0 +1,39 @@
+// Copyright (c) Glenn Watson and Contributors. All rights reserved.
+// Glenn Watson and Contributors licenses this file to you under the MIT license.
+// See the LICENSE file in the project root for full license information.
+
+using HyperCodecs;
+using HyperCodecs.Platform.Audio;
+
+namespace WispPdf.Core.Platform;
+
+/// <summary>
+/// Everything WispPDF asks of the desktop it runs on: its colours, file manager, recent documents and printing.
+/// KDE Plasma is the first implementation; other desktops add their own.
+/// </summary>
+public interface IDesktopPlatform
+{
+    /// <summary>Gets the desktop's name, for diagnostics.</summary>
+    string Name { get; }
+
+    /// <summary>Gets the desktop's colour scheme and font, or <see langword="null"/> when it publishes none.</summary>
+    IDesktopThemeSource? ThemeSource { get; }
+
+    /// <summary>Gets the file manager launcher.</summary>
+    IFileManagerLauncher FileManager { get; }
+
+    /// <summary>Gets the shared list of recently used documents.</summary>
+    IRecentDocumentStore RecentDocuments { get; }
+
+    /// <summary>Gets the print service.</summary>
+    IPrintService Printer { get; }
+
+    /// <summary>Creates the sound output that media and Read Aloud play through; dispose it when done.</summary>
+    /// <returns>The output, which reports whether sound can be played; platforms without a streaming output return one that never plays.</returns>
+    IStreamingAudioOutput CreateStreamingAudioOutput() => NullStreamingAudioOutput.Instance;
+
+    /// <summary>Creates the decoder of a picture track; platforms with decoders of their own override it, and the others get the managed ones.</summary>
+    /// <param name="track">The picture track.</param>
+    /// <returns>The decoder, or <see langword="null"/> when none can decode the track; dispose it when done.</returns>
+    VideoDecoder? CreateVideoDecoder(MediaTrack track) => VideoDecoders.Create(track);
+}

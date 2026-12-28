@@ -46,7 +46,7 @@ How the viewer updates depends on how you installed it.
 | Windows MSI | The viewer opens the new MSI. Windows Installer replaces the old version and may ask you to close the viewer. |
 | Windows MSIX | The viewer opens the new MSIX. App Installer updates the app and may ask you to close it. |
 | `.deb` or `.rpm` package | The viewer opens the new package in your software installer. |
-| Arch User Repository (`hyperpdf-bin`) | Your package manager updates the viewer. Update your system as you usually do. |
+| Arch User Repository (`wisppdf-bin`) | Your package manager updates the viewer. Update your system as you usually do. |
 | Zip or tar.gz | Use **See what is new** to download the new version, then use it in place of this copy. |
 
-Downloads are kept in the `hyperpdf/updates` folder of your local app data. Each new download removes the ones before it. The time of the last look and the list it fetched are kept in `hyperpdf/update-check`.
+Downloads are kept in the `wisppdf/updates` folder of your local app data. Each new download removes the ones before it. The time of the last look and the list it fetched are kept in `wisppdf/update-check`.

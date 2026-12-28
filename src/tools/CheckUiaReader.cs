@@ -20,9 +20,9 @@ using System.Diagnostics;
 using System.IO;
 using System.Windows.Automation;
 
-return await HyperPdf.Scripts.CheckUiaReader.RunAsync(args).ConfigureAwait(false);
+return await WispPdf.Scripts.CheckUiaReader.RunAsync(args).ConfigureAwait(false);
 
-namespace HyperPdf.Scripts
+namespace WispPdf.Scripts
 {
     /// <summary>Reads the viewer as a UI Automation client such as JAWS or ZoomText does, and checks that it announces every move of focus.</summary>
     internal static class CheckUiaReader
@@ -68,7 +68,7 @@ namespace HyperPdf.Scripts
             var pdf = ToolPath.ExistingFile(ToolPath.FullPath(args[1]));
             if (!pdf.Extension.Equals(".pdf", StringComparison.OrdinalIgnoreCase))
             {
-                await Console.Error.WriteLineAsync("Pass the HyperPDF executable and a PDF file.").ConfigureAwait(false);
+                await Console.Error.WriteLineAsync("Pass the WispPDF executable and a PDF file.").ConfigureAwait(false);
                 return UsageExitCode;
             }
 

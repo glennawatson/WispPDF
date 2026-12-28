@@ -8,7 +8,7 @@
 
 using System.IO.Compression;
 
-namespace HyperPdf.Scripts;
+namespace WispPdf.Scripts;
 
 /// <summary>
 /// Packs the Noto fonts the viewer draws scripts with when no installed font has them. Each <c>Noto*-Regular.ttf</c>
