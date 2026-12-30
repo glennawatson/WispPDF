@@ -8,8 +8,8 @@
 // Glenn Watson and Contributors licenses this file to you under the MIT license.
 // See the LICENSE file in the project root for full license information.
 
-using HyperPdf.Scripts;
-using ComparisonRun = HyperPdf.Scripts.CompareBenchmarks.ComparisonRun;
+using WispPdf.Scripts;
+using ComparisonRun = WispPdf.Scripts.CompareBenchmarks.ComparisonRun;
 
 const string SingleIteration = "1";
 
@@ -45,7 +45,7 @@ var filters = args[1..(leewayIndex < 0 ? args.Length : leewayIndex)];
 var output = Path.Combine(
     Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),
     ".cache",
-    "hyperpdf",
+    "wisppdf",
     "benchmark-comparisons",
     Guid.NewGuid().ToString("N"));
 
@@ -74,7 +74,7 @@ if (added != 0)
 
 try
 {
-    var relative = Path.Combine("src", "benchmarks", "HyperPdf.Benchmarks");
+    var relative = Path.Combine("src", "benchmarks", "WispPdf.Benchmarks");
     CopyBenchmarks(Path.Combine(root, relative), Path.Combine(baseline, relative));
     string[] allocation = [
         "--launchCount",
@@ -221,7 +221,7 @@ static void CopyBenchmarks(string source, string destination)
     }
 }
 
-namespace HyperPdf.Scripts
+namespace WispPdf.Scripts
 {
     /// <summary>Holds the comparison run settings.</summary>
     internal static class CompareBenchmarks

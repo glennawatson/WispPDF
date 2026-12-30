@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\WispPdf.Desktop\WispPdf.Desktop.csproj" />
+    <ProjectReference Include="..\WispPdf.TestAssets\WispPdf.TestAssets.csproj" />
+    <PackageReference Include="HyperPresentation.Rendering.Cpu" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\WispPdf.Desktop\Views\*.ui.json" LinkBase="Layouts" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\WispPdf.WindowThreadTests\*.cs" LinkBase="WindowThread" />
+    <Using Include="WispPdf.WindowThreadTests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverageAttribute" />
+    <AssemblyAttribute Include="TUnit.Core.Executors.TestExecutorAttribute">
+      <_Parameter1>typeof(WispPdf.WindowThreadTests.WindowThreadExecutor)</_Parameter1>
+      <_Parameter1_IsLiteral>true</_Parameter1_IsLiteral>
+    </AssemblyAttribute>
+  </ItemGroup>
+</Project>

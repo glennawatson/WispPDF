@@ -1,0 +1,36 @@
+{
+  "$schema": "https://github.com/glennawatson/HyperPresentation/blob/main/src/HyperPresentation.Controls/Declarative/hyperpresentation-layout.schema.json",
+  "class": "WispPdf.Desktop.Views.ValidationDataView",
+  "viewModel": "WispPdf.ViewModels.Signing.ValidationDataViewModel",
+  "interactions": [
+    { "bind": "SaveInteraction", "files": { "title": "Save the copy as", "save": true, "filters": [ { "name": "PDF documents", "patterns": [ "*.pdf" ] } ] } }
+  ],
+  "root": {
+    "type": "Dialog",
+    "title": "Keep signatures checkable",
+    "children": [
+      {
+        "type": "Column",
+        "children": [
+          { "type": "Label", "name": "fileName", "kind": "heading", "text": { "bind": "FileName", "mode": "oneTime" } },
+          { "type": "Label", "text": "What to add" },
+          { "type": "ComboBox", "name": "action", "toolTip": "Choose to add validation data or a document timestamp. Use the arrow keys to move between the choices.", "itemList": { "bind": "Actions", "text": "Name", "selected": "SelectedAction" } },
+          { "type": "Label", "wraps": true, "maxLineChars": 72, "name": "actionAbout", "text": { "bind": "SelectedAction.Description" } },
+          { "type": "CheckBox", "name": "includeVri", "text": "Give each signature its own record", "toolTip": "Also add a separate record for each signature, so a checker can find the data that belongs to it.", "isChecked": { "bind": "IncludeVri", "mode": "twoWay" } },
+          { "type": "ProgressBar", "name": "progress", "isVisible": { "bind": "IsRunning" }, "value": { "bind": "ProgressPercent", "convert": "WispPdf.Desktop.Views.PercentValues.Fraction" } },
+          { "type": "Label", "wraps": true, "maxLineChars": 72, "name": "status", "text": { "bind": "StatusText" }, "isVisible": { "bind": "StatusText", "convert": "WispPdf.Desktop.Views.TextValues.HasText" } },
+          { "type": "WispPdf.Desktop.Controls.NoticeBar", "name": "error", "kind": "error", "message": { "bind": "Error" } },
+          { "type": "WispPdf.Desktop.Controls.NoticeBar", "name": "result", "kind": "success", "message": { "bind": "ResultText" } },
+          {
+            "type": "DialogButtons",
+            "children": [
+              { "type": "Button", "name": "save", "text": "Save copy…", "isDefault": true, "clicked": { "command": "SaveCommand" } },
+              { "type": "Button", "name": "stop", "text": "Stop", "isVisible": { "bind": "IsRunning" }, "clicked": { "command": "CancelCommand" } },
+              { "type": "Button", "name": "close", "text": "Close", "clicked": { "command": "CloseCommand" }, "dialogAction": "cancel" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -17,14 +17,14 @@ jobs:
       contents: read
       actions: write
       pull-requests: write
-    uses: glennawatson/actions-common/.github/workflows/workflow-common-setup-and-build.yml@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+    uses: glennawatson/actions-common/.github/workflows/workflow-common-setup-and-build.yml@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
     secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
       SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
       SNYK_ORG_ID: ${{ secrets.SNYK_ORG_ID }}
     with:
       srcFolder: 'src'
-      solutionFile: HyperPdf.slnx
+      solutionFile: WispPdf.slnx
       minverTagPrefix: ''
       testTimeout: '45m'
       uploadCodecov: false
@@ -43,10 +43,10 @@ jobs:
         with:
           persist-credentials: false
       - name: Setup .NET
-        uses: glennawatson/actions-common/.github/actions/dotnet-environment@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+        uses: glennawatson/actions-common/.github/actions/dotnet-environment@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
         with:
           src-folder: src
-          solution-file: HyperPdf.slnx
+          solution-file: WispPdf.slnx
           stamp-version: 'false'
           dotnet-versions: 11.x
       - name: Generate notices from the published NuGet packages
@@ -54,11 +54,11 @@ jobs:
   # The shared build covers x64 Linux, x64 and ARM64 Windows, and ARM64 macOS. This runner covers Linux on ARM.
   build-arm:
     name: Build and test Linux ARM64
-    uses: glennawatson/actions-common/.github/workflows/workflow-common-build-and-test.yml@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+    uses: glennawatson/actions-common/.github/workflows/workflow-common-build-and-test.yml@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
     with:
       runner: ubuntu-24.04-arm
       srcFolder: 'src'
-      solutionFile: HyperPdf.slnx
+      solutionFile: WispPdf.slnx
       minverTagPrefix: ''
       testTimeout: '45m'
       dotnetVersions: 11.x

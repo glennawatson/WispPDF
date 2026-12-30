@@ -5,7 +5,7 @@
 using System.IO;
 using System.Runtime.CompilerServices;
 
-namespace HyperPdf.Scripts;
+namespace WispPdf.Scripts;
 
 /// <summary>Validates local paths supplied to the repository's command-line tools.</summary>
 internal static class ToolPath
@@ -66,8 +66,8 @@ internal static class ToolPath
         var fullPath = FullPath(path);
         var windows = OperatingSystem.IsWindows();
         var comparison = windows ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
-        var executable = windows ? "hyperpdf.exe" : "hyperpdf";
-        var head = windows ? "HyperPdf.Head.Windows" : "HyperPdf.Head.Linux";
+        var executable = windows ? "wisppdf.exe" : "wisppdf";
+        var head = windows ? "WispPdf.Head.Windows" : "WispPdf.Head.Linux";
         var installed = InstalledViewer(executable);
 
         if (fullPath.Equals(installed, comparison))
@@ -85,7 +85,7 @@ internal static class ToolPath
             return ExistingFile(ChildPath(checkout, relative));
         }
 
-        throw new ArgumentException("Select the HyperPDF executable from this checkout or its standard install location.", nameof(path));
+        throw new ArgumentException("Select the WispPDF executable from this checkout or its standard install location.", nameof(path));
     }
 
     /// <summary>Gets file enumeration settings that do not follow symbolic links.</summary>
@@ -169,8 +169,8 @@ internal static class ToolPath
     /// <returns>The installed executable path.</returns>
     private static string InstalledViewer(string executable) =>
         OperatingSystem.IsWindows()
-            ? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "Glenn Watson", "Hyper PDF Viewer", executable)
-            : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "lib", "hyperpdf", executable);
+            ? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "Glenn Watson", "WispPDF", executable)
+            : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "lib", "wisppdf", executable);
 
     /// <summary>Checks for parent-directory segments, including segments Windows trims before opening.</summary>
     /// <param name="path">The path as supplied.</param>

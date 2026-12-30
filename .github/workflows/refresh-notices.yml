@@ -28,10 +28,10 @@ jobs:
           ref: ${{ github.ref_name }}
           token: ${{ steps.notices-token.outputs.token }}
       - name: Setup .NET
-        uses: glennawatson/actions-common/.github/actions/dotnet-environment@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+        uses: glennawatson/actions-common/.github/actions/dotnet-environment@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
         with:
           src-folder: src
-          solution-file: HyperPdf.slnx
+          solution-file: WispPdf.slnx
           stamp-version: 'false'
           dotnet-versions: 11.x
       - name: Rebuild the notices and open an auto-merging pull request for any change

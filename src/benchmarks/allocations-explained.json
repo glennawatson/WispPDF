@@ -21,42 +21,42 @@
   },
   {
     "type": "ReactiveUI.ReactivePropertyChangedEventArgs",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.<FollowPageMarks>",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.<FollowPageMarks>",
     "reason": "Telling the page view that the marks changed, when the compiler has put RemakePageMarks or RefreshPageMarks inside its caller. The chain is the PageMarks property's change notice, the ReactiveUI.Primitives observable over it, and the generated view's binding."
   },
   {
     "type": "ReactiveUI.ReactivePropertyChangedEventArgs",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.set_SelectedThumbnail",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.set_SelectedThumbnail",
     "reason": "ReactiveUI tells its followers of a changed property with a new object for each change. The chosen thumbnail changes once for each page the reader settles on. The chain is the SelectedThumbnail property's change notice and the side panel's binding to it."
   },
   {
     "type": "ReactiveUI.ReactivePropertyChangedEventArgs",
-    "frame": "HyperPdf.ViewModels.Viewing.PagePictureListMixins+<>c__DisplayClass1_0.<FollowPagePictures>",
+    "frame": "WispPdf.ViewModels.Viewing.PagePictureListMixins+<>c__DisplayClass1_0.<FollowPagePictures>",
     "reason": "ReactiveUI tells its followers of a changed property with a new object for each change. The chosen thumbnail changes once for each page the reader settles on. The chain is the SelectedThumbnail property's change notice and the list of page pictures that follows it."
   },
   {
     "type": "ReactiveUI.ReactivePropertyChangedEventArgs",
-    "frame": "HyperPdf.ViewModels.Viewing.PageSurfaceViewModel.set_Goal",
+    "frame": "WispPdf.ViewModels.Viewing.PageSurfaceViewModel.set_Goal",
     "reason": "ReactiveUI tells its followers of a changed property with a new object for each change. The goal changes once for each jump to a place on the pages. The chain is the Goal property's change notice and the generated view's binding to the page view."
   },
   {
     "type": "HyperPresentation.Controls.Sheets.SheetSpot",
-    "frame": "HyperPdf.Desktop.Views.DocumentTabView+<>c.<Bind>",
+    "frame": "WispPdf.Desktop.Views.DocumentTabView+<>c.<Bind>",
     "reason": "The page view tells the view model where the reader is through a command, and ICommand takes its value as an object, so the place is boxed once when it settles. The chain is the page view's signal, the generated view's command binding and ReportSpotCommand. A still window makes none."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.PageReadings.",
+    "frame": "WispPdf.ViewModels.Viewing.PageReadings.",
     "reason": "Turning to another page while a screen reader runs puts the page into words: its text, a part for each block, field, link and note, and what is said after each name. They are kept for the page, so moving the text cursor makes only the small object that says where the cursor is, which the toolkit compares with the last one. Nothing is read when no screen reader runs, and never while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Help.ItemDescriptions.DescribePage",
+    "frame": "WispPdf.ViewModels.Help.ItemDescriptions.DescribePage",
     "reason": "The name of a page, such as Page 2 of 10, is written once when the page is read for a screen reader or its row is named, and kept with it."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Help.ItemDescriptions.DescribeSelection",
+    "frame": "WispPdf.ViewModels.Help.ItemDescriptions.DescribeSelection",
     "reason": "Saying which comment is picked, in the reader's language, writes one sentence. It is asked for only by a screen reader or the status text while a comment is picked, never while drawing."
   },
   {
@@ -66,17 +66,17 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.RefreshPageMarks",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.RefreshPageMarks",
     "reason": "Telling the page view that the marks changed. The chain is the PageMarks property's change notice, the ReactiveUI.Primitives observable over it, and the generated view's binding. The marks themselves are collected into two lists the tab keeps and swaps."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.RemakePageMarks",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.RemakePageMarks",
     "reason": "Telling the page view that the marks changed. The chain is the PageMarks property's change notice, the ReactiveUI.Primitives observable over it, and the generated view's binding. The marks themselves are collected into two lists the tab keeps and swaps."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.set_PageMarks",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.set_PageMarks",
     "reason": "Telling the page view that the marks changed. The chain is the PageMarks property's change notice, the ReactiveUI.Primitives observable over it, and the generated view's binding. The marks themselves are collected into two lists the tab keeps and swaps."
   },
   {
@@ -191,67 +191,67 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.EditBarView.",
+    "frame": "WispPdf.Desktop.Views.EditBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.ReadAloudBarView.",
+    "frame": "WispPdf.Desktop.Views.ReadAloudBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.AnnotateBarView.",
+    "frame": "WispPdf.Desktop.Views.AnnotateBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.TextFormatBarView.",
+    "frame": "WispPdf.Desktop.Views.TextFormatBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.FillAndSignBarView.",
+    "frame": "WispPdf.Desktop.Views.FillAndSignBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.FindBarView.",
+    "frame": "WispPdf.Desktop.Views.FindBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.RecognitionBarView.",
+    "frame": "WispPdf.Desktop.Views.RecognitionBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.MeasureBarView.",
+    "frame": "WispPdf.Desktop.Views.MeasureBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.OrganiseBarView.",
+    "frame": "WispPdf.Desktop.Views.OrganiseBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.SignatureBarView.",
+    "frame": "WispPdf.Desktop.Views.SignatureBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.AutoScrollBarView.",
+    "frame": "WispPdf.Desktop.Views.AutoScrollBarView.",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.LayoutText.Watch",
+    "frame": "WispPdf.Desktop.Views.LayoutText.Watch",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Desktop.Views.MainView+<>c",
+    "frame": "WispPdf.Desktop.Views.MainView+<>c",
     "reason": "The generated view makes its elements and their bindings when the reader switches to a document. Keeping every document's bars alive instead would cost memory for each open tab. Nothing here runs while drawing."
   },
   {
@@ -261,42 +261,42 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Sidebar.PagePictureQueue.",
+    "frame": "WispPdf.ViewModels.Sidebar.PagePictureQueue.",
     "reason": "The queue renders the small page pictures of the document being shown. It is made once when the reader switches to the document and dropped when they leave it."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Sidebar.PagePictureQueue..ctor",
+    "frame": "WispPdf.ViewModels.Sidebar.PagePictureQueue..ctor",
     "reason": "The queue renders the small page pictures of the document being shown. It is made once when the reader switches to the document and dropped when they leave it."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.PagePictureListMixins.MakePictureQueue",
+    "frame": "WispPdf.ViewModels.Viewing.PagePictureListMixins.MakePictureQueue",
     "reason": "The queue renders the small page pictures of the document being shown. It is made once when the reader switches to the document and dropped when they leave it."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.SelectedWork.",
+    "frame": "WispPdf.ViewModels.Viewing.SelectedWork.",
     "reason": "A selected tab runs its open, search and rendering work under one token. The token and its signal are made once when the reader switches to the tab and cancelled when they leave it."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_PageCountText",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_PageCountText",
     "reason": "The words are read again when another document is shown, and the control that shows them keeps them until the next one."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.set_PageTiles",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.set_PageTiles",
     "reason": "The words are read again when another document is shown, and the control that shows them keeps them until the next one."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Markup.PageToolsViewModel.get_AutoScrollText",
+    "frame": "WispPdf.ViewModels.Markup.PageToolsViewModel.get_AutoScrollText",
     "reason": "The words are read again when another document is shown, and the control that shows them keeps them until the next one."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Benchmarks.BenchmarkWindow",
+    "frame": "WispPdf.Benchmarks.BenchmarkWindow",
     "reason": "This is the benchmark's own window thread, not the app's."
   },
   {
@@ -306,7 +306,7 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.SelectionKeyMixins.RunForKey",
+    "frame": "WispPdf.ViewModels.Viewing.SelectionKeyMixins.RunForKey",
     "reason": "A command run for a key or for the end of a tool is a ReactiveCommand followed until it ends, so a failure is reported. ReactiveUI makes the execution and its observers once for each run."
   },
   {
@@ -321,37 +321,37 @@
   },
   {
     "type": "ReactiveUI.ReactivePropertyChangedEventArgs",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.set_Destination",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.set_Destination",
     "reason": "ReactiveUI tells its followers of a changed property with a new object for each change. The destination changes once for each jump to another page."
   },
   {
     "type": "ReactiveUI.ReactivePropertyChangedEventArgs",
-    "frame": "HyperPdf.ViewModels.Markup.AnnotationsViewModel.set_",
+    "frame": "WispPdf.ViewModels.Markup.AnnotationsViewModel.set_",
     "reason": "ReactiveUI tells its followers of a changed property with a new object for each change. These change once when a marking tool is chosen."
   },
   {
     "type": "ReactiveUI.ReactivePropertyChangedEventArgs",
-    "frame": "HyperPdf.ViewModels.Finding.TabFinderViewModel.set_",
+    "frame": "WispPdf.ViewModels.Finding.TabFinderViewModel.set_",
     "reason": "ReactiveUI tells its followers of a changed property with a new object for each change, here once for each letter typed in the finder."
   },
   {
-    "type": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel[]",
-    "frame": "HyperPdf.ViewModels.Finding.TabFinderViewModel.Find",
+    "type": "WispPdf.ViewModels.Viewing.DocumentTabViewModel[]",
+    "frame": "WispPdf.ViewModels.Finding.TabFinderViewModel.Find",
     "reason": "The array is the list of documents found, which the finder's list shows until the next letter, so it is made at its exact length once for each letter typed."
   },
   {
-    "type": "HyperPdf.ViewModels.Markup.SpellingCheck",
-    "frame": "HyperPdf.ViewModels.Markup.SpellingChecks.Of",
+    "type": "WispPdf.ViewModels.Markup.SpellingCheck",
+    "frame": "WispPdf.ViewModels.Markup.SpellingChecks.Of",
     "reason": "The check is kept until the next letter to tell whether the same word is still misspelled, so one is made for each letter typed. The words found and their corrections are shared with the check before."
   },
   {
-    "type": "HyperPdf.ViewModels.Dialogs.MenuEntry[]",
-    "frame": "HyperPdf.ViewModels.Dialogs.TabContextMenus.ForTab",
+    "type": "WispPdf.ViewModels.Dialogs.MenuEntry[]",
+    "frame": "WispPdf.ViewModels.Dialogs.TabContextMenus.ForTab",
     "reason": "The array is the menu shown for one right click on a tab, made at its exact length and kept while the menu is open."
   },
   {
     "type": "InnerWitness",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.set_CurrentPageIndex",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.set_CurrentPageIndex",
     "reason": "The tags panel follows the page shown through SwitchMap, which makes one witness for the answer to each page turn. With the panel closed the answer itself is shared."
   },
   {
@@ -385,38 +385,38 @@
     "reason": "The managed rasteriser's buffers and glyph cache grow to the size the page needs and are then kept and used again."
   },
   {
-    "type": "HyperPdf.ViewModels.Dialogs.MenuEntry[]",
-    "frame": "HyperPdf.ViewModels.Dialogs.PointMenus.Runnable",
+    "type": "WispPdf.ViewModels.Dialogs.MenuEntry[]",
+    "frame": "WispPdf.ViewModels.Dialogs.PointMenus.Runnable",
     "reason": "The array is the menu handed to the page view for one right click, sized once from the entries built for that click, and kept by the view while the menu is open."
   },
   {
     "type": "HyperPresentation.Controls.Sheets.SheetMark[]",
-    "frame": "HyperPdf.ViewModels.Viewing.PageMarkLists.Build",
+    "frame": "WispPdf.ViewModels.Viewing.PageMarkLists.Build",
     "reason": "The array is the new set of marks handed to the page view, which keeps it and redraws when it is given a different one, so it is made once per change of the search, the words read aloud, the selected text or a dragged box, sized exactly."
   },
   {
     "type": "ZLibStreamHandle",
-    "frame": "HyperPdf.ViewModels.Markup.PageSnapshots.Encode",
+    "frame": "WispPdf.ViewModels.Markup.PageSnapshots.Encode",
     "reason": "HyperCodecs' PNG encoder opens one zlib stream for each picture it writes and its public API takes no stream to reuse, so a snapshot the reader saves makes one. It is made once per saved picture, never while drawing."
   },
   {
     "type": "System.IO.Compression.DeflateEncoder",
-    "frame": "HyperPdf.ViewModels.Markup.PageSnapshots.Encode",
+    "frame": "WispPdf.ViewModels.Markup.PageSnapshots.Encode",
     "reason": "The managed wrapper around the zlib stream HyperCodecs' PNG encoder opens for each picture, made once per snapshot the reader saves."
   },
   {
     "type": "System.IO.Compression.ZLibEncoder",
-    "frame": "HyperPdf.ViewModels.Markup.PageSnapshots.Encode",
+    "frame": "WispPdf.ViewModels.Markup.PageSnapshots.Encode",
     "reason": "The zlib framing over the deflate stream HyperCodecs' PNG encoder opens for each picture, made once per snapshot the reader saves."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.ViewModels.Markup.MetadataDifferenceText.Describe",
+    "frame": "WispPdf.ViewModels.Markup.MetadataDifferenceText.Describe",
     "reason": "The string is the line the comparison list shows for a differing property, the result handed to the caller, made once when the list is filled."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.ViewModels.Markup.ReviewHistoryText.Describe",
+    "frame": "WispPdf.ViewModels.Markup.ReviewHistoryText.Describe",
     "reason": "The string is the line the review history list shows for a reply, the result handed to the caller, made once when the list is filled."
   },
   {
@@ -545,8 +545,8 @@
     "reason": "The public viewport reader returns coordinates with the measurement data. It has no scale-only call, and the measuring tool only reads it once per page."
   },
   {
-    "type": "HyperPdf.Engine.TextBoxFont",
-    "frame": "HyperPdf.Engine.TextBoxFonts.Resolve",
+    "type": "WispPdf.Engine.TextBoxFont",
+    "frame": "WispPdf.Engine.TextBoxFonts.Resolve",
     "reason": "The font is the result handed back to the caller, which keeps it for the text box being edited. It is made once for each edit, not for each frame, and no installed font is read again once a search has found that none covers the text."
   },
   {
@@ -1171,17 +1171,17 @@
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Benchmarks.HyperPdfNameCollisionBenchmarks.Insert()",
+    "frame": "WispPdf.Benchmarks.WispPdfNameCollisionBenchmarks.Insert()",
     "reason": "Fresh PdfNameTable storage from inlined product calls in the name-insertion benchmark; spelling inputs are prepared before measurement. The table retains its identifiers, packed bytes and index arrays. Growth preserves arrays that concurrent readers or spelling spans may still hold. Warm collision lookups reported no sampled allocation."
   },
   {
     "type": "System.Byte[]",
-    "frame": "HyperPdf.Benchmarks.HyperPdfNameCollisionBenchmarks.Insert()",
+    "frame": "WispPdf.Benchmarks.WispPdfNameCollisionBenchmarks.Insert()",
     "reason": "Fresh PdfNameTable storage from inlined product calls in the name-insertion benchmark; spelling inputs are prepared before measurement. The table retains its identifiers, packed bytes and index arrays. Growth preserves arrays that concurrent readers or spelling spans may still hold. Warm collision lookups reported no sampled allocation."
   },
   {
     "type": "HyperPdfLibrary.Objects.PdfNameTable",
-    "frame": "HyperPdf.Benchmarks.HyperPdfNameCollisionBenchmarks.Insert()",
+    "frame": "WispPdf.Benchmarks.WispPdfNameCollisionBenchmarks.Insert()",
     "reason": "Fresh PdfNameTable storage from inlined product calls in the name-insertion benchmark; spelling inputs are prepared before measurement. The table retains its identifiers, packed bytes and index arrays. Growth preserves arrays that concurrent readers or spelling spans may still hold. Warm collision lookups reported no sampled allocation."
   },
   {
@@ -1216,7 +1216,7 @@
   },
   {
     "type": "HyperPdfLibrary.IO.StreamPdfByteSource",
-    "frame": "HyperPdf.Benchmarks.HyperPdfStreamCacheBenchmarks.EqualBudgets()",
+    "frame": "WispPdf.Benchmarks.WispPdfStreamCacheBenchmarks.EqualBudgets()",
     "reason": "Each operation opens two independently disposable sources. Their identity and synchronization state remain source-owned even when they share the host's cleared cache tables. The host-owned case reported 544 B per operation on both target frameworks."
   },
   {
@@ -1226,7 +1226,7 @@
   },
   {
     "type": "HyperPdfLibrary.IO.StreamPdfByteSource",
-    "frame": "HyperPdf.Benchmarks.HyperPdfStreamCacheBenchmarks.MixedBudgets()",
+    "frame": "WispPdf.Benchmarks.WispPdfStreamCacheBenchmarks.MixedBudgets()",
     "reason": "Each operation opens two independently disposable sources. Their identity and synchronization state remain source-owned even when they share the host's cleared cache tables. The host-owned case reported 544 B per operation on both target frameworks."
   },
   {
@@ -1351,7 +1351,7 @@
   },
   {
     "type": "HyperPdfLibrary.Objects.PdfNameTable",
-    "frame": "HyperPdf.Benchmarks.HyperPdfNameBenchmarks.ParseDictionaryNewNames()",
+    "frame": "WispPdf.Benchmarks.WispPdfNameBenchmarks.ParseDictionaryNewNames()",
     "reason": "The cold-parse case creates an independent name table before parsing names from its input. The table owns document-specific name identity and spelling/index storage; repeated lookups reuse the existing table and reported no sampled allocation."
   },
   {
@@ -1736,7 +1736,7 @@
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Forms.Scripting.FormDates.Format(value class System.DateTime,class System.String)",
+    "frame": "WispPdf.Core.Forms.Scripting.FormDates.Format(value class System.DateTime,class System.String)",
     "reason": "The formatter returns this immutable string as the field's visible value. Built-in pattern translation uses fixed literals; the measured site is the final formatted result."
   },
   {
@@ -1795,183 +1795,183 @@
     "reason": "The cache's page-to-slot dictionary stores its mutable entries here. The entries are cleared on return to the host pool; without a host pool they stay owned by the individual source."
   },
   {
-    "type": "HyperPdf.Core.Licences.NoticeRow[]",
-    "frame": "HyperPdf.Core.Licences.NoticeDocument.Parse(",
+    "type": "WispPdf.Core.Licences.NoticeRow[]",
+    "frame": "WispPdf.Core.Licences.NoticeDocument.Parse(",
     "reason": "The returned document owns an exact row index into its immutable source text. The rented reader buffer is returned before parsing finishes."
   },
   {
-    "type": "HyperPdf.Core.Licences.NoticeRow[]",
-    "frame": "HyperPdf.Core.Licences.NoticeReader.Finish()",
+    "type": "WispPdf.Core.Licences.NoticeRow[]",
+    "frame": "WispPdf.Core.Licences.NoticeReader.Finish()",
     "reason": "The row index is copied out of rented storage so each returned document keeps its own entries."
   },
   {
-    "type": "HyperPdf.Core.Licences.NoticeDocument",
-    "frame": "HyperPdf.Core.Licences.NoticeDocument.Parse(",
+    "type": "WispPdf.Core.Licences.NoticeDocument",
+    "frame": "WispPdf.Core.Licences.NoticeDocument.Parse(",
     "reason": "One returned document owns the parsed source, row index and lazily materialized groups."
   },
   {
-    "type": "HyperPdf.Core.Licences.NoticeEntry[]",
-    "frame": "HyperPdf.Core.Licences.NoticeDocument.ReadGroups()",
+    "type": "WispPdf.Core.Licences.NoticeEntry[]",
+    "frame": "WispPdf.Core.Licences.NoticeDocument.ReadGroups()",
     "reason": "Each materialized group owns an exact component array that remains valid while the licences window reads it."
   },
   {
-    "type": "HyperPdf.Core.Licences.NoticeEntry",
-    "frame": "HyperPdf.Core.Licences.NoticeDocument.ReadGroups()",
+    "type": "WispPdf.Core.Licences.NoticeEntry",
+    "frame": "WispPdf.Core.Licences.NoticeDocument.ReadGroups()",
     "reason": "Each returned component owns its metadata and the cached licence text used by the window."
   },
   {
-    "type": "HyperPdf.Core.Licences.NoticeGroup[]",
-    "frame": "HyperPdf.Core.Licences.NoticeDocument.ReadGroups()",
+    "type": "WispPdf.Core.Licences.NoticeGroup[]",
+    "frame": "WispPdf.Core.Licences.NoticeDocument.ReadGroups()",
     "reason": "The document owns an exact array of licence groups for repeated reads."
   },
   {
-    "type": "HyperPdf.Core.Licences.NoticeGroup",
-    "frame": "HyperPdf.Core.Licences.NoticeDocument.ReadGroups()",
+    "type": "WispPdf.Core.Licences.NoticeGroup",
+    "frame": "WispPdf.Core.Licences.NoticeDocument.ReadGroups()",
     "reason": "One group joins a shared licence label to the component array returned to the caller."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Licences.TextRange.Read(",
+    "frame": "WispPdf.Core.Licences.TextRange.Read(",
     "reason": "Materialized component fields are immutable strings retained by the returned entries."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Licences.NoticeEntry.ReadText()",
+    "frame": "WispPdf.Core.Licences.NoticeEntry.ReadText()",
     "reason": "The selected licence text is normalized into one immutable string and cached by its entry."
   },
   {
     "type": "System.String[]",
-    "frame": "HyperPdf.Core.Ocr.OcrLanguageCatalog.Parse(",
+    "frame": "WispPdf.Core.Ocr.OcrLanguageCatalog.Parse(",
     "reason": "The returned editable language list owns its backing array; known language strings are reused from the catalogue."
   },
   {
     "type": "System.Collections.Generic.List`1[System.String]",
-    "frame": "HyperPdf.Core.Ocr.OcrLanguageCatalog.Parse(",
+    "frame": "WispPdf.Core.Ocr.OcrLanguageCatalog.Parse(",
     "reason": "The caller receives an independent editable list of language codes."
   },
   {
-    "type": "HyperPdf.Core.Ocr.OcrLanguagePack[]",
-    "frame": "HyperPdf.Http.Ocr.OcrLanguagePackDownloader.Missing(",
+    "type": "WispPdf.Core.Ocr.OcrLanguagePack[]",
+    "frame": "WispPdf.Http.Ocr.OcrLanguagePackDownloader.Missing(",
     "reason": "The returned missing-pack list owns an array sized to the missing packs. Download operations use rented snapshots instead."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Ocr.OcrLanguagePack]",
-    "frame": "HyperPdf.Http.Ocr.OcrLanguagePackDownloader.Missing(",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Ocr.OcrLanguagePack]",
+    "frame": "WispPdf.Http.Ocr.OcrLanguagePackDownloader.Missing(",
     "reason": "The caller owns the returned missing-pack list independently of later file checks."
   },
   {
     "type": "System.Single[]",
-    "frame": "HyperPdf.Http.Speech.AzureSpeechReplies.ToSamples(",
+    "frame": "WispPdf.Http.Speech.AzureSpeechReplies.ToSamples(",
     "reason": "The returned audio owns its PCM sample buffer while playback or another caller reads it."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Speech.SentenceSplitter.ToSpeech(",
+    "frame": "WispPdf.Core.Speech.SentenceSplitter.ToSpeech(",
     "reason": "The caller owns the prepared sentence after line joining and speech punctuation changes."
   },
   {
     "type": "HyperPdfLibrary.Rendering.PdfPageRenderer",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.ConcurrentColdImage()",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.ConcurrentColdImage()",
     "reason": "The workload deliberately creates and disposes an independent renderer inside measurement. Its public disposal identity and outstanding page/image leases cannot be shared with a different renderer while callers retain references. Warm replay reuses the existing renderer."
   },
   {
     "type": "System.Runtime.CompilerServices.Continuation",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderAfter(class System.Threading.Tasks.TaskCompletionSource,class HyperPdfLibrary.Rendering.PdfPageRenderer,int32,unsigned int8[])",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderAfter(class System.Threading.Tasks.TaskCompletionSource,class HyperPdfLibrary.Rendering.PdfPageRenderer,int32,unsigned int8[])",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "System.Runtime.CompilerServices.RuntimeAsyncTaskContinuation",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderAfter(class System.Threading.Tasks.TaskCompletionSource,class HyperPdfLibrary.Rendering.PdfPageRenderer,int32,unsigned int8[])",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderAfter(class System.Threading.Tasks.TaskCompletionSource,class HyperPdfLibrary.Rendering.PdfPageRenderer,int32,unsigned int8[])",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "System.Runtime.CompilerServices.Continuation",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "System.Threading.Tasks.Task",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "System.Threading.Tasks.TaskCompletionSource",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "System.Threading.Tasks.Task`1[System.Threading.Tasks.Task`1[System.Boolean]]",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "System.Threading.Tasks.UnwrapPromise`1[System.Boolean]",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "WhenAllPromise",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderBoth(class HyperPdfLibrary.Rendering.PdfPageRenderer)",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "RuntimeAsyncTask`1[System.Boolean]",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderFirst()",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderFirst()",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "System.Action",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderFirst()",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderFirst()",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "RuntimeAsyncTask`1[System.Boolean]",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderSecond()",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderSecond()",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "System.Action",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderSecond()",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderSecond()",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "System.Object[]",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.RenderSecond()",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.RenderSecond()",
     "reason": "The concurrency workload starts two independent cold renders, opens a shared start gate, and observes both results before releasing their renderer. These task/gate/continuation identities belong to that measured concurrency orchestration. Caller pixel buffers and queue callbacks are reused by the fixture."
   },
   {
     "type": "HyperPdfLibrary.Rendering.PdfPageRenderer",
-    "frame": "HyperPdf.Benchmarks.HyperPdfImageSharingBenchmarks.TwoPassesOverSharedImage()",
+    "frame": "WispPdf.Benchmarks.WispPdfImageSharingBenchmarks.TwoPassesOverSharedImage()",
     "reason": "The workload deliberately creates and disposes an independent renderer inside measurement. Its public disposal identity and outstanding page/image leases cannot be shared with a different renderer while callers retain references. Warm replay reuses the existing renderer."
   },
   {
     "type": "HyperPdfLibrary.Rendering.PdfPageRenderer",
-    "frame": "HyperPdf.Benchmarks.RenderWorkloadBenchmarks.ColdOpenAndRender()",
+    "frame": "WispPdf.Benchmarks.RenderWorkloadBenchmarks.ColdOpenAndRender()",
     "reason": "The workload deliberately creates and disposes an independent renderer inside measurement. Its public disposal identity and outstanding page/image leases cannot be shared with a different renderer while callers retain references. Warm replay reuses the existing renderer."
   },
   {
     "type": "HyperPdfLibrary.Rendering.PdfPageRenderer",
-    "frame": "HyperPdf.Benchmarks.RenderWorkloadBenchmarks.FirstRecordOnOpenDocument()",
+    "frame": "WispPdf.Benchmarks.RenderWorkloadBenchmarks.FirstRecordOnOpenDocument()",
     "reason": "The workload deliberately creates and disposes an independent renderer inside measurement. Its public disposal identity and outstanding page/image leases cannot be shared with a different renderer while callers retain references. Warm replay reuses the existing renderer."
   },
   {
     "type": "Avalonia.Media.TextFormatting.ShapedBuffer",
-    "frame": "HyperPdf.Skia.Fonts.HarfBuzzTextShaper.ShapeText(value class System.ReadOnlyMemory`1<wchar>,value class Avalonia.Media.TextFormatting.TextShaperOptions)",
+    "frame": "WispPdf.Skia.Fonts.HarfBuzzTextShaper.ShapeText(value class System.ReadOnlyMemory`1<wchar>,value class Avalonia.Media.TextFormatting.TextShaperOptions)",
     "reason": "Avalonia requires an independently disposable ShapedBuffer result for each text layout. Its pooled glyph-array owner and reference-count wrappers keep that result alive independently of other layouts; the registered shaper reuses its native working buffer, language and feature conversion array."
   },
   {
     "type": "PooledArray`1[Avalonia.Media.TextFormatting.GlyphInfo]",
-    "frame": "HyperPdf.Skia.Fonts.HarfBuzzTextShaper.ShapeText(value class System.ReadOnlyMemory`1<wchar>,value class Avalonia.Media.TextFormatting.TextShaperOptions)",
+    "frame": "WispPdf.Skia.Fonts.HarfBuzzTextShaper.ShapeText(value class System.ReadOnlyMemory`1<wchar>,value class Avalonia.Media.TextFormatting.TextShaperOptions)",
     "reason": "Avalonia requires an independently disposable ShapedBuffer result for each text layout. Its pooled glyph-array owner and reference-count wrappers keep that result alive independently of other layouts; the registered shaper reuses its native working buffer, language and feature conversion array."
   },
   {
     "type": "RefCounter",
-    "frame": "HyperPdf.Skia.Fonts.HarfBuzzTextShaper.ShapeText(value class System.ReadOnlyMemory`1<wchar>,value class Avalonia.Media.TextFormatting.TextShaperOptions)",
+    "frame": "WispPdf.Skia.Fonts.HarfBuzzTextShaper.ShapeText(value class System.ReadOnlyMemory`1<wchar>,value class Avalonia.Media.TextFormatting.TextShaperOptions)",
     "reason": "Avalonia requires an independently disposable ShapedBuffer result for each text layout. Its pooled glyph-array owner and reference-count wrappers keep that result alive independently of other layouts; the registered shaper reuses its native working buffer, language and feature conversion array."
   },
   {
     "type": "Ref`1[Avalonia.Media.TextFormatting.ShapedBuffer+PooledArray`1[Avalonia.Media.TextFormatting.GlyphInfo]]",
-    "frame": "HyperPdf.Skia.Fonts.HarfBuzzTextShaper.ShapeText(value class System.ReadOnlyMemory`1<wchar>,value class Avalonia.Media.TextFormatting.TextShaperOptions)",
+    "frame": "WispPdf.Skia.Fonts.HarfBuzzTextShaper.ShapeText(value class System.ReadOnlyMemory`1<wchar>,value class Avalonia.Media.TextFormatting.TextShaperOptions)",
     "reason": "Avalonia requires an independently disposable ShapedBuffer result for each text layout. Its pooled glyph-array owner and reference-count wrappers keep that result alive independently of other layouts; the registered shaper reuses its native working buffer, language and feature conversion array."
   },
   {
@@ -2481,32 +2481,32 @@
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Core.Layout.LayoutRows.GetStarts",
+    "frame": "WispPdf.Core.Layout.LayoutRows.GetStarts",
     "reason": "The first page of each row is part of the returned layout and is read by every later position query."
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Core.Layout.LayoutRows.GetVerticalStarts",
+    "frame": "WispPdf.Core.Layout.LayoutRows.GetVerticalStarts",
     "reason": "The first page of each row is part of the returned layout and is read by every later position query."
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Core.Layout.LayoutRows.GetWrappedStarts",
+    "frame": "WispPdf.Core.Layout.LayoutRows.GetWrappedStarts",
     "reason": "The first page of each row is part of the returned layout and is read by every later position query."
   },
   {
     "type": "HyperPresentation.Core.Layout.LayoutRect[]",
-    "frame": "HyperPdf.Benchmarks.PdfTextExportBenchmarks.LayoutLeftToRight",
+    "frame": "WispPdf.Benchmarks.PdfTextExportBenchmarks.LayoutLeftToRight",
     "reason": "The runtime inlined DocumentLayout.Create into the benchmark method, so the trace names the caller. The array is the layout's page bounds, which the layout returns."
   },
   {
     "type": "System.Double[]",
-    "frame": "HyperPdf.Benchmarks.PdfTextExportBenchmarks.LayoutLeftToRight",
+    "frame": "WispPdf.Benchmarks.PdfTextExportBenchmarks.LayoutLeftToRight",
     "reason": "The runtime inlined DocumentLayout.Create into the benchmark method, so the trace names the caller. The array holds the layout's row tops and bottoms, which the layout returns."
   },
   {
     "type": "HyperPdfLibrary.Objects.PdfStream",
-    "frame": "HyperPdf.Benchmarks.HyperPdfIccProfileCacheBenchmarks.NewProfileStream",
+    "frame": "WispPdf.Benchmarks.WispPdfIccProfileCacheBenchmarks.NewProfileStream",
     "reason": "The benchmark makes a new profile stream on each call on purpose, to measure the cache's work on a profile it has not seen. The stream is the benchmark's input, not a library allocation."
   },
   {
@@ -2531,22 +2531,22 @@
   },
   {
     "type": "HyperPresentation.Core.Layout.LayoutRect[]",
-    "frame": "HyperPdf.Core.Layout.DocumentLayout.Create",
+    "frame": "WispPdf.Core.Layout.DocumentLayout.Create",
     "reason": "The page bounds are the returned layout's data, one rectangle for each page. The layout is built once for a document and zoom, then queried without allocation, so the array cannot live in pooled or stack storage."
   },
   {
     "type": "System.Double[]",
-    "frame": "HyperPdf.Core.Layout.DocumentLayout.Create",
+    "frame": "WispPdf.Core.Layout.DocumentLayout.Create",
     "reason": "The row tops and bottoms are part of the returned layout and are read by every later position query."
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Core.Layout.DocumentLayout.Create",
+    "frame": "WispPdf.Core.Layout.DocumentLayout.Create",
     "reason": "The first page of each row is part of the returned layout and is read by every later position query."
   },
   {
-    "type": "HyperPdf.Core.Layout.DocumentLayout",
-    "frame": "HyperPdf.Core.Layout.DocumentLayout.Create",
+    "type": "WispPdf.Core.Layout.DocumentLayout",
+    "frame": "WispPdf.Core.Layout.DocumentLayout.Create",
     "reason": "The layout is the detached result of the calculation."
   },
   {
@@ -3031,7 +3031,7 @@
   },
   {
     "type": "Entry[System.String,System.Int32][]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Slot",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Slot",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
@@ -3041,132 +3041,132 @@
   },
   {
     "type": "Enumerator[System.String,System.String]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.FindName",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.FindName",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
-    "type": "HyperPdf.Core.Documents.ArticleBead[]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.ConvertBeads",
+    "type": "WispPdf.Core.Documents.ArticleBead[]",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.ConvertBeads",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
-    "type": "HyperPdf.Core.Documents.ArticleThread",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.GetThreads",
+    "type": "WispPdf.Core.Documents.ArticleThread",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.GetThreads",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
-    "type": "HyperPdf.Core.Documents.ArticleThread[]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.GetThreads",
+    "type": "WispPdf.Core.Documents.ArticleThread[]",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.GetThreads",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
-    "type": "HyperPdf.Core.Documents.DocumentPart",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.ConvertLevel",
+    "type": "WispPdf.Core.Documents.DocumentPart",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.ConvertLevel",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
-    "type": "HyperPdf.Core.Documents.DocumentPart[]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.ConvertLevel",
+    "type": "WispPdf.Core.Documents.DocumentPart[]",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.ConvertLevel",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxDocument",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxContext.Document",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxDocument",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxContext.Document",
     "reason": "The wrapper for the document object a script names with this. It holds only the form, and is made when the script first uses it."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxField",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxDocument.Call",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxField",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxDocument.Call",
     "reason": "The wrapper for a field a script names with getField. It holds only the form and the field's name."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode.Of",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode.Of",
     "reason": "Reading a script builds its syntax tree once for each script. The program keeps the tree and every run reuses it."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Declaration",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Declaration",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Word",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Word",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Arguments",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Arguments",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Assignment",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Assignment",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Binary",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Binary",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.CallOrMember",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.CallOrMember",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Declaration",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Declaration",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Parse",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode[]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Parse",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Parse",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Parse",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxToken[]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxLexer.Tokenize",
+    "type": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxToken[]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxLexer.Tokenize",
     "reason": "Reading a script builds its tokens and the names and strings in them once for each script. The program keeps the tree, so no run repeats this."
   },
   {
-    "type": "HyperPdf.Core.Reading.PageSemanticItem",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticAnnotations.Describe",
+    "type": "WispPdf.Core.Reading.PageSemanticItem",
+    "frame": "WispPdf.Engine.WispPdfSemanticAnnotations.Describe",
     "reason": "The page items and the list of 3D streams are returned data, built once for each request for a page's items."
   },
   {
-    "type": "HyperPdf.Core.Reading.PageSemanticItem",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticAnnotations.DescribeModel",
+    "type": "WispPdf.Core.Reading.PageSemanticItem",
+    "frame": "WispPdf.Engine.WispPdfSemanticAnnotations.DescribeModel",
     "reason": "The page items and the list of 3D streams are returned data, built once for each request for a page's items."
   },
   {
-    "type": "HyperPdf.Core.Reading.PageSemanticItem",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticFields.Describe",
+    "type": "WispPdf.Core.Reading.PageSemanticItem",
+    "frame": "WispPdf.Engine.WispPdfSemanticFields.Describe",
     "reason": "A page item for each form field is returned data, and the text of its description is part of it."
   },
   {
-    "type": "HyperPdf.Core.Reading.PageSemanticItem",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticTags.AddArtifacts",
+    "type": "WispPdf.Core.Reading.PageSemanticItem",
+    "frame": "WispPdf.Engine.WispPdfSemanticTags.AddArtifacts",
     "reason": "The page items for empty cells and artifacts are returned data, and a scratch list of cell contents is reused within one page."
   },
   {
-    "type": "HyperPdf.Core.Reading.PageSemanticItem",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticTags.DescribeEmptyCell",
+    "type": "WispPdf.Core.Reading.PageSemanticItem",
+    "frame": "WispPdf.Engine.WispPdfSemanticTags.DescribeEmptyCell",
     "reason": "The page items for empty cells and artifacts are returned data, and a scratch list of cell contents is reused within one page."
   },
   {
-    "type": "HyperPdf.Core.Reading.PageSemanticItem[]",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticAnnotations.Add",
+    "type": "WispPdf.Core.Reading.PageSemanticItem[]",
+    "frame": "WispPdf.Engine.WispPdfSemanticAnnotations.Add",
     "reason": "The page items and the list of 3D streams are returned data, built once for each request for a page's items."
   },
   {
-    "type": "HyperPdf.Core.Reading.PageSemanticItem[]",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticFields.Add",
+    "type": "WispPdf.Core.Reading.PageSemanticItem[]",
+    "frame": "WispPdf.Engine.WispPdfSemanticFields.Add",
     "reason": "A page item for each form field is returned data, and the text of its description is part of it."
   },
   {
@@ -3196,7 +3196,7 @@
   },
   {
     "type": "HyperPdfLibrary.Media.Pdf3DStream[]",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticAnnotations.ThreeDStreams",
+    "frame": "WispPdf.Engine.WispPdfSemanticAnnotations.ThreeDStreams",
     "reason": "The page items and the list of 3D streams are returned data, built once for each request for a page's items."
   },
   {
@@ -3256,7 +3256,7 @@
   },
   {
     "type": "HyperPdfLibrary.Navigation.HideAction",
-    "frame": "HyperPdf.Engine.HyperPdfFormVisibilityService.SetHidden",
+    "frame": "WispPdf.Engine.WispPdfFormVisibilityService.SetHidden",
     "reason": "The library's hide action takes an array of field names and a record, made for each change of a field's visibility."
   },
   {
@@ -3301,12 +3301,12 @@
   },
   {
     "type": "System.Char[]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.FormatDetails",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.FormatDetails",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
     "type": "System.Collections.Generic.Dictionary`2[System.String,System.Int32]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser..ctor",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser..ctor",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
@@ -3320,43 +3320,43 @@
     "reason": "The signed attributes of a CMS message are read with System.Security.Cryptography.Pkcs.SignedCms. It builds its own object graph and has no span based reader, and the objects are dropped at once."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Documents.ArticleBead]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.ConvertBeads",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Documents.ArticleBead]",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.ConvertBeads",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Documents.ArticleThread]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.GetThreads",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Documents.ArticleThread]",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.GetThreads",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Documents.DocumentPart]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.ConvertLevel",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Documents.DocumentPart]",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.ConvertLevel",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Arguments",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Arguments",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Declaration",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Declaration",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Forms.Scripting.Sandbox.SandboxNode]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Parse",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Forms.Scripting.Sandbox.SandboxNode]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Parse",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Forms.Scripting.Sandbox.SandboxToken]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxLexer.Tokenize",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Forms.Scripting.Sandbox.SandboxToken]",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxLexer.Tokenize",
     "reason": "Reading a script builds its tokens and the names and strings in them once for each script. The program keeps the tree, so no run repeats this."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Reading.PageSemanticItem]",
-    "frame": "HyperPdf.Engine.HyperPdfPageSemantics.GetItems",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Reading.PageSemanticItem]",
+    "frame": "WispPdf.Engine.WispPdfPageSemantics.GetItems",
     "reason": "The list of items is the result returned to the caller."
   },
   {
@@ -3371,12 +3371,12 @@
   },
   {
     "type": "System.Collections.Generic.List`1[HyperPdfLibrary.Forms.PdfFormWidget]",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticFields.Add",
+    "frame": "WispPdf.Engine.WispPdfSemanticFields.Add",
     "reason": "A page item for each form field is returned data, and the text of its description is part of it."
   },
   {
     "type": "System.Collections.Generic.List`1[HyperPdfLibrary.Media.Pdf3DStream]",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticAnnotations.ThreeDStreams",
+    "frame": "WispPdf.Engine.WispPdfSemanticAnnotations.ThreeDStreams",
     "reason": "The page items and the list of 3D streams are returned data, built once for each request for a page's items."
   },
   {
@@ -3411,7 +3411,7 @@
   },
   {
     "type": "System.Collections.Generic.List`1[System.Int32]",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticTags.Add",
+    "frame": "WispPdf.Engine.WispPdfSemanticTags.Add",
     "reason": "The page items for empty cells and artifacts are returned data, and a scratch list of cell contents is reused within one page."
   },
   {
@@ -3451,7 +3451,7 @@
   },
   {
     "type": "System.Collections.Generic.List`1[System.String]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.FormatDetails",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.FormatDetails",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
@@ -3471,7 +3471,7 @@
   },
   {
     "type": "System.Comparison`1[System.String]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.FormatDetails",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.FormatDetails",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
@@ -3486,7 +3486,7 @@
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Slot",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxParser.Slot",
     "reason": "Reading a script builds its syntax tree and the table of variable places once for each script. The program keeps them and every run reuses them."
   },
   {
@@ -3621,32 +3621,32 @@
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxLexer.ReadName",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxLexer.ReadName",
     "reason": "Reading a script builds its tokens and the names and strings in them once for each script. The program keeps the tree, so no run repeats this."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxPrintf.Format",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxPrintf.Format",
     "reason": "The text a script writes with printf is its result."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Forms.Scripting.Sandbox.SandboxValue.NumberToText",
+    "frame": "WispPdf.Core.Forms.Scripting.Sandbox.SandboxValue.NumberToText",
     "reason": "A number a script turns into text produces a new string, which is the result of that operation."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.FormatDetails",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.FormatDetails",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticFields.Describe",
+    "frame": "WispPdf.Engine.WispPdfSemanticFields.Describe",
     "reason": "A page item for each form field is returned data, and the text of its description is part of it."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticTags.RunText",
+    "frame": "WispPdf.Engine.WispPdfSemanticTags.RunText",
     "reason": "The page items for empty cells and artifacts are returned data, and a scratch list of cell contents is reused within one page."
   },
   {
@@ -3671,12 +3671,12 @@
   },
   {
     "type": "System.String[]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.FormatDetails",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.FormatDetails",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
     "type": "System.String[]",
-    "frame": "HyperPdf.Engine.HyperPdfFormVisibilityService.SetHidden",
+    "frame": "WispPdf.Engine.WispPdfFormVisibilityService.SetHidden",
     "reason": "The library's hide action takes an array of field names and a record, made for each change of a field's visibility."
   },
   {
@@ -3691,7 +3691,7 @@
   },
   {
     "type": "System.Text.StringBuilder",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.FormatDetails",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.FormatDetails",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
@@ -3700,8 +3700,8 @@
     "reason": "Cutting a CFF font down builds the new font's tables once for each font when a copy is saved. The bytes are the cut-down font program and the scratch tables are dropped when the font is done."
   },
   {
-    "type": "HyperPdf.Core.Reading.PageSemanticItem[]",
-    "frame": "HyperPdf.Engine.HyperPdfSemanticTags.AddEmptyCells",
+    "type": "WispPdf.Core.Reading.PageSemanticItem[]",
+    "frame": "WispPdf.Engine.WispPdfSemanticTags.AddEmptyCells",
     "reason": "The page items for empty cells are returned data. The list grows by doubling as cells are found."
   },
   {
@@ -3766,7 +3766,7 @@
   },
   {
     "type": "HyperPdfLibrary.Objects.PdfDictionary",
-    "frame": "HyperPdf.Engine.HyperPdfAnnotationStrokes.UseHighlighterState",
+    "frame": "WispPdf.Engine.WispPdfAnnotationStrokes.UseHighlighterState",
     "reason": "The see-through graphics state of a highlight is stored in the annotation's appearance resources, so these dictionaries are part of the saved document."
   },
   {
@@ -3791,7 +3791,7 @@
   },
   {
     "type": "System.Byte[]",
-    "frame": "HyperPdf.Engine.HyperPdfAnnotationReading.Finish",
+    "frame": "WispPdf.Engine.WispPdfAnnotationReading.Finish",
     "reason": "The subject of an annotation is stored in its dictionary, so the bytes are part of the saved document."
   },
   {
@@ -3961,7 +3961,7 @@
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentParts.Describe",
+    "frame": "WispPdf.Engine.WispPdfDocumentParts.Describe",
     "reason": "The parts, threads and their beads are returned data that the caller keeps, and the details text of a part is part of it."
   },
   {
@@ -4281,32 +4281,32 @@
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.ViewModels.Reading.TextSelection.GetText",
+    "frame": "WispPdf.ViewModels.Reading.TextSelection.GetText",
     "reason": "The text of each selected page comes from the document's string API, and the joined text is the returned result that the caller copies to the clipboard. This runs once per copy, not per frame, and a one page selection returns the document's own string with no copy."
   },
   {
     "type": "System.String[]",
-    "frame": "HyperPdf.ViewModels.Reading.TextSelection.GetText",
+    "frame": "WispPdf.ViewModels.Reading.TextSelection.GetText",
     "reason": "The list of page strings is joined once into the result. It is a few bytes per copy action and replaces a text buffer that was many times larger."
   },
   {
     "type": "System.Collections.Generic.List`1[System.String]",
-    "frame": "HyperPdf.ViewModels.Reading.TextSelection.GetText",
+    "frame": "WispPdf.ViewModels.Reading.TextSelection.GetText",
     "reason": "The list holds one string for each selected page until they are joined, once per copy action."
   },
   {
     "type": "HyperPresentation.Rendering.Skia.SkiaTileBatch",
-    "frame": "HyperPdf.Benchmarks.TileBatchOperationBenchmarks.Build(int32,int32)",
+    "frame": "WispPdf.Benchmarks.TileBatchOperationBenchmarks.Build(int32,int32)",
     "reason": "A frame hands the compositor one batch object for the whole page, and the compositor keeps it until the scene is gone, so it cannot be pooled or reused. The tile and flag arrays inside it are rented from the shared pool. The one-batch-per-tile baseline allocates one such object for each tile, which is why the page batch exists."
   },
   {
     "type": "HyperPresentation.Rendering.Skia.SkiaTileBatch",
-    "frame": "HyperPdf.Benchmarks.TileBatchOperationBenchmarks.CompareUnchangedPageOperation",
+    "frame": "WispPdf.Benchmarks.TileBatchOperationBenchmarks.CompareUnchangedPageOperation",
     "reason": "The comparison builds the current frame's batch the same way a frame does; the compositor retains it, so it cannot be reused. The comparison itself allocates nothing."
   },
   {
     "type": "HyperPresentation.Rendering.Skia.SkiaTileBatch",
-    "frame": "HyperPdf.Benchmarks.SkiaTileBatchRenderBenchmarks.RenderBatch",
+    "frame": "WispPdf.Benchmarks.SkiaTileBatchRenderBenchmarks.RenderBatch",
     "reason": "A frame builds one batch object for the page and hands it to the compositor, which keeps it until the scene is gone, so it cannot be reused. Drawing the tiles allocates nothing."
   },
   {
@@ -4371,288 +4371,288 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.OpusDecoder..ctor",
+    "frame": "WispPdf.Codecs.Opus.OpusDecoder..ctor",
     "reason": "The decoder owns the overlap, history and output buffers of one stream. They are made once when the stream opens and reused by every packet."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.OpusDecoder.Create",
+    "frame": "WispPdf.Codecs.Opus.OpusDecoder.Create",
     "reason": "The decoder object and its header are made once when the stream opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.OpusFrameDecoder..ctor",
+    "frame": "WispPdf.Codecs.Opus.OpusFrameDecoder..ctor",
     "reason": "The frame decoder owns the scratch buffers that every packet of the stream reuses. They are made once when the stream opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.CeltDecoder..ctor",
+    "frame": "WispPdf.Codecs.Opus.CeltDecoder..ctor",
     "reason": "The CELT layer owns its energy history, overlap buffers and workspace for one stream. They are made once when the stream opens and every frame reuses them."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.CeltFrame..ctor",
+    "frame": "WispPdf.Codecs.Opus.CeltFrame..ctor",
     "reason": "The frame state holds the band energies, allocation and shape arrays that every frame of the stream overwrites."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.CeltMdct..ctor",
+    "frame": "WispPdf.Codecs.Opus.CeltMdct..ctor",
     "reason": "The transform plans and window are made once for the stream and shared by every frame."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.CeltInverseFft",
+    "frame": "WispPdf.Codecs.Opus.CeltInverseFft",
     "reason": "Each FFT size has a plan with its twiddles and factor list, made once when the stream opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.CeltEnergyState..ctor",
+    "frame": "WispPdf.Codecs.Opus.CeltEnergyState..ctor",
     "reason": "The previous band energies are kept between frames, so they belong to the stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.CeltSynthesisWorkspace..ctor",
+    "frame": "WispPdf.Codecs.Opus.CeltSynthesisWorkspace..ctor",
     "reason": "The synthesis scratch space is made once for the stream and reused by every frame."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkDecoder..ctor",
+    "frame": "WispPdf.Codecs.Opus.SilkDecoder..ctor",
     "reason": "The SILK layer owns its channels, stereo state and resamplers for one stream. They are made once when the stream opens and every frame reuses them."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkChannel..ctor",
+    "frame": "WispPdf.Codecs.Opus.SilkChannel..ctor",
     "reason": "A channel keeps its filter history and gain state between frames, so it belongs to the stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkStereo..ctor",
+    "frame": "WispPdf.Codecs.Opus.SilkStereo..ctor",
     "reason": "The stereo predictor history is kept between frames, so it belongs to the stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkPlcState..ctor",
+    "frame": "WispPdf.Codecs.Opus.SilkPlcState..ctor",
     "reason": "The loss concealment state is kept between frames, so it belongs to the stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkCngState..ctor",
+    "frame": "WispPdf.Codecs.Opus.SilkCngState..ctor",
     "reason": "The comfort noise state is kept between frames, so it belongs to the stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkFrameParameters..ctor",
+    "frame": "WispPdf.Codecs.Opus.SilkFrameParameters..ctor",
     "reason": "The frame parameter arrays are overwritten by every frame and made once for the stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkIndices..ctor",
+    "frame": "WispPdf.Codecs.Opus.SilkIndices..ctor",
     "reason": "The index arrays are overwritten by every frame and made once for the stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkSynthesisScratch..ctor",
+    "frame": "WispPdf.Codecs.Opus.SilkSynthesisScratch..ctor",
     "reason": "The synthesis scratch space is made once for the stream and reused by every frame."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkChannel.GetResampler",
+    "frame": "WispPdf.Codecs.Opus.SilkChannel.GetResampler",
     "reason": "A resampler is made the first time a channel meets a rate and kept for the rest of the stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.OpusHead.TryFamilyZero",
+    "frame": "WispPdf.Codecs.Opus.OpusHead.TryFamilyZero",
     "reason": "The header is the parsed result of the stream's first packet and lives as long as the decoder."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Aac.AacDecoder..ctor",
+    "frame": "WispPdf.Codecs.Aac.AacDecoder..ctor",
     "reason": "The decoder owns its channel states, sample buffers and filterbank for one stream. They are made once when the stream opens and every frame reuses them."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Aac.AacDecoder.Create",
+    "frame": "WispPdf.Codecs.Aac.AacDecoder.Create",
     "reason": "The decoder is made once for a stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Aac.AacConfig.Parse",
+    "frame": "WispPdf.Codecs.Aac.AacConfig.Parse",
     "reason": "The parsed config is read once from the track's configuration and lives as long as the decoder."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Aac.AacChannel..ctor",
+    "frame": "WispPdf.Codecs.Aac.AacChannel..ctor",
     "reason": "A channel owns the spectrum, quantised values, side information arrays and overlap that every frame overwrites or carries on from."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Aac.AacFilterbank..ctor",
+    "frame": "WispPdf.Codecs.Aac.AacFilterbank..ctor",
     "reason": "The filterbank owns its transforms and working buffers, made once for the stream."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Dsp.InverseMdct",
+    "frame": "WispPdf.Codecs.Dsp.InverseMdct",
     "reason": "A transform owns its twiddle tables and working buffers for one block size, made once when the decoder is made."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Containers.FileWindow..ctor",
+    "frame": "WispPdf.Codecs.Containers.FileWindow..ctor",
     "reason": "The window owns the buffer a container reads the file through, made once when a container starts to read a file."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.MediaContainers.Open",
+    "frame": "WispPdf.Codecs.MediaContainers.Open",
     "reason": "The container objects and their tracks are made when a file opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Ogg.OggContainer.TryOpen",
+    "frame": "WispPdf.Codecs.Ogg.OggContainer.TryOpen",
     "reason": "Probing for an Ogg file reads its first page and makes the objects of a container that is kept only when the file is one."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Ogg.OggPacketReader..ctor",
+    "frame": "WispPdf.Codecs.Ogg.OggPacketReader..ctor",
     "reason": "The packet reader owns the buffers that join the pieces of a packet, made once for a file."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Mp4.Mp4Container.Build",
+    "frame": "WispPdf.Codecs.Mp4.Mp4Container.Build",
     "reason": "Opening a file reads its movie box and lists every sample of every track, which makes the arrays that seeking and reading use."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Mp4.Mp4Container.BucketByTrack",
+    "frame": "WispPdf.Codecs.Mp4.Mp4Container.BucketByTrack",
     "reason": "The per-track lists of samples are made once when a file opens, for seeking."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Mp4.Mp4Movie.ReadTrack",
+    "frame": "WispPdf.Codecs.Mp4.Mp4Movie.ReadTrack",
     "reason": "Each track of the movie box makes its track record when the file opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Mp4.Mp4SampleEntries",
+    "frame": "WispPdf.Codecs.Mp4.Mp4SampleEntries",
     "reason": "The decoder configuration of a track is copied out of the movie box once when the file opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Mp4.Mp4SampleList",
+    "frame": "WispPdf.Codecs.Mp4.Mp4SampleList",
     "reason": "The sample list is a set of arrays sized to the file's samples, made and put in file order once when the file opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Matroska.MatroskaContainer..ctor",
+    "frame": "WispPdf.Codecs.Matroska.MatroskaContainer..ctor",
     "reason": "The container owns the arrays its tracks, time shifts and seeking use, made once when the file opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Matroska.MatroskaContainer.TryOpen",
+    "frame": "WispPdf.Codecs.Matroska.MatroskaContainer.TryOpen",
     "reason": "Opening makes the container object once the file is found to be Matroska."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Matroska.MatroskaContainer.ReadLayout",
+    "frame": "WispPdf.Codecs.Matroska.MatroskaContainer.ReadLayout",
     "reason": "Opening reads the layout of the file: the tracks, the segment information and the clusters."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Matroska.MatroskaLayoutBuilder",
+    "frame": "WispPdf.Codecs.Matroska.MatroskaLayoutBuilder",
     "reason": "Opening collects the layout of the file in lists that live as long as the container."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Matroska.MatroskaTracks",
+    "frame": "WispPdf.Codecs.Matroska.MatroskaTracks",
     "reason": "Each track entry makes its track record and configuration bytes once when the file opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Matroska.MatroskaTrackFields.Read",
+    "frame": "WispPdf.Codecs.Matroska.MatroskaTrackFields.Read",
     "reason": "The fields of a track entry are collected once when the file opens and turned into the track."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.MediaTrack.<Clone>",
+    "frame": "WispPdf.Codecs.MediaTrack.<Clone>",
     "reason": "A sound track is copied once when the file opens, to add the number of samples its decoder drops at the start."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Matroska.Ebml.ReadString",
+    "frame": "WispPdf.Codecs.Matroska.Ebml.ReadString",
     "reason": "The codec name and document type are read once when the file opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Mp4.Mp4TrackInfo",
+    "frame": "WispPdf.Codecs.Mp4.Mp4TrackInfo",
     "reason": "A track record is copied once when the file opens, to add the defaults the movie extends box gives its samples."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Mp4.Mp4TopLevel.List",
+    "frame": "WispPdf.Codecs.Mp4.Mp4TopLevel.List",
     "reason": "The list of the file's top level boxes is made once when the file opens."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Codecs.Opus.SilkResampler",
+    "frame": "WispPdf.Codecs.Opus.SilkResampler",
     "reason": "The resampler keeps its filter history between frames, so it belongs to the stream."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Ocr.Layout.WordBuilder.Add",
+    "frame": "WispPdf.Ocr.Layout.WordBuilder.Add",
     "reason": "The text of each recognised word is a new string, because the word is the result handed to the caller. There is one for each word on the page, none for any step of the network."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Ocr.Layout.PageReader.ReadLine",
+    "frame": "WispPdf.Ocr.Layout.PageReader.ReadLine",
     "reason": "The text of each recognised word is a new string, because the word is the result handed to the caller. There is one for each word on the page, none for any step of the network."
   },
   {
-    "type": "Entry[HyperPdf.Skia.Fonts.FontManagerImpl+BundledKey,HyperPdf.Skia.Fonts.SkiaTypeface][]",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
-    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see HyperPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
+    "type": "Entry[WispPdf.Skia.Fonts.FontManagerImpl+BundledKey,WispPdf.Skia.Fonts.SkiaTypeface][]",
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
+    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see WispPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
   },
   {
     "type": "System.Object",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
-    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see HyperPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
+    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see WispPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
   },
   {
     "type": "SkiaSharp.SKTypeface",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
-    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see HyperPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
+    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see WispPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
   },
   {
     "type": "SkiaSharp.SKData",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
     "reason": "The font file is decoded from the assembly resource once per face and handed to Skia, which keeps its own copy for the typeface's life."
   },
   {
     "type": "System.WeakReference",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
-    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see HyperPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
+    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see WispPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
-    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see HyperPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
+    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see WispPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
   },
   {
     "type": "Entry[System.IntPtr,System.WeakReference][]",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
-    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see HyperPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
+    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see WispPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
   },
   {
-    "type": "HyperPdf.Skia.Fonts.SkiaTypeface",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
-    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see HyperPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
+    "type": "WispPdf.Skia.Fonts.SkiaTypeface",
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl.TryBundled(class System.String,bool,bool)",
+    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see WispPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
   },
   {
     "type": "SkiaSharp.SKFontStyle",
-    "frame": "HyperPdf.Skia.Fonts.SkiaTypeface..ctor(class SkiaSharp.SKTypeface,value class Avalonia.Media.FontSimulations)",
-    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see HyperPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
+    "frame": "WispPdf.Skia.Fonts.SkiaTypeface..ctor(class SkiaSharp.SKTypeface,value class Avalonia.Media.FontSimulations)",
+    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see WispPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
   },
   {
     "type": "System.Object",
-    "frame": "HyperPdf.Skia.Fonts.SkiaTypeface..ctor(class SkiaSharp.SKTypeface,value class Avalonia.Media.FontSimulations)",
-    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see HyperPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
+    "frame": "WispPdf.Skia.Fonts.SkiaTypeface..ctor(class SkiaSharp.SKTypeface,value class Avalonia.Media.FontSimulations)",
+    "reason": "Made once, the first time the editor shows text in one of the app's own fonts (about 0.6 ms), then kept for the life of the font manager. Repeated requests allocate 0 B (see WispPdfSkiaBundledFontBenchmarks.RepeatedRequests)."
   },
   {
     "type": "ManifestResourceStream",
@@ -4661,37 +4661,37 @@
   },
   {
     "type": "System.Threading.Lock",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl..ctor(class HyperPdf.Skia.SkiaOptions)",
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl..ctor(class WispPdf.Skia.SkiaOptions)",
     "reason": "The font manager is made once at start-up and lives as long as the app. The benchmark makes a new one for each call so the first request can be measured, which is the only reason this shows up per operation."
   },
   {
-    "type": "System.Collections.Generic.Dictionary`2[HyperPdf.Skia.Fonts.FontManagerImpl+FallbackKey,HyperPdf.Skia.Fonts.SkiaTypeface]",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl..ctor(class HyperPdf.Skia.SkiaOptions)",
+    "type": "System.Collections.Generic.Dictionary`2[WispPdf.Skia.Fonts.FontManagerImpl+FallbackKey,WispPdf.Skia.Fonts.SkiaTypeface]",
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl..ctor(class WispPdf.Skia.SkiaOptions)",
     "reason": "The font manager is made once at start-up and lives as long as the app. The benchmark makes a new one for each call so the first request can be measured, which is the only reason this shows up per operation."
   },
   {
-    "type": "System.Collections.Generic.Dictionary`2[HyperPdf.Skia.Fonts.FontManagerImpl+BundledKey,HyperPdf.Skia.Fonts.SkiaTypeface]",
-    "frame": "HyperPdf.Skia.Fonts.FontManagerImpl..ctor(class HyperPdf.Skia.SkiaOptions)",
+    "type": "System.Collections.Generic.Dictionary`2[WispPdf.Skia.Fonts.FontManagerImpl+BundledKey,WispPdf.Skia.Fonts.SkiaTypeface]",
+    "frame": "WispPdf.Skia.Fonts.FontManagerImpl..ctor(class WispPdf.Skia.SkiaOptions)",
     "reason": "The font manager is made once at start-up and lives as long as the app. The benchmark makes a new one for each call so the first request can be measured, which is the only reason this shows up per operation."
   },
   {
-    "type": "HyperPdf.Skia.Fonts.FontManagerImpl",
-    "frame": "HyperPdf.Benchmarks.HyperPdfSkiaBundledFontBenchmarks.FirstRequest()",
+    "type": "WispPdf.Skia.Fonts.FontManagerImpl",
+    "frame": "WispPdf.Benchmarks.WispPdfSkiaBundledFontBenchmarks.FirstRequest()",
     "reason": "The font manager is made once at start-up and lives as long as the app. The benchmark makes a new one for each call so the first request can be measured, which is the only reason this shows up per operation."
   },
   {
-    "type": "HyperPdf.Skia.SkiaOptions",
-    "frame": "HyperPdf.Benchmarks.HyperPdfSkiaBundledFontBenchmarks.Options()",
+    "type": "WispPdf.Skia.SkiaOptions",
+    "frame": "WispPdf.Benchmarks.WispPdfSkiaBundledFontBenchmarks.Options()",
     "reason": "The font manager is made once at start-up and lives as long as the app. The benchmark makes a new one for each call so the first request can be measured, which is the only reason this shows up per operation."
   },
   {
-    "type": "ReactiveUI.ReactivePropertyChangedEventArgs`1[HyperPdf.ViewModels.Viewing.DocumentTabViewModel]",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.set_CurrentPageIndex",
+    "type": "ReactiveUI.ReactivePropertyChangedEventArgs`1[WispPdf.ViewModels.Viewing.DocumentTabViewModel]",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.set_CurrentPageIndex",
     "reason": "ReactiveUI wiring: a reactive property raises its changing and changed notifications with one event arguments object each, which the page canvas, the page box and the form and layer panels observe. The notifications are the view model's interface to the UI."
   },
   {
-    "type": "ReactiveUI.ReactivePropertyChangedEventArgs`1[HyperPdf.ViewModels.Viewing.DocumentTabViewModel]",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.set_PageEntry",
+    "type": "ReactiveUI.ReactivePropertyChangedEventArgs`1[WispPdf.ViewModels.Viewing.DocumentTabViewModel]",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.set_PageEntry",
     "reason": "ReactiveUI wiring: the page box text is a reactive property, so a change raises its notifications with an event arguments object. The text itself is the page's label, which the document keeps."
   },
   {
@@ -4830,8 +4830,8 @@
     "reason": "The operators an edit adds to the page are kept in the content until they are written, in one array sized for them."
   },
   {
-    "type": "HyperPdf.Core.Documents.PageObjectInfo[]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentPageContentEditing.ReadObjectsAsync",
+    "type": "WispPdf.Core.Documents.PageObjectInfo[]",
+    "frame": "WispPdf.Engine.WispPdfDocumentPageContentEditing.ReadObjectsAsync",
     "reason": "The list of what a page is made of is the result handed to the viewer, made once at its exact size. The viewer keeps it for hit testing until the page changes."
   },
   {
@@ -5381,7 +5381,7 @@
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Core.Documents.ParagraphFinder.FindLined",
+    "frame": "WispPdf.Core.Documents.ParagraphFinder.FindLined",
     "reason": "The numbers of the lines of the paragraph, which are the result of the search and are as many as the paragraph has lines. The room the search works in is borrowed from the array pool."
   },
   {
@@ -5551,57 +5551,57 @@
   },
   {
     "type": "ObjectEdit[]",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentPageContentEditing.EditAsync",
+    "frame": "WispPdf.Engine.WispPdfDocumentPageContentEditing.EditAsync",
     "reason": "One edit is handed to the path that applies several as an array of one, once for each edit the user makes; the edit is a large value that cannot be passed by reference across the await that prepares the page."
   },
   {
     "type": "System.Func",
-    "frame": "HyperPdf.Engine.HyperPdfPageContentEditorService.",
+    "frame": "WispPdf.Engine.WispPdfPageContentEditorService.",
     "reason": "ReactiveUI.Primitives wiring: each read or edit of a page's objects is a cold signal made with Signal.FromAsync, which holds the work to start as a delegate, once for each read or edit the user makes."
   },
   {
     "type": "ReactiveUI.Primitives.Advanced.FromAsyncSignal",
-    "frame": "HyperPdf.Engine.HyperPdfPageContentEditorService.",
+    "frame": "WispPdf.Engine.WispPdfPageContentEditorService.",
     "reason": "ReactiveUI.Primitives wiring: the cold signal Signal.FromAsync returns for one read or edit of a page's objects, once for each read or edit the user makes."
   },
   {
     "type": "<>c__DisplayClass",
-    "frame": "HyperPdf.Engine.HyperPdfPageContentEditorService.",
+    "frame": "WispPdf.Engine.WispPdfPageContentEditorService.",
     "reason": "ReactiveUI.Primitives wiring: the page, the object and the change of one read or edit, kept for the signal that starts the work when it is subscribed to, once for each read or edit the user makes."
   },
   {
     "type": "System.Threading.Tasks.Task",
-    "frame": "HyperPdf.Engine.HyperPdfPageContentEditorService",
+    "frame": "WispPdf.Engine.WispPdfPageContentEditorService",
     "reason": "The task of one asynchronous read of a page's objects, whose result is the list the caller asked for, once for each read."
   },
   {
     "type": "System.Func",
-    "frame": "HyperPdf.Engine.HyperPdfPageManager.Undo",
+    "frame": "WispPdf.Engine.WispPdfPageManager.Undo",
     "reason": "ReactiveUI.Primitives wiring: an undo is a cold signal made with Signal.FromAsync, which holds the work to start as a delegate, once for each undo the user makes."
   },
   {
     "type": "ReactiveUI.Primitives.Advanced.FromAsyncSignal",
-    "frame": "HyperPdf.Engine.HyperPdfPageManager.Undo",
+    "frame": "WispPdf.Engine.WispPdfPageManager.Undo",
     "reason": "ReactiveUI.Primitives wiring: the cold signal Signal.FromAsync returns for one undo, once for each undo the user makes."
   },
   {
     "type": "ReactiveUI.Primitives.",
-    "frame": "HyperPdf.Benchmarks.PageContentEditBenchmarks.",
+    "frame": "WispPdf.Benchmarks.PageContentEditBenchmarks.",
     "reason": "ReactiveUI.Primitives wiring of the benchmark itself: it awaits the signal of each read, edit and undo with ToTask, which subscribes once and makes the subscription, its lifetime and its completion for that one await. The viewer subscribes the same way, once for each read or edit the user makes."
   },
   {
     "type": "System.Action",
-    "frame": "HyperPdf.Benchmarks.PageContentEditBenchmarks.",
+    "frame": "WispPdf.Benchmarks.PageContentEditBenchmarks.",
     "reason": "ReactiveUI.Primitives wiring of the benchmark itself: the handlers ToTask subscribes with for the value, the error and the end of the one signal it awaits."
   },
   {
     "type": "System.Threading.",
-    "frame": "HyperPdf.Benchmarks.PageContentEditBenchmarks.",
+    "frame": "WispPdf.Benchmarks.PageContentEditBenchmarks.",
     "reason": "ReactiveUI.Primitives wiring of the benchmark itself: the task, its completion source and the cancellation source ToTask makes to await one signal."
   },
   {
     "type": "<>c__DisplayClass",
-    "frame": "HyperPdf.Benchmarks.PageContentEditBenchmarks.",
+    "frame": "WispPdf.Benchmarks.PageContentEditBenchmarks.",
     "reason": "ReactiveUI.Primitives wiring of the benchmark itself: the state ToTask keeps for the one signal it awaits."
   },
   {
@@ -5661,62 +5661,62 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.set_IsSelected(",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.set_IsSelected(",
     "reason": "Selecting a tab raises its IsSelected property, and the tab's own WhenChanged(IsSelected).DistinctUntilChanged().SwitchMap chain starts the work a selected tab does and ends the work of the tab left. This object is part of that ReactiveUI.Primitives chain and lives while the tab is selected."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.<.ctor>",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.<.ctor>",
     "reason": "Selecting a tab starts its selected work through the SwitchMap in the tab's constructor: Signal.Using(StartSelectedWork, work => work.Loading). This object is part of that ReactiveUI.Primitives chain and lives while the tab is selected."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel+SelectedWork",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel+SelectedWork",
     "reason": "A selected tab runs its open, search and rendering work under one token, which SelectedWork owns and cancels when the tab is left. This object is that work or part of its ReactiveUI.Primitives loading signal, made once for each time the tab is selected."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.StartSelectedWork(",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.StartSelectedWork(",
     "reason": "A selected tab runs its open, search and rendering work under one token, which SelectedWork owns and cancels when the tab is left. This object is made once for each time the tab is selected."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.EnsureLoaded(",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.EnsureLoaded(",
     "reason": "A selected tab makes sure its document is loaded: EnsureLoaded gives a ReactiveUI.Primitives signal that returns at once when the document is open. This object is that signal, made once for each time the tab is selected."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.MainViewModel.set_SelectedTab(",
+    "frame": "WispPdf.ViewModels.MainViewModel.set_SelectedTab(",
     "reason": "Selecting a tab raises the main view model's SelectedTab property, and its WhenChanged(SelectedTab) chains (the window title's SwitchMap, the selection bookkeeping and the control changes) move to the new tab. This object is part of those ReactiveUI.Primitives chains and lives until another tab is selected."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.MainViewModel.RaiseWindowTitle(",
+    "frame": "WispPdf.ViewModels.MainViewModel.RaiseWindowTitle(",
     "reason": "Selecting a tab changes the window title, which the main view model raises as a property change for its WhenChanged followers. This object is the event of that ReactiveUI change, made once for each tab selected."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Core.Rendering.NeighbourPagePreparer.",
+    "frame": "WispPdf.Core.Rendering.NeighbourPagePreparer.",
     "reason": "Showing another tab moves the reader to another document and page, so the neighbour page preparer starts one new run for it: Signal.Timer for the pause, then Do, SwitchMap over the neighbouring pages, Catch and Finally, with a ReplaySignal that tells followers when the run ends. This object is part of that ReactiveUI.Primitives chain. It is made once for each page the reader settles on, never for a frame, and ends when the run does. One long lived chain fed by a subject would still make the inner run for each page, because each run carries its own document, page and cancellation."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.MainViewModel+<>c.<.ctor>",
+    "frame": "WispPdf.ViewModels.MainViewModel+<>c.<.ctor>",
     "reason": "Selecting a tab moves the main view model's own WhenChanged(SelectedTab) chains to the new tab. This object is part of one of those ReactiveUI.Primitives chains and lives until another tab is selected."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel..ctor(class HyperPdf.Core.Documents.DocumentSource,class HyperPdf.ViewModels.Services.AppServices)",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel..ctor(class WispPdf.Core.Documents.DocumentSource,class WispPdf.ViewModels.Services.AppServices)",
     "reason": "Opening a document makes its tab. The tab's constructor makes the tab's commands and its own ReactiveUI chains: WhenChanged over the page, zoom and selection properties, the ToProperty helpers such as ContentVersion, and the SwitchMap that starts and ends the work of a selected tab. This object is the tab's own state or part of one of those ReactiveUI.Primitives chains. It is made once for each tab opened and lives until the tab closes."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.KeepSignal(class System.Object,class System.Func`2<class HyperPdf.ViewModels.Viewing.DocumentTabViewModel,class ReactiveUI.Primitives.ConnectableSignal`1<!!0>>)",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.KeepSignal(class System.Object,class System.Func`2<class WispPdf.ViewModels.Viewing.DocumentTabViewModel,class ReactiveUI.Primitives.ConnectableSignal`1<!!0>>)",
     "reason": "The first time a tab is shown it makes the merged signals the window and the canvas follow (control changes, mark redraws, canvas redraws and layout settings) and keeps them connected with Publish and Connect. This object is one of the WhenChanged subscriptions behind those signals. They are made once for the tab and reused each time it is shown again, which is what a tab switch saves."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.FormFilling.FormsViewModel..ctor(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel)",
+    "frame": "WispPdf.ViewModels.FormFilling.FormsViewModel..ctor(class WispPdf.ViewModels.Viewing.DocumentTabViewModel)",
     "reason": "Opening a document makes the view model of its form fields, which the tab's content version follows. The constructor makes its ReactiveCommands and WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened."
   },
   {
@@ -5726,12 +5726,12 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_Annotations()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_Annotations()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_ContentEdit()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_ContentEdit()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
@@ -5756,17 +5756,17 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Markup.AnnotationsViewModel.WatchTextFormat()",
+    "frame": "WispPdf.ViewModels.Markup.AnnotationsViewModel.WatchTextFormat()",
     "reason": "Opening a document makes the view models of its marking tools: annotations, content editing, fill and sign, page tools, and the compare and sanitise tools the page management reads. The constructor makes the tool's ReactiveCommands and its WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Markup.AnnotationsViewModel..ctor(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel)",
+    "frame": "WispPdf.ViewModels.Markup.AnnotationsViewModel..ctor(class WispPdf.ViewModels.Viewing.DocumentTabViewModel)",
     "reason": "Opening a document makes the view models of its marking tools: annotations, content editing, fill and sign, page tools, and the compare and sanitise tools the page management reads. The constructor makes the tool's ReactiveCommands and its WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_Forms()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_Forms()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
@@ -5776,7 +5776,7 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_FillAndSign()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_FillAndSign()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
@@ -5786,22 +5786,22 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Sidebar.LayersViewModel..ctor(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel)",
+    "frame": "WispPdf.ViewModels.Sidebar.LayersViewModel..ctor(class WispPdf.ViewModels.Viewing.DocumentTabViewModel)",
     "reason": "Opening a document makes the view models of the side panel lists the tab reads to show the document: layers, attachments and media. The constructor makes the list's ReactiveCommands and WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_Layers()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_Layers()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_Media()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_Media()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_Attachments()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_Attachments()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
@@ -5811,7 +5811,7 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_Signatures()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_Signatures()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
@@ -5821,27 +5821,27 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.FormFilling.FormsViewModel.get_PageTurnedCommand()",
+    "frame": "WispPdf.ViewModels.FormFilling.FormsViewModel.get_PageTurnedCommand()",
     "reason": "Opening a document makes the view model of its form fields, which the tab's content version follows. The constructor makes its ReactiveCommands and WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Sidebar.DocumentMediaViewModel.get_OpenSelectedCommand()",
+    "frame": "WispPdf.ViewModels.Sidebar.DocumentMediaViewModel.get_OpenSelectedCommand()",
     "reason": "Opening a document makes the view models of the side panel lists the tab reads to show the document: layers, attachments and media. The constructor makes the list's ReactiveCommands and WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Markup.AnnotationsViewModel.get_MarkSelectionCommand()",
+    "frame": "WispPdf.ViewModels.Markup.AnnotationsViewModel.get_MarkSelectionCommand()",
     "reason": "Opening a document makes the view models of its marking tools: annotations, content editing, fill and sign, page tools, and the compare and sanitise tools the page management reads. The constructor makes the tool's ReactiveCommands and its WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Markup.AnnotationsViewModel.get_GoToCommand()",
+    "frame": "WispPdf.ViewModels.Markup.AnnotationsViewModel.get_GoToCommand()",
     "reason": "Opening a document makes the view models of its marking tools: annotations, content editing, fill and sign, page tools, and the compare and sanitise tools the page management reads. The constructor makes the tool's ReactiveCommands and its WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_SubmitPasswordCommand()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_SubmitPasswordCommand()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
@@ -5851,17 +5851,17 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.PartChanges(class System.Func`2<!!0,class System.IObservable`1<value class ReactiveUI.Primitives.RxVoid>>)",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.PartChanges(class System.Func`2<!!0,class System.IObservable`1<value class ReactiveUI.Primitives.RxVoid>>)",
     "reason": "A part of the tab that is made on first use is followed from when it is made: MadeParts, OfType, Take and SwitchMap. This object is part of that ReactiveUI.Primitives chain, made once for each kept signal of the tab. It stands in place of the part itself and its property subscriptions, which are no longer made for a tab that never uses the part."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_FileWatch()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_FileWatch()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.set_Title(class System.String)",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.set_Title(class System.String)",
     "reason": "Opening a document names its tab, and the change is raised to the tab's ReactiveUI followers. This object is the event of that change, made once for each tab opened."
   },
   {
@@ -5871,37 +5871,37 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_Printing()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_Printing()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_Links()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_Links()",
     "reason": "The tab makes this part or command the first time it is read, and keeps it until the tab closes. Opening a document reads the parts the tab needs to show its first page: annotations, forms, layers, attachments, media, signatures, links, printing and the file watch. This object is that part, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.get_MadeParts()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.get_MadeParts()",
     "reason": "The tab keeps one ReplaySignal of the parts it makes on first use, so a window can answer a part's questions from when the part exists. It is made once for each tab."
   },
   {
-    "type": "HyperPdf.Core.Documents.DocumentSource",
-    "frame": "HyperPdf.Core.Documents.DocumentPool.Create(class System.String,class System.String)",
+    "type": "WispPdf.Core.Documents.DocumentSource",
+    "frame": "WispPdf.Core.Documents.DocumentPool.Create(class System.String,class System.String)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
     "type": "Entry[System.Int32,System.Int64][]",
-    "frame": "HyperPdf.Core.Rendering.RenderScheduler.Invalidate(int32,int32)",
+    "frame": "WispPdf.Core.Rendering.RenderScheduler.Invalidate(int32,int32)",
     "reason": "Opening a document drops any pictures waiting for the tab shown before. This object is the list of the requests dropped, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Markup.FillAndSignViewModel..ctor(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel,class HyperPdf.ViewModels.Services.AppServices)",
+    "frame": "WispPdf.ViewModels.Markup.FillAndSignViewModel..ctor(class WispPdf.ViewModels.Viewing.DocumentTabViewModel,class WispPdf.ViewModels.Services.AppServices)",
     "reason": "Opening a document makes the view models of its marking tools: annotations, content editing, fill and sign, page tools, and the compare and sanitise tools the page management reads. The constructor makes the tool's ReactiveCommands and its WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Markup.PageContentEditViewModel..ctor(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel)",
+    "frame": "WispPdf.ViewModels.Markup.PageContentEditViewModel..ctor(class WispPdf.ViewModels.Viewing.DocumentTabViewModel)",
     "reason": "Opening a document makes the view models of its marking tools: annotations, content editing, fill and sign, page tools, and the compare and sanitise tools the page management reads. The constructor makes the tool's ReactiveCommands and its WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
@@ -5911,12 +5911,12 @@
   },
   {
     "type": "HyperPdfLibrary.Document.PdfOpenOptions",
-    "frame": "HyperPdf.Engine.HyperPdfEngine.OpenCoreAsync(class HyperPdf.Engine.HyperPdfEngine,class System.String,class System.String,class System.Security.Cryptography.X509Certificates.X509Certificate2,value class System.Threading.CancellationToken)",
+    "frame": "WispPdf.Engine.WispPdfEngine.OpenCoreAsync(class WispPdf.Engine.WispPdfEngine,class System.String,class System.String,class System.Security.Cryptography.X509Certificates.X509Certificate2,value class System.Threading.CancellationToken)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.MainViewModel.ToLocalPath(class System.String)",
+    "frame": "WispPdf.ViewModels.MainViewModel.ToLocalPath(class System.String)",
     "reason": "Opening a document adds its tab to the window: the main view model resolves the path, makes the tab and selects it, and its WhenChanged(SelectedTab) chains move to the new tab. This object is part of that work or of those ReactiveUI.Primitives chains, made once for each document opened."
   },
   {
@@ -5925,13 +5925,13 @@
     "reason": "Opening a document reads its file through a byte source with pooled pages. This object is the source's state for the new file or a buffer the pool had to grow, made once for each document opened."
   },
   {
-    "type": "RuntimeAsyncTask`1[HyperPdf.Core.Documents.IDocument]",
-    "frame": "HyperPdf.Engine.HyperPdfEngine+<>c__DisplayClass19_0.<Load>b__0(value class System.Threading.CancellationToken)",
+    "type": "RuntimeAsyncTask`1[WispPdf.Core.Documents.IDocument]",
+    "frame": "WispPdf.Engine.WispPdfEngine+<>c__DisplayClass19_0.<Load>b__0(value class System.Threading.CancellationToken)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Annotations.AnnotationChange]",
-    "frame": "HyperPdf.Core.Annotations.AnnotationHistory..ctor()",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Annotations.AnnotationChange]",
+    "frame": "WispPdf.Core.Annotations.AnnotationHistory..ctor()",
     "reason": "Opening a document makes the tab's history of annotation edits, for undo. It is made once for each tab opened."
   },
   {
@@ -5940,38 +5940,38 @@
     "reason": "Opening a document reads the text of its first page to find web links for the reader. This object is the page's text, its styles or the parser's scratch, made once for each page whose links are read."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Navigation.DocumentPosition]",
-    "frame": "HyperPdf.Core.Navigation.NavigationHistory..ctor()",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Navigation.DocumentPosition]",
+    "frame": "WispPdf.Core.Navigation.NavigationHistory..ctor()",
     "reason": "Opening a document makes the tab's history of the places the reader has been. It is made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Signing.SignaturesViewModel..ctor(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel,class HyperPdf.ViewModels.Services.AppServices)",
+    "frame": "WispPdf.ViewModels.Signing.SignaturesViewModel..ctor(class WispPdf.ViewModels.Viewing.DocumentTabViewModel,class WispPdf.ViewModels.Services.AppServices)",
     "reason": "Opening a document makes the view model of its signatures, which is refreshed when the document loads. This object is that state or part of its ReactiveUI.Primitives chains, made once for each tab opened."
   },
   {
-    "type": "System.Func`2[HyperPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid],ReactiveUI.Primitives.RxVoid]",
+    "type": "System.Func`2[WispPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid],ReactiveUI.Primitives.RxVoid]",
     "frame": "HyperPresentation.Core.Reactive.LazySequence+<>c__0`1[ReactiveUI.Primitives.RxVoid].<Concat>b__0_0(class System.Collections.Generic.IEnumerator`1<class System.IObservable`1<!0>>)",
     "reason": "Opening a document prepares the pages beside the one shown, one after another: LazySequence.Concat subscribes to each page's preparation in turn. This object is part of that ReactiveUI.Primitives chain, made once for each page the reader settles on."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.TabFileWatch..ctor(class HyperPdf.Core.Documents.FolderWatches)",
+    "frame": "WispPdf.ViewModels.Viewing.TabFileWatch..ctor(class WispPdf.Core.Documents.FolderWatches)",
     "reason": "Opening a document starts watching its file for changes made outside the viewer, through the shared folder watch: Publish, RefCount and Throttle. This object is part of that ReactiveUI.Primitives chain, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Sidebar.AttachmentsViewModel..ctor(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel)",
+    "frame": "WispPdf.ViewModels.Sidebar.AttachmentsViewModel..ctor(class WispPdf.ViewModels.Viewing.DocumentTabViewModel)",
     "reason": "Opening a document makes the view models of the side panel lists the tab reads to show the document: layers, attachments and media. The constructor makes the list's ReactiveCommands and WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "System.Func`2[System.Int32,ReactiveUI.Primitives.RxVoid]",
-    "frame": "HyperPdf.Core.Rendering.NeighbourPagePreparer+<>c__DisplayClass27_0.<Run>b__1(int64)",
+    "frame": "WispPdf.Core.Rendering.NeighbourPagePreparer+<>c__DisplayClass27_0.<Run>b__1(int64)",
     "reason": "Opening a document shows its first page, so the neighbour page preparer starts one run for it: Signal.Timer, Do, SwitchMap over the neighbouring pages, Catch and Finally. This object is part of that ReactiveUI.Primitives chain or the order of the pages it visits, made once for each page the reader settles on."
   },
   {
     "type": "System.Uri",
-    "frame": "HyperPdf.Http.Remote.RemoteDocumentDownloader.IsRemote(class System.String,class System.Uri&)",
+    "frame": "WispPdf.Http.Remote.RemoteDocumentDownloader.IsRemote(class System.String,class System.Uri&)",
     "reason": "Opening a document checks whether its path is a web address. This object is the parsed address the check makes, once for each document opened."
   },
   {
@@ -5981,7 +5981,7 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.TabFileLinks..ctor(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel)",
+    "frame": "WispPdf.ViewModels.Viewing.TabFileLinks..ctor(class WispPdf.ViewModels.Viewing.DocumentTabViewModel)",
     "reason": "Opening a document makes the tab's links to other files, whose questions the window answers. This object is that state, made once for each tab opened."
   },
   {
@@ -5995,28 +5995,28 @@
     "reason": "Opening a document reads the text of its first page to find web links for the reader. This object is the page's text, its styles or the parser's scratch, made once for each page whose links are read."
   },
   {
-    "type": "System.Action`1[HyperPdf.Core.Documents.IDocument]",
-    "frame": "HyperPdf.Core.Documents.DocumentPool+<>c__DisplayClass18_0.<Load>b__0()",
+    "type": "System.Action`1[WispPdf.Core.Documents.IDocument]",
+    "frame": "WispPdf.Core.Documents.DocumentPool+<>c__DisplayClass18_0.<Load>b__0()",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
-    "type": "System.Func`1[System.IObservable`1[HyperPdf.Core.Documents.IDocument]]",
-    "frame": "HyperPdf.Core.Documents.DocumentSource.LoadIfNeeded(class HyperPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "type": "System.Func`1[System.IObservable`1[WispPdf.Core.Documents.IDocument]]",
+    "frame": "WispPdf.Core.Documents.DocumentSource.LoadIfNeeded(class WispPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
-    "type": "System.Func`2[HyperPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid],System.Boolean]",
+    "type": "System.Func`2[WispPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid],System.Boolean]",
     "frame": "HyperPresentation.Core.Reactive.LazySequence+<>c__0`1[ReactiveUI.Primitives.RxVoid].<Concat>b__0_0(class System.Collections.Generic.IEnumerator`1<class System.IObservable`1<!0>>)",
     "reason": "Opening a document prepares the pages beside the one shown, one after another: LazySequence.Concat subscribes to each page's preparation in turn. This object is part of that ReactiveUI.Primitives chain, made once for each page the reader settles on."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Markup.AnnotationsViewModel.LoadFontFamilies()",
+    "frame": "WispPdf.ViewModels.Markup.AnnotationsViewModel.LoadFontFamilies()",
     "reason": "Opening a document makes the view models of its marking tools: annotations, content editing, fill and sign, page tools, and the compare and sanitise tools the page management reads. The constructor makes the tool's ReactiveCommands and its WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.MainViewModel.OpenOrFind(class System.String,int32)",
+    "frame": "WispPdf.ViewModels.MainViewModel.OpenOrFind(class System.String,int32)",
     "reason": "Opening a document adds its tab to the window: the main view model resolves the path, makes the tab and selects it, and its WhenChanged(SelectedTab) chains move to the new tab. This object is part of that work or of those ReactiveUI.Primitives chains, made once for each document opened."
   },
   {
@@ -6025,28 +6025,28 @@
     "reason": "Opening a document reads its file through a byte source with pooled pages. This object is the source's state for the new file or a buffer the pool had to grow, made once for each document opened."
   },
   {
-    "type": "System.Func`1[System.IObservable`1[HyperPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid]]]",
+    "type": "System.Func`1[System.IObservable`1[WispPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid]]]",
     "frame": "HyperPresentation.Core.Reactive.LazySequence+<>c__0`1[ReactiveUI.Primitives.RxVoid].<Concat>b__0_0(class System.Collections.Generic.IEnumerator`1<class System.IObservable`1<!0>>)",
     "reason": "Opening a document prepares the pages beside the one shown, one after another: LazySequence.Concat subscribes to each page's preparation in turn. This object is part of that ReactiveUI.Primitives chain, made once for each page the reader settles on."
   },
   {
-    "type": "System.Func`1[System.IObservable`1[HyperPdf.Core.Documents.IDocument]]",
-    "frame": "HyperPdf.Core.Documents.DocumentPool.Load(class HyperPdf.Core.Documents.DocumentSource,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "type": "System.Func`1[System.IObservable`1[WispPdf.Core.Documents.IDocument]]",
+    "frame": "WispPdf.Core.Documents.DocumentPool.Load(class WispPdf.Core.Documents.DocumentSource,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.Load()",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.Load()",
     "reason": "Opening a document loads it once: the tab's Load makes one ReactiveUI.Primitives chain that opens the file with asynchronous reads and then reads its structure on the window thread. This object is part of that chain and ends when the load does."
   },
   {
-    "type": "System.Func`2[System.Threading.CancellationToken,System.Threading.Tasks.Task`1[HyperPdf.Core.Documents.IDocument]]",
-    "frame": "HyperPdf.Engine.HyperPdfEngine.Load(class System.String,class System.String)",
+    "type": "System.Func`2[System.Threading.CancellationToken,System.Threading.Tasks.Task`1[WispPdf.Core.Documents.IDocument]]",
+    "frame": "WispPdf.Engine.WispPdfEngine.Load(class System.String,class System.String)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
-    "type": "System.Func`2[HyperPdf.Core.Documents.IDocument,HyperPdf.Core.Documents.IDocument]",
-    "frame": "HyperPdf.Core.Documents.DocumentSource.LoadCold(class HyperPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "type": "System.Func`2[WispPdf.Core.Documents.IDocument,WispPdf.Core.Documents.IDocument]",
+    "frame": "WispPdf.Core.Documents.DocumentSource.LoadCold(class WispPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
@@ -6055,33 +6055,33 @@
     "reason": "Opening a document reads the text of its first page to find web links for the reader. This object is the page's text, its styles or the parser's scratch, made once for each page whose links are read."
   },
   {
-    "type": "ReactiveUI.Primitives.Advanced.TapSignal`1[HyperPdf.Core.Documents.IDocument]",
-    "frame": "HyperPdf.Core.Documents.DocumentPool+<>c__DisplayClass18_0.<Load>b__0()",
+    "type": "ReactiveUI.Primitives.Advanced.TapSignal`1[WispPdf.Core.Documents.IDocument]",
+    "frame": "WispPdf.Core.Documents.DocumentPool+<>c__DisplayClass18_0.<Load>b__0()",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Sidebar.LayersViewModel+__ReactiveUIHostedEntries+__ReactiveUIHostedBindings.__WhenChanged_7FFFD2BEC1A8ED37(class HyperPdf.ViewModels.Sidebar.LayersViewModel)",
+    "frame": "WispPdf.ViewModels.Sidebar.LayersViewModel+__ReactiveUIHostedEntries+__ReactiveUIHostedBindings.__WhenChanged_7FFFD2BEC1A8ED37(class WispPdf.ViewModels.Sidebar.LayersViewModel)",
     "reason": "Opening a document makes the view models of the side panel lists the tab reads to show the document: layers, attachments and media. The constructor makes the list's ReactiveCommands and WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
     "type": "<>c__DisplayClass18_0",
-    "frame": "HyperPdf.Core.Documents.DocumentPool.Load(class HyperPdf.Core.Documents.DocumentSource,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "frame": "WispPdf.Core.Documents.DocumentPool.Load(class WispPdf.Core.Documents.DocumentSource,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
     "type": "<>c__DisplayClass48_0",
-    "frame": "HyperPdf.Core.Documents.DocumentSource.LoadIfNeeded(class HyperPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "frame": "WispPdf.Core.Documents.DocumentSource.LoadIfNeeded(class WispPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
     "type": "<>c__DisplayClass19_0",
-    "frame": "HyperPdf.Engine.HyperPdfEngine.Load(class System.String,class System.String)",
+    "frame": "WispPdf.Engine.WispPdfEngine.Load(class System.String,class System.String)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
-    "type": "ReactiveUI.Primitives.Advanced.WitnessOnSignal`1[HyperPdf.Core.Documents.IDocument]",
-    "frame": "HyperPdf.Core.Documents.DocumentSource.LoadCold(class HyperPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "type": "ReactiveUI.Primitives.Advanced.WitnessOnSignal`1[WispPdf.Core.Documents.IDocument]",
+    "frame": "WispPdf.Core.Documents.DocumentSource.LoadCold(class WispPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
@@ -6091,7 +6091,7 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.OwnershipMixins.OwnLatest(class System.IObservable`1<!!0>)",
+    "frame": "WispPdf.ViewModels.OwnershipMixins.OwnLatest(class System.IObservable`1<!!0>)",
     "reason": "A view model hands a subscription it starts to its own lifetime, which releases it when the tab closes. This object is the slot that holds the latest subscription, made once for each tab opened."
   },
   {
@@ -6101,41 +6101,41 @@
   },
   {
     "type": "System.Threading.Lock",
-    "frame": "HyperPdf.Engine.HyperPdfDocument..ctor(class HyperPdfLibrary.Document.PdfDocument,class System.String,class System.TimeProvider,class System.Lazy`1<class HyperPdf.Engine.TextBoxFontState>)",
+    "frame": "WispPdf.Engine.WispPdfDocument..ctor(class HyperPdfLibrary.Document.PdfDocument,class System.String,class System.TimeProvider,class System.Lazy`1<class WispPdf.Engine.TextBoxFontState>)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Output.TabPrintingViewModel..ctor(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel)",
+    "frame": "WispPdf.ViewModels.Output.TabPrintingViewModel..ctor(class WispPdf.ViewModels.Viewing.DocumentTabViewModel)",
     "reason": "Opening a document makes the tab's printing view model, whose question the window answers. This object is that state or its ReactiveCommand, made once for each tab opened."
   },
   {
-    "type": "TakeWhileSignal`1[HyperPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid]]",
+    "type": "TakeWhileSignal`1[WispPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid]]",
     "frame": "HyperPresentation.Core.Reactive.LazySequence+<>c__0`1[ReactiveUI.Primitives.RxVoid].<Concat>b__0_0(class System.Collections.Generic.IEnumerator`1<class System.IObservable`1<!0>>)",
     "reason": "Opening a document prepares the pages beside the one shown, one after another: LazySequence.Concat subscribes to each page's preparation in turn. This object is part of that ReactiveUI.Primitives chain, made once for each page the reader settles on."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.MainViewModel.Open(class System.Collections.Generic.IEnumerable`1<class System.String>)",
+    "frame": "WispPdf.ViewModels.MainViewModel.Open(class System.Collections.Generic.IEnumerable`1<class System.String>)",
     "reason": "Opening a document adds its tab to the window: the main view model resolves the path, makes the tab and selects it, and its WhenChanged(SelectedTab) chains move to the new tab. This object is part of that work or of those ReactiveUI.Primitives chains, made once for each document opened."
   },
   {
     "type": "ReactiveUI.Primitives.Signals.MapSignal`2[System.Int32,ReactiveUI.Primitives.RxVoid]",
-    "frame": "HyperPdf.Core.Rendering.NeighbourPagePreparer+<>c__DisplayClass27_0.<Run>b__1(int64)",
+    "frame": "WispPdf.Core.Rendering.NeighbourPagePreparer+<>c__DisplayClass27_0.<Run>b__1(int64)",
     "reason": "Opening a document shows its first page, so the neighbour page preparer starts one run for it: Signal.Timer, Do, SwitchMap over the neighbouring pages, Catch and Finally. This object is part of that ReactiveUI.Primitives chain or the order of the pages it visits, made once for each page the reader settles on."
   },
   {
-    "type": "ReactiveUI.Primitives.Advanced.RepeatSourceSignal`1[HyperPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid]]",
+    "type": "ReactiveUI.Primitives.Advanced.RepeatSourceSignal`1[WispPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid]]",
     "frame": "HyperPresentation.Core.Reactive.LazySequence+<>c__0`1[ReactiveUI.Primitives.RxVoid].<Concat>b__0_0(class System.Collections.Generic.IEnumerator`1<class System.IObservable`1<!0>>)",
     "reason": "Opening a document prepares the pages beside the one shown, one after another: LazySequence.Concat subscribes to each page's preparation in turn. This object is part of that ReactiveUI.Primitives chain, made once for each page the reader settles on."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Markup.PageToolsViewModel..ctor()",
+    "frame": "WispPdf.ViewModels.Markup.PageToolsViewModel..ctor()",
     "reason": "Opening a document makes the view models of its marking tools: annotations, content editing, fill and sign, page tools, and the compare and sanitise tools the page management reads. The constructor makes the tool's ReactiveCommands and its WhenChanged chains. This object is that state or part of one of those ReactiveUI.Primitives chains, made once for each tab opened and kept until the tab closes."
   },
   {
-    "type": "ReactiveUI.Primitives.Signals.MapSignal`2[HyperPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid],ReactiveUI.Primitives.RxVoid]",
+    "type": "ReactiveUI.Primitives.Signals.MapSignal`2[WispPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid],ReactiveUI.Primitives.RxVoid]",
     "frame": "HyperPresentation.Core.Reactive.LazySequence+<>c__0`1[ReactiveUI.Primitives.RxVoid].<Concat>b__0_0(class System.Collections.Generic.IEnumerator`1<class System.IObservable`1<!0>>)",
     "reason": "Opening a document prepares the pages beside the one shown, one after another: LazySequence.Concat subscribes to each page's preparation in turn. This object is part of that ReactiveUI.Primitives chain, made once for each page the reader settles on."
   },
@@ -6160,18 +6160,18 @@
     "reason": "Opening a document walks its page tree once to read the page sizes. This object is the scratch of that walk, made once for each document opened."
   },
   {
-    "type": "ReactiveUI.Primitives.Signals.MapSignal`2[HyperPdf.Core.Documents.IDocument,HyperPdf.Core.Documents.IDocument]",
-    "frame": "HyperPdf.Core.Documents.DocumentSource.LoadCold(class HyperPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "type": "ReactiveUI.Primitives.Signals.MapSignal`2[WispPdf.Core.Documents.IDocument,WispPdf.Core.Documents.IDocument]",
+    "frame": "WispPdf.Core.Documents.DocumentSource.LoadCold(class WispPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
-    "type": "ReactiveUI.Primitives.Advanced.FromAsyncSignal`1[HyperPdf.Core.Documents.IDocument]",
-    "frame": "HyperPdf.Engine.HyperPdfEngine.Load(class System.String,class System.String)",
+    "type": "ReactiveUI.Primitives.Advanced.FromAsyncSignal`1[WispPdf.Core.Documents.IDocument]",
+    "frame": "WispPdf.Engine.WispPdfEngine.Load(class System.String,class System.String)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
     "type": "<>c__DisplayClass51_0",
-    "frame": "HyperPdf.Core.Documents.DocumentSource.LoadCold(class HyperPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "frame": "WispPdf.Core.Documents.DocumentSource.LoadCold(class WispPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
@@ -6181,7 +6181,7 @@
   },
   {
     "type": "System.SZGenericArrayEnumerator`1[HyperPdfLibrary.Text.PdfWebLink]",
-    "frame": "HyperPdf.Engine.HyperPdfText.GetWebLinksNative(class HyperPdf.Engine.HyperPdfDocument,int32,class System.Collections.Generic.List`1<value class HyperPdf.Core.Documents.PageLink>)",
+    "frame": "WispPdf.Engine.WispPdfText.GetWebLinksNative(class WispPdf.Engine.WispPdfDocument,int32,class System.Collections.Generic.List`1<value class WispPdf.Core.Documents.PageLink>)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
@@ -6190,8 +6190,8 @@
     "reason": "Opening a document reads the text of its first page to find web links for the reader. This object is the page's text, its styles or the parser's scratch, made once for each page whose links are read."
   },
   {
-    "type": "ReactiveUI.Primitives.Advanced.DeferSignal`1[HyperPdf.Core.Documents.IDocument]",
-    "frame": "HyperPdf.Core.Documents.DocumentPool.Load(class HyperPdf.Core.Documents.DocumentSource,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "type": "ReactiveUI.Primitives.Advanced.DeferSignal`1[WispPdf.Core.Documents.IDocument]",
+    "frame": "WispPdf.Core.Documents.DocumentPool.Load(class WispPdf.Core.Documents.DocumentSource,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
@@ -6200,23 +6200,23 @@
     "reason": "Opening a document prepares the pages beside the one shown, one after another: LazySequence.Concat subscribes to each page's preparation in turn. This object is part of that ReactiveUI.Primitives chain, made once for each page the reader settles on."
   },
   {
-    "type": "ReactiveUI.Primitives.Advanced.DeferSignal`1[HyperPdf.Core.Documents.IDocument]",
-    "frame": "HyperPdf.Core.Documents.DocumentSource.LoadIfNeeded(class HyperPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
+    "type": "ReactiveUI.Primitives.Advanced.DeferSignal`1[WispPdf.Core.Documents.IDocument]",
+    "frame": "WispPdf.Core.Documents.DocumentSource.LoadIfNeeded(class WispPdf.Core.Documents.IDocumentEngine,class ReactiveUI.Primitives.Concurrency.ISequencer)",
     "reason": "Opening a document makes its source and loads it through the document pool: one ReactiveUI.Primitives chain that opens the file off the window thread and hands the document back on it. This object is the source, the pool's entry or part of that chain, made once for each document opened."
   },
   {
-    "type": "ReactiveUI.Primitives.Advanced.DeferSignal`1[HyperPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid]]",
+    "type": "ReactiveUI.Primitives.Advanced.DeferSignal`1[WispPdf.Core.Reactive.SequenceStep`1[ReactiveUI.Primitives.RxVoid]]",
     "frame": "HyperPresentation.Core.Reactive.LazySequence+<>c__0`1[ReactiveUI.Primitives.RxVoid].<Concat>b__0_0(class System.Collections.Generic.IEnumerator`1<class System.IObservable`1<!0>>)",
     "reason": "Opening a document prepares the pages beside the one shown, one after another: LazySequence.Concat subscribes to each page's preparation in turn. This object is part of that ReactiveUI.Primitives chain, made once for each page the reader settles on."
   },
   {
     "type": "CountSignal`1[ReactiveUI.Primitives.RxVoid]",
-    "frame": "HyperPdf.Core.Rendering.NeighbourPagePreparer+<>c__DisplayClass27_0.<Run>b__1(int64)",
+    "frame": "WispPdf.Core.Rendering.NeighbourPagePreparer+<>c__DisplayClass27_0.<Run>b__1(int64)",
     "reason": "Opening a document shows its first page, so the neighbour page preparer starts one run for it: Signal.Timer, Do, SwitchMap over the neighbouring pages, Catch and Finally. This object is part of that ReactiveUI.Primitives chain or the order of the pages it visits, made once for each page the reader settles on."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.OwnershipMixins+<>c__1`1[System.__Canon].<OwnLatest>b__1_0(!0)",
+    "frame": "WispPdf.ViewModels.OwnershipMixins+<>c__1`1[System.__Canon].<OwnLatest>b__1_0(!0)",
     "reason": "A view model hands a subscription it starts to its own lifetime, which releases it when the tab closes. This object is the slot that holds the latest subscription, made once for each tab opened."
   },
   {
@@ -6231,7 +6231,7 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.Benchmarks.TabOpenBenchmarks.OpenAnotherDocument()",
+    "frame": "WispPdf.Benchmarks.TabOpenBenchmarks.OpenAnotherDocument()",
     "reason": "The benchmark hands the path of the document to open to the viewer as a one item list. It is the input of the measured open, not part of the viewer."
   },
   {
@@ -6310,88 +6310,88 @@
     "reason": "Opening a document reads the text of its first page to find web links for the reader. This object is the page's text, its styles or the parser's scratch, made once for each page whose links are read."
   },
   {
-    "type": "HyperPdf.Engine.HyperPdfDocument",
-    "frame": "HyperPdf.Engine.DocumentOpening.CreateOpened(class HyperPdfLibrary.Document.PdfDocument,class System.String,class System.TimeProvider,class System.Lazy`1<class HyperPdf.Engine.TextBoxFontState>)",
+    "type": "WispPdf.Engine.WispPdfDocument",
+    "frame": "WispPdf.Engine.DocumentOpening.CreateOpened(class HyperPdfLibrary.Document.PdfDocument,class System.String,class System.TimeProvider,class System.Lazy`1<class WispPdf.Engine.TextBoxFontState>)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
-    "type": "HyperPdf.Core.Geometry.PageSize[]",
-    "frame": "HyperPdf.Engine.HyperPdfDocument..ctor(class HyperPdfLibrary.Document.PdfDocument,class System.String,class System.TimeProvider,class System.Lazy`1<class HyperPdf.Engine.TextBoxFontState>)",
+    "type": "WispPdf.Core.Geometry.PageSize[]",
+    "frame": "WispPdf.Engine.WispPdfDocument..ctor(class HyperPdfLibrary.Document.PdfDocument,class System.String,class System.TimeProvider,class System.Lazy`1<class WispPdf.Engine.TextBoxFontState>)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
     "type": "System.Threading.ReaderWriterLockSlim",
-    "frame": "HyperPdf.Engine.HyperPdfDocument..ctor(class HyperPdfLibrary.Document.PdfDocument,class System.String,class System.TimeProvider,class System.Lazy`1<class HyperPdf.Engine.TextBoxFontState>)",
+    "frame": "WispPdf.Engine.WispPdfDocument..ctor(class HyperPdfLibrary.Document.PdfDocument,class System.String,class System.TimeProvider,class System.Lazy`1<class WispPdf.Engine.TextBoxFontState>)",
     "reason": "Opening a document opens it in the engine: the file is read with asynchronous I/O and wrapped in the document the viewer uses. This object is that document, its state or the continuation of that asynchronous open, made once for each document opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.DocumentTabViewModel.Owned(",
+    "frame": "WispPdf.ViewModels.Viewing.DocumentTabViewModel.Owned(",
     "reason": "A part the tab makes on first use is handed to the tab's lifetime, which releases it when the tab closes. This object is room the list of what the tab owns takes as it grows, made a few times for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.TabAnnotationMixins.get_AnnotatingChanges(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel)",
+    "frame": "WispPdf.ViewModels.Viewing.TabAnnotationMixins.get_AnnotatingChanges(class WispPdf.ViewModels.Viewing.DocumentTabViewModel)",
     "reason": "The tab follows whether it is being annotated or filled without making those tools: WhenChanged over AnnotationsInUse or the MadeParts signal, then SwitchMap to the tool's own property once it exists. This object is part of that ReactiveUI.Primitives chain, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.TabAnnotationMixins.get_FillingChanges(class HyperPdf.ViewModels.Viewing.DocumentTabViewModel)",
+    "frame": "WispPdf.ViewModels.Viewing.TabAnnotationMixins.get_FillingChanges(class WispPdf.ViewModels.Viewing.DocumentTabViewModel)",
     "reason": "The tab follows whether it is being annotated or filled without making those tools: WhenChanged over AnnotationsInUse or the MadeParts signal, then SwitchMap to the tool's own property once it exists. This object is part of that ReactiveUI.Primitives chain, made once for each tab opened."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Viewing.TabAnnotationMixins+<>c.<get_AnnotatingChanges>b__3_1(class HyperPdf.ViewModels.Markup.AnnotationsViewModel)",
+    "frame": "WispPdf.ViewModels.Viewing.TabAnnotationMixins+<>c.<get_AnnotatingChanges>b__3_1(class WispPdf.ViewModels.Markup.AnnotationsViewModel)",
     "reason": "The tab follows whether it is being annotated or filled without making those tools: WhenChanged over AnnotationsInUse or the MadeParts signal, then SwitchMap to the tool's own property once it exists. This object is part of that ReactiveUI.Primitives chain, made once for each tab opened."
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Core.Reading.ReadingBlocks.ToReadingBlock(class HyperPdf.Core.Reading.ReadingScratch,value class HyperPdf.Core.Reading.BlockRecord,value class HyperPdf.Core.Reading.ReadingRole,value class HyperPdf.Core.Reading.ReadingCell)",
+    "frame": "WispPdf.Core.Reading.ReadingBlocks.ToReadingBlock(class WispPdf.Core.Reading.ReadingScratch,value class WispPdf.Core.Reading.BlockRecord,value class WispPdf.Core.Reading.ReadingRole,value class WispPdf.Core.Reading.ReadingCell)",
     "reason": "Analysing a page returns its blocks. Each block is one ReadingBlock with the indexes of its characters and the text joined from them, so these objects, arrays and strings are the result the caller asked for. The caller keeps them, so there is nothing to reuse."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Reading.ReadingBlocks.ToReadingBlock(class HyperPdf.Core.Reading.ReadingScratch,value class HyperPdf.Core.Reading.BlockRecord,value class HyperPdf.Core.Reading.ReadingRole,value class HyperPdf.Core.Reading.ReadingCell)",
+    "frame": "WispPdf.Core.Reading.ReadingBlocks.ToReadingBlock(class WispPdf.Core.Reading.ReadingScratch,value class WispPdf.Core.Reading.BlockRecord,value class WispPdf.Core.Reading.ReadingRole,value class WispPdf.Core.Reading.ReadingCell)",
     "reason": "Analysing a page returns its blocks. Each block is one ReadingBlock with the indexes of its characters and the text joined from them, so these objects, arrays and strings are the result the caller asked for. The caller keeps them, so there is nothing to reuse."
   },
   {
-    "type": "HyperPdf.Core.Reading.ReadingBlock",
-    "frame": "HyperPdf.Core.Reading.ReadingBlocks.ToReadingBlock(class HyperPdf.Core.Reading.ReadingScratch,value class HyperPdf.Core.Reading.BlockRecord,value class HyperPdf.Core.Reading.ReadingRole,value class HyperPdf.Core.Reading.ReadingCell)",
+    "type": "WispPdf.Core.Reading.ReadingBlock",
+    "frame": "WispPdf.Core.Reading.ReadingBlocks.ToReadingBlock(class WispPdf.Core.Reading.ReadingScratch,value class WispPdf.Core.Reading.BlockRecord,value class WispPdf.Core.Reading.ReadingRole,value class WispPdf.Core.Reading.ReadingCell)",
     "reason": "Analysing a page returns its blocks. Each block is one ReadingBlock with the indexes of its characters and the text joined from them, so these objects, arrays and strings are the result the caller asked for. The caller keeps them, so there is nothing to reuse."
   },
   {
-    "type": "HyperPdf.Core.Reading.ReadingPage",
-    "frame": "HyperPdf.Core.Reading.ReadingOrder.Analyze(int32,value class HyperPdf.Core.Geometry.PageSize,value class System.ReadOnlySpan`1<value class HyperPdf.Core.Reading.PageCharacter>,class System.Collections.Generic.IReadOnlySet`1<class System.String>,class HyperPdf.Core.Reading.ReadingOrderWorkspace)",
+    "type": "WispPdf.Core.Reading.ReadingPage",
+    "frame": "WispPdf.Core.Reading.ReadingOrder.Analyze(int32,value class WispPdf.Core.Geometry.PageSize,value class System.ReadOnlySpan`1<value class WispPdf.Core.Reading.PageCharacter>,class System.Collections.Generic.IReadOnlySet`1<class System.String>,class WispPdf.Core.Reading.ReadingOrderWorkspace)",
     "reason": "Analysing a page returns one ReadingPage that the caller keeps, so it is made once for each call and cannot be reused."
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Core.Reading.ReadingDocument.Flatten(class HyperPdf.Core.Reading.ReadingPage,int32[]&)",
+    "frame": "WispPdf.Core.Reading.ReadingDocument.Flatten(class WispPdf.Core.Reading.ReadingPage,int32[]&)",
     "reason": "Flattening a page for a screen reader makes one array of character indexes and the text in reading order. The reader asks for both and keeps them, so they are the result of the call."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Reading.ReadingDocument.Flatten(class HyperPdf.Core.Reading.ReadingPage,int32[]&)",
+    "frame": "WispPdf.Core.Reading.ReadingDocument.Flatten(class WispPdf.Core.Reading.ReadingPage,int32[]&)",
     "reason": "Flattening a page for a screen reader makes one array of character indexes and the text in reading order. The reader asks for both and keeps them, so they are the result of the call."
   },
   {
-    "type": "HyperPdf.Core.Reading.ReadingPage",
-    "frame": "HyperPdf.Core.Reading.ReadingOrder.FromStructure(int32,value class System.ReadOnlySpan`1<value class HyperPdf.Core.Reading.PageCharacter>,value class System.ReadOnlySpan`1<class HyperPdf.Core.Reading.TaggedBlock>,class HyperPdf.Core.Reading.ReadingOrderWorkspace)",
+    "type": "WispPdf.Core.Reading.ReadingPage",
+    "frame": "WispPdf.Core.Reading.ReadingOrder.FromStructure(int32,value class System.ReadOnlySpan`1<value class WispPdf.Core.Reading.PageCharacter>,value class System.ReadOnlySpan`1<class WispPdf.Core.Reading.TaggedBlock>,class WispPdf.Core.Reading.ReadingOrderWorkspace)",
     "reason": "Building a page from its tags returns one ReadingPage and the array of its blocks. The caller keeps the page, so it is made once for each call and cannot be reused."
   },
   {
-    "type": "HyperPdf.Core.Reading.ReadingBlock[]",
-    "frame": "HyperPdf.Core.Reading.ReadingOrder.FromStructure(int32,value class System.ReadOnlySpan`1<value class HyperPdf.Core.Reading.PageCharacter>,value class System.ReadOnlySpan`1<class HyperPdf.Core.Reading.TaggedBlock>,class HyperPdf.Core.Reading.ReadingOrderWorkspace)",
+    "type": "WispPdf.Core.Reading.ReadingBlock[]",
+    "frame": "WispPdf.Core.Reading.ReadingOrder.FromStructure(int32,value class System.ReadOnlySpan`1<value class WispPdf.Core.Reading.PageCharacter>,value class System.ReadOnlySpan`1<class WispPdf.Core.Reading.TaggedBlock>,class WispPdf.Core.Reading.ReadingOrderWorkspace)",
     "reason": "Building a page from its tags returns one ReadingPage and the array of its blocks. The caller keeps the page, so it is made once for each call and cannot be reused."
   },
   {
     "type": "System.Int32[]",
-    "frame": "HyperPdf.Engine.TaggedBlockWalker.AddBlock(class HyperPdfLibrary.Structure.Tagged.PdfSemanticNode,value class HyperPdf.Core.Reading.ReadingBlockKind)",
+    "frame": "WispPdf.Engine.TaggedBlockWalker.AddBlock(class HyperPdfLibrary.Structure.Tagged.PdfSemanticNode,value class WispPdf.Core.Reading.ReadingBlockKind)",
     "reason": "Walking a tagged page makes one TaggedBlock for each element of the tag tree, with the indexes of its marked content. The blocks are what the walk returns, so they cannot be reused."
   },
   {
-    "type": "HyperPdf.Engine.GlyphCharacters[]",
-    "frame": "HyperPdf.Engine.TaggedCharacterMap.Create(class HyperPdfLibrary.Structure.Tagged.PdfMarkedContentPage,class System.Collections.Generic.List`1<value class HyperPdf.Core.Reading.PageCharacter>)",
+    "type": "WispPdf.Engine.GlyphCharacters[]",
+    "frame": "WispPdf.Engine.TaggedCharacterMap.Create(class HyperPdfLibrary.Structure.Tagged.PdfMarkedContentPage,class System.Collections.Generic.List`1<value class WispPdf.Core.Reading.PageCharacter>)",
     "reason": "The map from the characters of a tagged page to the runs of glyphs that drew them is made once for the page and kept by the caller, so it is the result of the call."
   },
   {
@@ -6400,8 +6400,8 @@
     "reason": "The semantic tree is built one node at a time as the tag tree is read. Each node keeps its children in a list that grows as they are added and is then kept, so the list is part of the result."
   },
   {
-    "type": "HyperPdf.Core.Reading.TaggedBlock",
-    "frame": "HyperPdf.Engine.TaggedBlockWalker.AddBlock(class HyperPdfLibrary.Structure.Tagged.PdfSemanticNode,value class HyperPdf.Core.Reading.ReadingBlockKind)",
+    "type": "WispPdf.Core.Reading.TaggedBlock",
+    "frame": "WispPdf.Engine.TaggedBlockWalker.AddBlock(class HyperPdfLibrary.Structure.Tagged.PdfSemanticNode,value class WispPdf.Core.Reading.ReadingBlockKind)",
     "reason": "Walking a tagged page makes one TaggedBlock for each element of the tag tree, with the indexes of its marked content. The blocks are what the walk returns, so they cannot be reused."
   },
   {
@@ -6410,13 +6410,13 @@
     "reason": "The semantic tree is built one node at a time as the tag tree is read. Each node keeps its children in a list that grows as they are added and is then kept, so the list is part of the result."
   },
   {
-    "type": "HyperPdf.Core.Reading.ReadingBlock[]",
-    "frame": "HyperPdf.Core.Reading.ReadingOrder.ToBlocks(class HyperPdf.Core.Reading.ReadingScratch,float32,value class HyperPdf.Core.Geometry.PageSize)",
+    "type": "WispPdf.Core.Reading.ReadingBlock[]",
+    "frame": "WispPdf.Core.Reading.ReadingOrder.ToBlocks(class WispPdf.Core.Reading.ReadingScratch,float32,value class WispPdf.Core.Geometry.PageSize)",
     "reason": "The array of the page's blocks is made once at its exact size and returned to the caller, who keeps it."
   },
   {
-    "type": "HyperPdf.Core.Reading.ReadingBlock",
-    "frame": "HyperPdf.Core.Reading.ReadingOrder.FromElement(class HyperPdf.Core.Reading.ReadingScratch,class HyperPdf.Core.Reading.TaggedBlock,int32,int32,float32)",
+    "type": "WispPdf.Core.Reading.ReadingBlock",
+    "frame": "WispPdf.Core.Reading.ReadingOrder.FromElement(class WispPdf.Core.Reading.ReadingScratch,class WispPdf.Core.Reading.TaggedBlock,int32,int32,float32)",
     "reason": "Building a page from its tags makes one ReadingBlock for each tagged element that has text. The blocks are the result the caller keeps, so they cannot be reused."
   },
   {
@@ -6431,7 +6431,7 @@
   },
   {
     "type": "System.GCMemoryInfoData",
-    "frame": "HyperPdf.Core.Rendering.MemoryPressure.IsSystemHigh()",
+    "frame": "WispPdf.Core.Rendering.MemoryPressure.IsSystemHigh()",
     "reason": "GC.GetGCMemoryInfo makes the info object it returns on each call. The render hub reads it at most twice a second and keeps the answer between readings, so the object is made at most that often."
   },
   {
@@ -6545,8 +6545,8 @@
     "reason": "Each step of the walk subscribes to the signal the sequence gives. The objects here are the ones the operators inside that signal make when they are subscribed to: their coordinators, disposables, delegates and locks. The callers build one signal for each page, file or request, so the walk only runs them and makes none of these itself."
   },
   {
-    "type": "System.Collections.Generic.List`1[HyperPdf.Core.Documents.PageLink]",
-    "frame": "HyperPdf.Engine.HyperPdfNavigation.ReadAnnotationLinks(class HyperPdf.Engine.HyperPdfDocument,int32)",
+    "type": "System.Collections.Generic.List`1[WispPdf.Core.Documents.PageLink]",
+    "frame": "WispPdf.Engine.WispPdfNavigation.ReadAnnotationLinks(class WispPdf.Engine.WispPdfDocument,int32)",
     "reason": "Reading the links of a page makes the list the caller asks for and keeps, one for each page read."
   },
   {
@@ -6561,12 +6561,12 @@
   },
   {
     "type": "System.Func`1[System.IObservable`1[ReactiveUI.Primitives.RxVoid]]",
-    "frame": "HyperPdf.Engine.HyperPdfRendering.PreparePage(class HyperPdf.Engine.HyperPdfDocument,int32)",
+    "frame": "WispPdf.Engine.WispPdfRendering.PreparePage(class WispPdf.Engine.WispPdfDocument,int32)",
     "reason": "Preparing a page is a deferred signal over an async prefetch. The two delegates those operators take are made for each page prepared and live until the page is ready."
   },
   {
     "type": "System.Func`1[System.IObservable`1[ReactiveUI.Primitives.RxVoid]]",
-    "frame": "HyperPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
+    "frame": "WispPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
     "reason": "Wrapping a signal so that it fails when a token is cancelled makes one deferring delegate for each subscription, which lives as long as the run."
   },
   {
@@ -6576,7 +6576,7 @@
   },
   {
     "type": "System.Func`2[System.Threading.CancellationToken,System.Threading.Tasks.Task`1[ReactiveUI.Primitives.RxVoid]]",
-    "frame": "HyperPdf.Engine.HyperPdfRendering+<>c__DisplayClass2_0.<PreparePage>b__0()",
+    "frame": "WispPdf.Engine.WispPdfRendering+<>c__DisplayClass2_0.<PreparePage>b__0()",
     "reason": "Preparing a page is a deferred signal over an async prefetch. The two delegates those operators take are made for each page prepared and live until the page is ready."
   },
   {
@@ -6616,7 +6616,7 @@
   },
   {
     "type": "ChainSignal`1[ReactiveUI.Primitives.RxVoid]",
-    "frame": "HyperPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
+    "frame": "WispPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
     "reason": "Wrapping a signal so that it fails when a token is cancelled makes one deferring delegate for each subscription, which lives as long as the run."
   },
   {
@@ -6626,27 +6626,27 @@
   },
   {
     "type": "<>c__DisplayClass2_0",
-    "frame": "HyperPdf.Engine.HyperPdfRendering.PreparePage(class HyperPdf.Engine.HyperPdfDocument,int32)",
+    "frame": "WispPdf.Engine.WispPdfRendering.PreparePage(class WispPdf.Engine.WispPdfDocument,int32)",
     "reason": "Preparing a page is a deferred signal over an async prefetch. The two delegates those operators take are made for each page prepared and live until the page is ready."
   },
   {
     "type": "<>c__DisplayClass2_1",
-    "frame": "HyperPdf.Engine.HyperPdfRendering+<>c__DisplayClass2_0.<PreparePage>b__0()",
+    "frame": "WispPdf.Engine.WispPdfRendering+<>c__DisplayClass2_0.<PreparePage>b__0()",
     "reason": "Preparing a page is a deferred signal over an async prefetch. The two delegates those operators take are made for each page prepared and live until the page is ready."
   },
   {
     "type": "ReactiveUI.Primitives.Advanced.FromAsyncSignal`1[ReactiveUI.Primitives.RxVoid]",
-    "frame": "HyperPdf.Engine.HyperPdfRendering+<>c__DisplayClass2_0.<PreparePage>b__0()",
+    "frame": "WispPdf.Engine.WispPdfRendering+<>c__DisplayClass2_0.<PreparePage>b__0()",
     "reason": "Preparing a page is a deferred signal over an async prefetch. The two delegates those operators take are made for each page prepared and live until the page is ready."
   },
   {
     "type": "TakeUntilSignal`2[ReactiveUI.Primitives.RxVoid,ReactiveUI.Primitives.RxVoid]",
-    "frame": "HyperPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
+    "frame": "WispPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
     "reason": "Wrapping a signal so that it fails when a token is cancelled makes one deferring delegate for each subscription, which lives as long as the run."
   },
   {
     "type": "CancellationSignal",
-    "frame": "HyperPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
+    "frame": "WispPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
     "reason": "Wrapping a signal so that it fails when a token is cancelled makes one deferring delegate for each subscription, which lives as long as the run."
   },
   {
@@ -6671,17 +6671,17 @@
   },
   {
     "type": "ReactiveUI.Primitives.Advanced.DeferSignal`1[ReactiveUI.Primitives.RxVoid]",
-    "frame": "HyperPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
+    "frame": "WispPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
     "reason": "Wrapping a signal so that it fails when a token is cancelled makes one deferring delegate for each subscription, which lives as long as the run."
   },
   {
     "type": "ReactiveUI.Primitives.Advanced.DeferSignal`1[ReactiveUI.Primitives.RxVoid]",
-    "frame": "HyperPdf.Engine.HyperPdfRendering.PreparePage(class HyperPdf.Engine.HyperPdfDocument,int32)",
+    "frame": "WispPdf.Engine.WispPdfRendering.PreparePage(class WispPdf.Engine.WispPdfDocument,int32)",
     "reason": "Preparing a page is a deferred signal over an async prefetch. The two delegates those operators take are made for each page prepared and live until the page is ready."
   },
   {
     "type": "<>c__DisplayClass1_0`1[ReactiveUI.Primitives.RxVoid]",
-    "frame": "HyperPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
+    "frame": "WispPdf.Core.Reactive.CancellationExtensions.ThrowWhenCancelled(class System.IObservable`1<!!0>,value class System.Threading.CancellationToken)",
     "reason": "Wrapping a signal so that it fails when a token is cancelled makes one deferring delegate for each subscription, which lives as long as the run."
   },
   {
@@ -6696,67 +6696,67 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Dialogs.MenuEntry.",
+    "frame": "WispPdf.ViewModels.Dialogs.MenuEntry.",
     "reason": "A menu's entries are made when the menu opens, from what the document allows at that moment: which entries can be chosen and which are ticked. It is one set of entries for each opening, not for a frame."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Dialogs.ContextMenus",
+    "frame": "WispPdf.ViewModels.Dialogs.ContextMenus",
     "reason": "A menu's entries are made when the menu opens, from what the document allows at that moment: which entries can be chosen and which are ticked. It is one set of entries for each opening, not for a frame."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Dialogs.PageContextMenus.",
+    "frame": "WispPdf.ViewModels.Dialogs.PageContextMenus.",
     "reason": "A menu's entries are made when the menu opens, from what the document allows at that moment: which entries can be chosen and which are ticked. It is one set of entries for each opening, not for a frame."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Dialogs.SidebarContextMenus.",
+    "frame": "WispPdf.ViewModels.Dialogs.SidebarContextMenus.",
     "reason": "A menu's entries are made when the menu opens, from what the document allows at that moment: which entries can be chosen and which are ticked. It is one set of entries for each opening, not for a frame."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Engine.HyperPdfPageManager.Apply",
+    "frame": "WispPdf.Engine.WispPdfPageManager.Apply",
     "reason": "Each edit is a cold signal over the edit's task. The signal, its closure and the task are made once for an edit a person asks for, not for a frame."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Engine.HyperPdfPageManager.Interleave",
+    "frame": "WispPdf.Engine.WispPdfPageManager.Interleave",
     "reason": "Each edit is a cold signal over the edit's task. The signal, its closure and the task are made once for an edit a person asks for, not for a frame."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Engine.HyperPdfPageManager.InterleaveCoreAsync",
+    "frame": "WispPdf.Engine.WispPdfPageManager.InterleaveCoreAsync",
     "reason": "These hold the file being shuffled in, its pages and what the copy could not keep, for the one edit a person asks for. They are let go when the edit ends."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Engine.HyperPdfPageManager.InterleavePrepared",
+    "frame": "WispPdf.Engine.WispPdfPageManager.InterleavePrepared",
     "reason": "These hold the file being shuffled in, its pages and what the copy could not keep, for the one edit a person asks for. They are let go when the edit ends."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Engine.HyperPdfPageManager.PrepareImportAsync",
+    "frame": "WispPdf.Engine.WispPdfPageManager.PrepareImportAsync",
     "reason": "These hold the file being shuffled in, its pages and what the copy could not keep, for the one edit a person asks for. They are let go when the edit ends."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Benchmarks.HyperPdfEditingToolBenchmarks.",
+    "frame": "WispPdf.Benchmarks.WispPdfEditingToolBenchmarks.",
     "reason": "The benchmark waits for the edit and its undo with ToTask, which makes a task and its subscription for each operation. This is the benchmark's own waiting, not the editor's."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Benchmarks.HyperPdfPageManagementBenchmarks.ApplyAndUndo",
+    "frame": "WispPdf.Benchmarks.WispPdfPageManagementBenchmarks.ApplyAndUndo",
     "reason": "The benchmark waits for the edit and its undo with ToTask, which makes a task and its subscription for each operation. This is the benchmark's own waiting, not the editor's."
   },
   {
     "type": "System.Byte[]",
-    "frame": "HyperPdf.ViewModels.Sidebar.PagePictureRender.Render(class HyperPdf.Core.Documents.IDocument,int32,class HyperPdf.Core.Rendering.PageTone,value class System.Threading.CancellationToken)",
+    "frame": "WispPdf.ViewModels.Sidebar.PagePictureRender.Render(class WispPdf.Core.Documents.IDocument,int32,class WispPdf.Core.Rendering.PageTone,value class System.Threading.CancellationToken)",
     "reason": "The array is the small picture of one page: the pixels the page is drawn into. The page list's tile keeps it and the view makes a surface from it, so it cannot be a rented buffer that is handed back. It is made once for each page the reader scrolls into view, off the UI thread, and let go when the tile is dropped."
   },
   {
     "type": "HyperPresentation.Controls.Elements.ImagePixels",
-    "frame": "HyperPdf.ViewModels.Sidebar.PagePictureRender.Render(class HyperPdf.Core.Documents.IDocument,int32,class HyperPdf.Core.Rendering.PageTone,value class System.Threading.CancellationToken)",
+    "frame": "WispPdf.ViewModels.Sidebar.PagePictureRender.Render(class WispPdf.Core.Documents.IDocument,int32,class WispPdf.Core.Rendering.PageTone,value class System.Threading.CancellationToken)",
     "reason": "The record is the picture handed to the page list's tile, which the view reads when it draws. It is made once for each page the reader scrolls into view, with the pixel array above."
   },
   {
@@ -6766,32 +6766,32 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Preferences.SettingsSample.",
+    "frame": "WispPdf.ViewModels.Preferences.SettingsSample.",
     "reason": "Preferences draws its sample pages again when the reader changes a choice that they show, on a background thread and never while a frame is drawn. The arrays are the pictures handed to the window, which keeps them until the next choice, and the records hold them. Pictures a choice does not touch are used again."
   },
   {
     "type": "",
-    "frame": "HyperPdf.ViewModels.Preferences.SettingsLook.",
+    "frame": "WispPdf.ViewModels.Preferences.SettingsLook.",
     "reason": "Preferences draws its sample pages again when the reader changes a choice that they show, on a background thread and never while a frame is drawn. The record is one set of choices, compared with the last so that nothing is drawn twice."
   },
   {
     "type": "HyperPresentation.Controls.Sheets.SheetTone",
-    "frame": "HyperPdf.ViewModels.Rendering.PageToneValues.ToSheetTone",
+    "frame": "WispPdf.ViewModels.Rendering.PageToneValues.ToSheetTone",
     "reason": "Preferences draws its sample pages again when the reader changes a choice that they show, on a background thread and never while a frame is drawn. The toolkit's record of the paper and ink is made for that one drawing."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Core.Rendering.RenderSharpness.",
+    "frame": "WispPdf.Core.Rendering.RenderSharpness.",
     "reason": "Preferences draws its sample pages again when the reader changes a choice that they show, on a background thread and never while a frame is drawn. Giving the sample document its sharpness makes a copy with every value in range. The runtime's tables of enum names are made once and kept."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Engine.HyperPdfDocumentRenderSharpness.ToQuality",
+    "frame": "WispPdf.Engine.WispPdfDocumentRenderSharpness.ToQuality",
     "reason": "Preferences draws its sample pages again when the reader changes a choice that they show, on a background thread and never while a frame is drawn. The library takes the sharpness as a record of its own."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Engine.HyperPdfRendering.GetRenderer",
+    "frame": "WispPdf.Engine.WispPdfRendering.GetRenderer",
     "reason": "Preferences draws its sample pages again when the reader changes a choice that they show, on a background thread and never while a frame is drawn. A document makes a new page renderer when its sharpness or its form tint changes, and keeps it until the next change."
   },
   {
@@ -6856,22 +6856,22 @@
   },
   {
     "type": "",
-    "frame": "HyperPdf.Http.Updates.ReleaseChoice.",
+    "frame": "WispPdf.Http.Updates.ReleaseChoice.",
     "reason": "The update check makes the offer it returns: the release's page and file addresses, the file's name and SHA-256, and the records that hold them. It runs once at start and once a day, never while drawing, and nothing is made for the releases it passes over."
   },
   {
     "type": "",
-    "frame": "HyperPdf.Core.Updates.ReleaseAssetNames.For",
+    "frame": "WispPdf.Core.Updates.ReleaseAssetNames.For",
     "reason": "The name of the release file the update check looks for, and the first time only the pooled buffer it is built in. The name is kept in the offer the check returns, which runs once at start and once a day, never while drawing."
   },
   {
     "type": "Microsoft.Win32.SafeHandles.SafeFileHandle",
-    "frame": "HyperPdf.Core.Updates.UpdateLooks.Open",
+    "frame": "WispPdf.Core.Updates.UpdateLooks.Open",
     "reason": "Each hour a window opens the file every window shares to see whether the day's look for new versions is due. The handle must be opened and let go each time, as holding it would stop the other windows claiming the look. It is never made while drawing."
   },
   {
     "type": "System.String",
-    "frame": "HyperPdf.Core.Updates.ReleaseVersions.TryParse",
+    "frame": "WispPdf.Core.Updates.ReleaseVersions.TryParse",
     "reason": "The pre-release identifiers of a version are kept as text in its record. The update check reads them only for releases a pre-release copy may take, and never while drawing."
   }
 ]

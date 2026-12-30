@@ -6,7 +6,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Runtime.CompilerServices;
 
-namespace HyperPdf.Scripts;
+namespace WispPdf.Scripts;
 
 /// <summary>Runs repository tools with argument boundaries and cancellation preserved.</summary>
 internal static class ScriptProcess
@@ -40,7 +40,7 @@ internal static class ScriptProcess
             }
         }
 
-        throw new DirectoryNotFoundException("Cannot locate the checkout containing HyperPdf.slnx from the source path, GITHUB_WORKSPACE or working directory.");
+        throw new DirectoryNotFoundException("Cannot locate the checkout containing WispPdf.slnx from the source path, GITHUB_WORKSPACE or working directory.");
     }
 
     /// <summary>Finds a file by listing its folder, so the path that is started is one the file system reported.</summary>
@@ -172,5 +172,5 @@ internal static class ScriptProcess
     /// <param name="directory">The candidate checkout directory.</param>
     /// <returns>Whether the solution is present.</returns>
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
-    private static bool IsCheckout(string directory) => File.Exists(Path.Combine(directory, "src", "HyperPdf.slnx"));
+    private static bool IsCheckout(string directory) => File.Exists(Path.Combine(directory, "src", "WispPdf.slnx"));
 }

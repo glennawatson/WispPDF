@@ -7,7 +7,7 @@ using System.Reflection.Metadata.Ecma335;
 using System.Reflection.PortableExecutable;
 using Microsoft.Diagnostics.Tracing.Etlx;
 
-namespace HyperPdf.Scripts;
+namespace WispPdf.Scripts;
 
 /// <summary>
 /// Turns a sampled frame of a trace into the source line it was running, from the portable PDB the build embeds in its assemblies.
@@ -16,7 +16,7 @@ namespace HyperPdf.Scripts;
 internal sealed class SourceLines
 {
     /// <summary>The environment variable naming the folder to search for the built assemblies, which embed their PDB files.</summary>
-    internal const string SymbolsVariable = "HYPERPDF_SYMBOLS";
+    internal const string SymbolsVariable = "WISPPDF_SYMBOLS";
 
     /// <summary>The mask that keeps the row of a metadata token.</summary>
     private const int RowMask = 0x00FFFFFF;

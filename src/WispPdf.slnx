@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/WispPdf.Benchmarks/WispPdf.Benchmarks.csproj" />
+    <Project Path="benchmarks/WispPdf.Localisation.Benchmarks/WispPdf.Localisation.Benchmarks.csproj" />
+    <Project Path="benchmarks/WispPdf.Benchmarks.Generator/WispPdf.Benchmarks.Generator.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="WispPdf.Desktop/WispPdf.Desktop.csproj" />
+    <Project Path="WispPdf.Head.MacOS/WispPdf.Head.MacOS.csproj" />
+    <Project Path="WispPdf.Core/WispPdf.Core.csproj" />
+    <Project Path="WispPdf.Localisation/WispPdf.Localisation.csproj" />
+    <Project Path="WispPdf.ViewModels/WispPdf.ViewModels.csproj" />
+    <Project Path="WispPdf.Head.Linux/WispPdf.Head.Linux.csproj" />
+    <Project Path="WispPdf.Head.Windows/WispPdf.Head.Windows.csproj" />
+    <Project Path="WispPdf.Http/WispPdf.Http.csproj" />
+    <Project Path="WispPdf.Ocr/WispPdf.Ocr.csproj" />
+    <Project Path="WispPdf.Speech/WispPdf.Speech.csproj" />
+    <Project Path="WispPdf.Vision/WispPdf.Vision.csproj" />
+    <Project Path="WispPdf.Platform.Cups/WispPdf.Platform.Cups.csproj" />
+    <Project Path="WispPdf.Platform.Linux/WispPdf.Platform.Linux.csproj" />
+    <Project Path="WispPdf.Platform.MacOS/WispPdf.Platform.MacOS.csproj" />
+    <Project Path="WispPdf.Platform.Windows/WispPdf.Platform.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WispPdf.Core.Tests/WispPdf.Core.Tests.csproj" />
+    <Project Path="tests/WispPdf.Desktop.Tests/WispPdf.Desktop.Tests.csproj" />
+    <Project Path="tests/WispPdf.ViewModels.Tests/WispPdf.ViewModels.Tests.csproj" />
+    <Project Path="tests/WispPdf.Ocr.Tests/WispPdf.Ocr.Tests.csproj" />
+    <Project Path="tests/WispPdf.Platform.Linux.Tests/WispPdf.Platform.Linux.Tests.csproj" />
+    <Project Path="tests/WispPdf.Platform.Windows.Tests/WispPdf.Platform.Windows.Tests.csproj" />
+    <Project Path="tests/WispPdf.Platform.MacOS.Tests/WispPdf.Platform.MacOS.Tests.csproj" />
+    <Project Path="tests/WispPdf.ViewModels.Linux.Tests/WispPdf.ViewModels.Linux.Tests.csproj" />
+    <Project Path="tests/WispPdf.TestAssets/WispPdf.TestAssets.csproj" />
+  </Folder>
+</Solution>

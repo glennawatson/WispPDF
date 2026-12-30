@@ -8,10 +8,10 @@
     <DebugType>embedded</DebugType>
     <Authors>Glenn Watson and Contributors</Authors>
     <Company>Glenn Watson and Contributors</Company>
-    <Product>HyperPDF</Product>
+    <Product>WispPDF</Product>
     <Copyright>Copyright (c) Glenn Watson and Contributors</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/glennawatson/HyperPDF</RepositoryUrl>
+    <RepositoryUrl>https://github.com/glennawatson/WispPDF</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
@@ -42,7 +42,7 @@
   </PropertyGroup>
 
   <!-- Every shipped assembly must be trim and Native AOT safe. The Roslyn generators load into the compiler as netstandard2.0. -->
-  <PropertyGroup Condition="'$(IsTestProject)' != 'true' and '$(IsBenchmarkProject)' != 'true' and '$(MSBuildProjectName)' != 'HyperPdf.Benchmarks.Generator'">
+  <PropertyGroup Condition="'$(IsTestProject)' != 'true' and '$(IsBenchmarkProject)' != 'true' and '$(MSBuildProjectName)' != 'WispPdf.Benchmarks.Generator'">
     <IsAotCompatible>true</IsAotCompatible>
     <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
     <EnableSingleFileAnalyzer>true</EnableSingleFileAnalyzer>
@@ -68,8 +68,8 @@
   </ItemGroup>
 
   <!-- Consumer code composes the reusable localisation APIs with the app's resource identity. -->
-  <ItemGroup Condition="'$(MSBuildProjectName)' == 'HyperPdf.Core' or '$(MSBuildProjectName)' == 'HyperPdf.ViewModels' or '$(MSBuildProjectName)' == 'HyperPdf.Desktop' or '$(MSBuildProjectName)' == 'HyperPdf.Core.Tests' or '$(MSBuildProjectName)' == 'HyperPdf.ViewModels.Tests' or '$(MSBuildProjectName)' == 'HyperPdf.Benchmarks' or '$(MSBuildProjectName)' == 'HyperPdf.Localisation.Benchmarks'">
-    <Using Include="HyperPdf.Localisation.ResourceCatalog" Static="true" />
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'WispPdf.Core' or '$(MSBuildProjectName)' == 'WispPdf.ViewModels' or '$(MSBuildProjectName)' == 'WispPdf.Desktop' or '$(MSBuildProjectName)' == 'WispPdf.Core.Tests' or '$(MSBuildProjectName)' == 'WispPdf.ViewModels.Tests' or '$(MSBuildProjectName)' == 'WispPdf.Benchmarks' or '$(MSBuildProjectName)' == 'WispPdf.Localisation.Benchmarks'">
+    <Using Include="WispPdf.Localisation.ResourceCatalog" Static="true" />
     <Using Include="CP.Localisation" />
     <Using Include="CP.Localisation.LocalisationMessage" Alias="LocalizedMessage" />
   </ItemGroup>

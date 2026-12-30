@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="CsCheck" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Refit" />
+    <PackageReference Include="HyperPdfLibrary.Render.Skia" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\WispPdf.Core\WispPdf.Core.csproj" />
+    <ProjectReference Include="..\..\WispPdf.Speech\WispPdf.Speech.csproj" />
+    <ProjectReference Include="..\..\WispPdf.Vision\WispPdf.Vision.csproj" />
+    <ProjectReference Include="..\..\WispPdf.Http\WispPdf.Http.csproj" />
+    <PackageReference Include="HyperPdfLibrary" />
+    <ProjectReference Include="..\WispPdf.TestAssets\WispPdf.TestAssets.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Short files made by independent encoders: AAC sound alone, pictures with sound and text, and H.265 pictures alone. -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- A small model with Kokoro's inputs and output exercises the ONNX path. -->
+    <None Include="Speech\Fixtures\kokoro-stand-in.onnx" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Speech\Melo\melo-reference.json" Link="melo-reference.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\listening\corpus.json" Link="listening-corpus.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverageAttribute" />
+  </ItemGroup>
+</Project>

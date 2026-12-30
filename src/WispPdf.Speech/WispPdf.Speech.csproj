@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Reading aloud for WispPDF: the Kokoro-82M neural voice on this computer through ONNX Runtime, an English phonemizer built on the misaki lexicon. Sound output comes from each desktop integration.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Core\WispPdf.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="ReactiveUI.Primitives.Disposables.CancellingDisposable" Alias="CancellationDisposable" />
+    <InternalsVisibleTo Include="WispPdf.Core.Tests" />
+    <InternalsVisibleTo Include="WispPdf.Benchmarks" />
+  </ItemGroup>
+</Project>

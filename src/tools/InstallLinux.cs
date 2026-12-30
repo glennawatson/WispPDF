@@ -9,9 +9,9 @@
 // Glenn Watson and Contributors licenses this file to you under the MIT license.
 // See the LICENSE file in the project root for full license information.
 
-using HyperPdf.Scripts;
+using WispPdf.Scripts;
 
-const string ExecutableName = "hyperpdf";
+const string ExecutableName = "wisppdf";
 
 const string ShareDirectory = "share";
 
@@ -64,7 +64,7 @@ for (var index = 0; index < args.Length; index += OptionWidth)
     }
 }
 
-const string appId = "net.glennwatson.HyperPDF";
+const string appId = "net.glennwatson.WispPDF";
 
 _ = ToolPath.ExistingFile(ToolPath.ChildPath(source, ExecutableName));
 
@@ -114,11 +114,11 @@ var lines = desktop.Split('\n');
 
 for (var index = 0; index < lines.Length; index++)
 {
-    if (lines[index].StartsWith("Exec=hyperpdf", StringComparison.Ordinal))
+    if (lines[index].StartsWith("Exec=wisppdf", StringComparison.Ordinal))
     {
-        lines[index] = lines[index].Replace("Exec=hyperpdf", $"Exec=\"{link}\"", StringComparison.Ordinal);
+        lines[index] = lines[index].Replace("Exec=wisppdf", $"Exec=\"{link}\"", StringComparison.Ordinal);
     }
-    else if (lines[index].StartsWith("TryExec=hyperpdf", StringComparison.Ordinal))
+    else if (lines[index].StartsWith("TryExec=wisppdf", StringComparison.Ordinal))
     {
         lines[index] = $"TryExec={link}";
     }

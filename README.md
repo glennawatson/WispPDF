@@ -1,14 +1,19 @@
-# Hyper PDF Viewer
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/wisppdf-dark.png">
+    <img alt="WispPDF" src="docs/images/wisppdf.png">
+  </picture>
+</h1>
 
 A calm PDF viewer for Linux, Windows and macOS. Read, search, comment, fill in forms, sign, protect, edit and print in one tabbed window. Documents stay on your computer unless you choose an online service.
 
-HyperPDF is made for people with ADHD or autism, and it works to improve access for people with low vision. Controls are clear, keep their places and can be adjusted.
+WispPDF is made for people with ADHD or autism, and it works to improve access for people with low vision. Controls are clear, keep their places and can be adjusted.
 
 ![A document open, with pictures of its pages at the side](docs/images/document-window.png)
 
 ## Get started
 
-Download a package from [GitHub releases](https://github.com/glennawatson/HyperPDF/releases).
+Download a package from [GitHub releases](https://github.com/glennawatson/WispPDF/releases).
 
 | System | Packages |
 |---|---|
@@ -67,14 +72,14 @@ The app says when a document uses something it cannot show.
 
 ## Report a problem
 
-Report a problem with the [bug form](https://github.com/glennawatson/HyperPDF/issues/new?template=bugs.yml). Suggest a change with the [feature form](https://github.com/glennawatson/HyperPDF/issues/new?template=features.yml).
+Report a problem with the [bug form](https://github.com/glennawatson/WispPDF/issues/new?template=bugs.yml). Suggest a change with the [feature form](https://github.com/glennawatson/WispPDF/issues/new?template=features.yml).
 
 ## For developers
 
 Build the viewer from source with the .NET 11 SDK. The build restores its dependencies from NuGet.
 
 ```sh
-dotnet build src/HyperPdf.slnx -c Release
+dotnet build src/WispPdf.slnx -c Release
 ```
 
 See the [contributor guide](CONTRIBUTING.md) to run tests and submit a change. The viewer uses these libraries, which all publish NuGet packages:

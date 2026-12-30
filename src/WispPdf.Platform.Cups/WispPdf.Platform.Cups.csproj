@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Printing straight to a printer's queue through CUPS (libcups, loaded at run time), shared by the Linux and macOS integrations of WispPDF.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Core\WispPdf.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WispPdf.Platform.Linux.Tests" />
+    <InternalsVisibleTo Include="WispPdf.Platform.MacOS.Tests" />
+    <InternalsVisibleTo Include="WispPdf.Benchmarks" />
+  </ItemGroup>
+</Project>

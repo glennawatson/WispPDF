@@ -32,14 +32,14 @@ jobs:
         persist-credentials: false
         fetch-depth: 0
     - name: Setup .NET Environment
-      uses: glennawatson/actions-common/.github/actions/dotnet-environment@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/dotnet-environment@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         src-folder: '.'
         stamp-version: 'false'
         dotnet-versions: 11.0.x
     - name: Compute version and tag
       id: bump
-      uses: glennawatson/actions-common/.github/actions/compute-version-and-tag@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/compute-version-and-tag@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         bump: ${{ inputs.bump }}
         tag-prefix: ''
@@ -66,7 +66,7 @@ jobs:
       with:
         persist-credentials: false
     - name: Setup .NET Environment
-      uses: glennawatson/actions-common/.github/actions/dotnet-environment@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/dotnet-environment@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         src-folder: '.'
         stamp-version: 'false'
@@ -104,7 +104,7 @@ jobs:
       with:
         persist-credentials: false
     - name: Setup .NET Environment
-      uses: glennawatson/actions-common/.github/actions/dotnet-environment@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/dotnet-environment@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         src-folder: '.'
         stamp-version: 'false'
@@ -113,44 +113,44 @@ jobs:
       run: dotnet run --file src/tools/Publish.cs -- "${{ matrix.rid }}" "-p:Version=${{ needs.version.outputs.version }}" "-p:MinVerVersionOverride=${{ needs.version.outputs.version }}"
     - name: Stage the installed tree
       run: |
-        mkdir -p artifacts/stage/usr/lib artifacts/stage/usr/bin artifacts/stage/usr/share/licenses/hyperpdf
-        cp -R "artifacts/$RID" artifacts/stage/usr/lib/hyperpdf
-        ln -s /usr/lib/hyperpdf/hyperpdf artifacts/stage/usr/bin/hyperpdf
-        cp LICENSE artifacts/stage/usr/share/licenses/hyperpdf/LICENSE
+        mkdir -p artifacts/stage/usr/lib artifacts/stage/usr/bin artifacts/stage/usr/share/licenses/wisppdf
+        cp -R "artifacts/$RID" artifacts/stage/usr/lib/wisppdf
+        ln -s /usr/lib/wisppdf/wisppdf artifacts/stage/usr/bin/wisppdf
+        cp LICENSE artifacts/stage/usr/share/licenses/wisppdf/LICENSE
     - name: Stage the desktop integration
       run: |
         mkdir -p artifacts/stage/usr/share/applications artifacts/stage/usr/share/metainfo artifacts/stage/usr/share/icons
-        cp packaging/linux/net.glennwatson.HyperPDF.desktop artifacts/stage/usr/share/applications/
-        cp packaging/linux/net.glennwatson.HyperPDF.metainfo.xml artifacts/stage/usr/share/metainfo/
+        cp packaging/linux/net.glennwatson.WispPDF.desktop artifacts/stage/usr/share/applications/
+        cp packaging/linux/net.glennwatson.WispPDF.metainfo.xml artifacts/stage/usr/share/metainfo/
         cp -R packaging/linux/icons/hicolor artifacts/stage/usr/share/icons/hicolor
     - name: Stage the AppDir
       run: |
         mkdir -p artifacts/appdir/usr/share/applications artifacts/appdir/usr/share/metainfo artifacts/appdir/usr/share/icons
         cp -R "artifacts/$RID" artifacts/appdir/usr/bin
-        ln -s usr/bin/hyperpdf artifacts/appdir/AppRun
+        ln -s usr/bin/wisppdf artifacts/appdir/AppRun
         cp -R packaging/linux/icons/hicolor artifacts/appdir/usr/share/icons/hicolor
     - name: Stage the AppDir desktop entry and icon
       run: |
-        cp packaging/linux/net.glennwatson.HyperPDF.desktop artifacts/appdir/
-        cp packaging/linux/net.glennwatson.HyperPDF.desktop artifacts/appdir/usr/share/applications/
-        cp packaging/linux/icons/hicolor/256x256/apps/net.glennwatson.HyperPDF.png artifacts/appdir/
-        ln -s net.glennwatson.HyperPDF.png artifacts/appdir/.DirIcon
+        cp packaging/linux/net.glennwatson.WispPDF.desktop artifacts/appdir/
+        cp packaging/linux/net.glennwatson.WispPDF.desktop artifacts/appdir/usr/share/applications/
+        cp packaging/linux/icons/hicolor/256x256/apps/net.glennwatson.WispPDF.png artifacts/appdir/
+        ln -s net.glennwatson.WispPDF.png artifacts/appdir/.DirIcon
     - name: Stage the AppDir metadata
-      run: cp packaging/linux/net.glennwatson.HyperPDF.metainfo.xml artifacts/appdir/usr/share/metainfo/net.glennwatson.HyperPDF.appdata.xml
+      run: cp packaging/linux/net.glennwatson.WispPDF.metainfo.xml artifacts/appdir/usr/share/metainfo/net.glennwatson.WispPDF.appdata.xml
     - name: Build the RPM
-      uses: glennawatson/actions-common/.github/actions/rpm-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/rpm-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         source: artifacts/stage
-        output: artifacts/hyperpdf-${{ needs.version.outputs.version }}-1.${{ matrix.rpm-architecture }}.rpm
-        name: hyperpdf
+        output: artifacts/wisppdf-${{ needs.version.outputs.version }}-1.${{ matrix.rpm-architecture }}.rpm
+        name: wisppdf
         version: ${{ needs.version.outputs.version }}
         architecture: ${{ matrix.rpm-architecture }}
         summary: Fast, tabbed PDF viewer
         description: |
-          Renders with HyperPDF, follows the KDE colour scheme and opens documents launched
+          WispPDF follows the KDE colour scheme and opens documents launched
           from the file manager as tabs in the running window.
         license: MIT
-        url: https://github.com/glennawatson/HyperPDF
+        url: https://github.com/glennawatson/WispPDF
         vendor: Glenn Watson
         requires: |
           fontconfig
@@ -161,22 +161,22 @@ jobs:
           cups-libs
           pulseaudio-libs
         owned-directories: |
-          /usr/lib/hyperpdf
-          /usr/share/licenses/hyperpdf
+          /usr/lib/wisppdf
+          /usr/share/licenses/wisppdf
     - name: Build the DEB
-      uses: glennawatson/actions-common/.github/actions/deb-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/deb-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         source: artifacts/stage
-        output: artifacts/hyperpdf_${{ needs.version.outputs.version }}_${{ matrix.deb-architecture }}.deb
-        name: hyperpdf
+        output: artifacts/wisppdf_${{ needs.version.outputs.version }}_${{ matrix.deb-architecture }}.deb
+        name: wisppdf
         version: ${{ needs.version.outputs.version }}
         architecture: ${{ matrix.deb-architecture }}
         maintainer: Glenn Watson
         summary: Fast, tabbed PDF viewer
         description: |
-          Renders with HyperPDF, follows the KDE colour scheme and opens documents launched
+          WispPDF follows the KDE colour scheme and opens documents launched
           from the file manager as tabs in the running window.
-        homepage: https://github.com/glennawatson/HyperPDF
+        homepage: https://github.com/glennawatson/WispPDF
         section: graphics
         depends: |
           libfontconfig1 | fontconfig
@@ -187,22 +187,22 @@ jobs:
           libcups2
           libpulse0
     - name: Build the AppImage
-      uses: glennawatson/actions-common/.github/actions/appimage-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/appimage-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         appdir: artifacts/appdir
         architecture: ${{ matrix.rpm-architecture }}
-        output: artifacts/HyperPDF-${{ needs.version.outputs.version }}-${{ matrix.rpm-architecture }}.AppImage
+        output: artifacts/WispPDF-${{ needs.version.outputs.version }}-${{ matrix.rpm-architecture }}.AppImage
     - name: Build the tar.gz
-      run: tar -czf "artifacts/hyperpdf-$VERSION-$RID.tar.gz" -C artifacts "$RID"
+      run: tar -czf "artifacts/wisppdf-$VERSION-$RID.tar.gz" -C artifacts "$RID"
     - name: Upload the Linux packages
       uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: packages-${{ matrix.rid }}
         path: |
-          artifacts/HyperPDF-*.AppImage
-          artifacts/hyperpdf_*.deb
-          artifacts/hyperpdf-*.rpm
-          artifacts/hyperpdf-*.tar.gz
+          artifacts/WispPDF-*.AppImage
+          artifacts/wisppdf_*.deb
+          artifacts/wisppdf-*.rpm
+          artifacts/wisppdf-*.tar.gz
         if-no-files-found: error
   package-macos:
     name: Package ${{ matrix.rid }}
@@ -215,17 +215,17 @@ jobs:
     env:
       RID: ${{ matrix.rid }}
       VERSION: ${{ needs.version.outputs.version }}
-      APP: artifacts/macos-${{ matrix.rid }}.noindex/Hyper PDF Viewer.app
+      APP: artifacts/macos-${{ matrix.rid }}.noindex/WispPDF.app
     steps:
     - name: Checkout
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         persist-credentials: false
     - name: Setup .NET Environment
-      uses: glennawatson/actions-common/.github/actions/dotnet-environment@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/dotnet-environment@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         src-folder: src
-        solution-file: HyperPdf.slnx
+        solution-file: WispPdf.slnx
         stamp-version: 'false'
         dotnet-versions: 11.0.x
     - name: Publish Native AOT
@@ -233,24 +233,24 @@ jobs:
     - name: Stage the app bundle
       run: |
         mkdir -p "artifacts/macos-$RID.noindex"
-        mv "artifacts/$RID/Hyper PDF Viewer.app" "$APP"
+        mv "artifacts/$RID/WispPDF.app" "$APP"
     - name: Sign the app bundle (ad hoc)
       run: codesign --force --deep --sign - "$APP"
     - name: Build the DMG
-      uses: glennawatson/actions-common/.github/actions/dmg-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/dmg-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         source: artifacts/macos-${{ matrix.rid }}.noindex
-        volume-name: Hyper PDF Viewer
-        output: artifacts/hyperpdf-${{ needs.version.outputs.version }}-${{ matrix.rid }}.dmg
+        volume-name: WispPDF
+        output: artifacts/wisppdf-${{ needs.version.outputs.version }}-${{ matrix.rid }}.dmg
     - name: Build the app zip
-      run: tar -a -cf "artifacts/hyperpdf-$VERSION-$RID.app.zip" -C "artifacts/macos-$RID.noindex" "Hyper PDF Viewer.app"
+      run: tar -a -cf "artifacts/wisppdf-$VERSION-$RID.app.zip" -C "artifacts/macos-$RID.noindex" "WispPDF.app"
     - name: Upload the macOS packages
       uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: packages-${{ matrix.rid }}
         path: |
-          artifacts/hyperpdf-*.dmg
-          artifacts/hyperpdf-*.app.zip
+          artifacts/wisppdf-*.dmg
+          artifacts/wisppdf-*.app.zip
         if-no-files-found: error
   sign:
     name: Sign the viewer packages
@@ -264,7 +264,7 @@ jobs:
       with:
         persist-credentials: false
     - name: Setup .NET Environment
-      uses: glennawatson/actions-common/.github/actions/dotnet-environment@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/dotnet-environment@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         src-folder: '.'
         stamp-version: 'false'
@@ -288,10 +288,10 @@ jobs:
     - name: Gather the executables
       run: |
         mkdir -p artifacts/exe
-        mv artifacts/win-x64/hyperpdf.exe artifacts/exe/hyperpdf-win-x64.exe
-        mv artifacts/win-arm64/hyperpdf.exe artifacts/exe/hyperpdf-win-arm64.exe
+        mv artifacts/win-x64/wisppdf.exe artifacts/exe/wisppdf-win-x64.exe
+        mv artifacts/win-arm64/wisppdf.exe artifacts/exe/wisppdf-win-arm64.exe
     - name: Sign the executables and RPMs
-      uses: glennawatson/actions-common/.github/actions/simplysign@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/simplysign@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       env:
         CERTUM_USER_ID: ${{ secrets.CERTUM_USER_ID }}
         CERTUM_OTP_URI: ${{ secrets.CERTUM_OTP_URI }}
@@ -301,8 +301,8 @@ jobs:
         rpm: 'release/*.rpm'
     - name: Return the executables
       run: |
-        mv artifacts/exe/hyperpdf-win-x64.exe artifacts/win-x64/hyperpdf.exe
-        mv artifacts/exe/hyperpdf-win-arm64.exe artifacts/win-arm64/hyperpdf.exe
+        mv artifacts/exe/wisppdf-win-x64.exe artifacts/win-x64/wisppdf.exe
+        mv artifacts/exe/wisppdf-win-arm64.exe artifacts/win-arm64/wisppdf.exe
     - name: Stage the MSIX payloads
       run: |
         cp -R artifacts/win-x64 artifacts/msix-win-x64
@@ -312,25 +312,25 @@ jobs:
     - name: Add the MSIX logos
       run: |
         mkdir -p artifacts/msix-win-x64/Assets
-        cp packaging/linux/icons/hicolor/48x48/apps/net.glennwatson.HyperPDF.png artifacts/msix-win-x64/Assets/Square44x44Logo.png
-        cp packaging/linux/icons/hicolor/256x256/apps/net.glennwatson.HyperPDF.png artifacts/msix-win-x64/Assets/Square150x150Logo.png
-        cp packaging/linux/icons/hicolor/48x48/apps/net.glennwatson.HyperPDF.png artifacts/msix-win-x64/Assets/StoreLogo.png
+        cp packaging/linux/icons/hicolor/48x48/apps/net.glennwatson.WispPDF.png artifacts/msix-win-x64/Assets/Square44x44Logo.png
+        cp packaging/linux/icons/hicolor/256x256/apps/net.glennwatson.WispPDF.png artifacts/msix-win-x64/Assets/Square150x150Logo.png
+        cp packaging/linux/icons/hicolor/48x48/apps/net.glennwatson.WispPDF.png artifacts/msix-win-x64/Assets/StoreLogo.png
     - name: Add the ARM64 MSIX logos
       run: cp -R artifacts/msix-win-x64/Assets artifacts/msix-win-arm64/Assets
     - name: Build the x64 MSIX
-      uses: glennawatson/actions-common/.github/actions/msix-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/msix-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         source: artifacts/msix-win-x64
-        output: release/hyperpdf-${{ needs.version.outputs.version }}-win-x64.msix
-        identity-name: net.glennwatson.HyperPDF
+        output: release/wisppdf-${{ needs.version.outputs.version }}-win-x64.msix
+        identity-name: net.glennwatson.WispPDF
         publisher: 'CN=Glenn Andrew Watson, O=Glenn Andrew Watson, L=Mooroolbark, S=Victoria, C=AU'
         version: ${{ needs.version.outputs.version }}
         architecture: x64
-        display-name: Hyper PDF Viewer
+        display-name: WispPDF
         publisher-display-name: Glenn Watson
         description: A calm PDF viewer
-        executable: hyperpdf.exe
-        application-id: HyperPDF
+        executable: wisppdf.exe
+        application-id: WispPDF
         square44-logo: Assets/Square44x44Logo.png
         square150-logo: Assets/Square150x150Logo.png
         store-logo: Assets/StoreLogo.png
@@ -338,19 +338,19 @@ jobs:
         file-types: .pdf
         file-type-name: PDF document
     - name: Build the ARM64 MSIX
-      uses: glennawatson/actions-common/.github/actions/msix-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/msix-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         source: artifacts/msix-win-arm64
-        output: release/hyperpdf-${{ needs.version.outputs.version }}-win-arm64.msix
-        identity-name: net.glennwatson.HyperPDF
+        output: release/wisppdf-${{ needs.version.outputs.version }}-win-arm64.msix
+        identity-name: net.glennwatson.WispPDF
         publisher: 'CN=Glenn Andrew Watson, O=Glenn Andrew Watson, L=Mooroolbark, S=Victoria, C=AU'
         version: ${{ needs.version.outputs.version }}
         architecture: arm64
-        display-name: Hyper PDF Viewer
+        display-name: WispPDF
         publisher-display-name: Glenn Watson
         description: A calm PDF viewer
-        executable: hyperpdf.exe
-        application-id: HyperPDF
+        executable: wisppdf.exe
+        application-id: WispPDF
         square44-logo: Assets/Square44x44Logo.png
         square150-logo: Assets/Square150x150Logo.png
         store-logo: Assets/StoreLogo.png
@@ -364,43 +364,43 @@ jobs:
         cp packaging/windows/installed-by-msi artifacts/msi-win-x64/installed-by-msi
         cp packaging/windows/installed-by-msi artifacts/msi-win-arm64/installed-by-msi
     - name: Build the x64 MSI
-      uses: glennawatson/actions-common/.github/actions/msi-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/msi-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         source: artifacts/msi-win-x64
-        output: release/hyperpdf-${{ needs.version.outputs.version }}-win-x64.msi
-        product-name: Hyper PDF Viewer
+        output: release/wisppdf-${{ needs.version.outputs.version }}-win-x64.msi
+        product-name: WispPDF
         manufacturer: Glenn Watson
         version: ${{ needs.version.outputs.version }}
         upgrade-code: '{0C547842-7023-455E-9807-E4C0CA332DA8}'
         architecture: x64
-        install-folder: 'Glenn Watson\Hyper PDF Viewer'
-        executable: hyperpdf.exe
-        icon: packaging/windows/HyperPdf.ico
-        homepage: https://github.com/glennawatson/HyperPDF
+        install-folder: 'Glenn Watson\WispPDF'
+        executable: wisppdf.exe
+        icon: packaging/windows/WispPdf.ico
+        homepage: https://github.com/glennawatson/WispPDF
     - name: Build the ARM64 MSI
-      uses: glennawatson/actions-common/.github/actions/msi-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/msi-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         source: artifacts/msi-win-arm64
-        output: release/hyperpdf-${{ needs.version.outputs.version }}-win-arm64.msi
-        product-name: Hyper PDF Viewer
+        output: release/wisppdf-${{ needs.version.outputs.version }}-win-arm64.msi
+        product-name: WispPDF
         manufacturer: Glenn Watson
         version: ${{ needs.version.outputs.version }}
         upgrade-code: '{0C547842-7023-455E-9807-E4C0CA332DA8}'
         architecture: arm64
-        install-folder: 'Glenn Watson\Hyper PDF Viewer'
-        executable: hyperpdf.exe
-        icon: packaging/windows/HyperPdf.ico
-        homepage: https://github.com/glennawatson/HyperPDF
+        install-folder: 'Glenn Watson\WispPDF'
+        executable: wisppdf.exe
+        icon: packaging/windows/WispPdf.ico
+        homepage: https://github.com/glennawatson/WispPDF
     - name: Zip the x64 app
-      uses: glennawatson/actions-common/.github/actions/zip-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/zip-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         source: artifacts/win-x64
-        output: release/hyperpdf-${{ needs.version.outputs.version }}-win-x64.zip
+        output: release/wisppdf-${{ needs.version.outputs.version }}-win-x64.zip
     - name: Zip the ARM64 app
-      uses: glennawatson/actions-common/.github/actions/zip-build@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/zip-build@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
         source: artifacts/win-arm64
-        output: release/hyperpdf-${{ needs.version.outputs.version }}-win-arm64.zip
+        output: release/wisppdf-${{ needs.version.outputs.version }}-win-arm64.zip
     - name: Checkout the AUR generator
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
@@ -412,10 +412,10 @@ jobs:
       shell: sh
       env:
         AUR_DEBS: release
-        AUR_NAME: hyperpdf-bin
+        AUR_NAME: wisppdf-bin
         AUR_VERSION: ${{ needs.version.outputs.version }}
         AUR_DESCRIPTION: Fast, tabbed PDF viewer
-        AUR_URL: https://github.com/glennawatson/HyperPDF
+        AUR_URL: https://github.com/glennawatson/WispPDF
         AUR_LICENSE: MIT
         AUR_DEPENDS: |
           fontconfig
@@ -434,11 +434,11 @@ jobs:
           !strip
           !debug
         AUR_MAINTAINER: Glenn Watson
-        AUR_SOURCE_URL: https://github.com/glennawatson/HyperPDF/releases/download/${{ needs.version.outputs.tag }}/{file}
+        AUR_SOURCE_URL: https://github.com/glennawatson/WispPDF/releases/download/${{ needs.version.outputs.tag }}/{file}
         AUR_OUTPUT: release
       run: dotnet run --file .actions-common/.github/actions/aur-build/aur-build.cs
     - name: Sign the Windows installers
-      uses: glennawatson/actions-common/.github/actions/simplysign@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/simplysign@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       env:
         CERTUM_USER_ID: ${{ secrets.CERTUM_USER_ID }}
         CERTUM_OTP_URI: ${{ secrets.CERTUM_OTP_URI }}
@@ -475,19 +475,19 @@ jobs:
         name: release-assets
         path: packages
     - name: Verify the DEB
-      uses: glennawatson/actions-common/.github/actions/deb-verify@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/deb-verify@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
-        package: packages/hyperpdf_${{ needs.version.outputs.version }}_${{ matrix.deb-architecture }}.deb
-        name: hyperpdf
+        package: packages/wisppdf_${{ needs.version.outputs.version }}_${{ matrix.deb-architecture }}.deb
+        name: wisppdf
         expect-files: |
-          /usr/bin/hyperpdf
-          /usr/lib/hyperpdf/hyperpdf
-          /usr/share/applications/net.glennwatson.HyperPDF.desktop
-          /usr/share/metainfo/net.glennwatson.HyperPDF.metainfo.xml
+          /usr/bin/wisppdf
+          /usr/lib/wisppdf/wisppdf
+          /usr/share/applications/net.glennwatson.WispPDF.desktop
+          /usr/share/metainfo/net.glennwatson.WispPDF.metainfo.xml
     - name: Verify the AppImage
-      uses: glennawatson/actions-common/.github/actions/appimage-verify@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/appimage-verify@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
-        package: packages/HyperPDF-${{ needs.version.outputs.version }}-${{ matrix.architecture }}.AppImage
+        package: packages/WispPDF-${{ needs.version.outputs.version }}-${{ matrix.architecture }}.AppImage
   verify-rpm:
     name: Verify ${{ matrix.rid }} RPM
     needs: [version, sign]
@@ -510,15 +510,15 @@ jobs:
         name: release-assets
         path: packages
     - name: Verify the RPM
-      uses: glennawatson/actions-common/.github/actions/rpm-verify@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/rpm-verify@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
-        package: packages/hyperpdf-${{ needs.version.outputs.version }}-1.${{ matrix.architecture }}.rpm
-        name: hyperpdf
+        package: packages/wisppdf-${{ needs.version.outputs.version }}-1.${{ matrix.architecture }}.rpm
+        name: wisppdf
         expect-files: |
-          /usr/bin/hyperpdf
-          /usr/lib/hyperpdf/hyperpdf
-          /usr/share/applications/net.glennwatson.HyperPDF.desktop
-          /usr/share/metainfo/net.glennwatson.HyperPDF.metainfo.xml
+          /usr/bin/wisppdf
+          /usr/lib/wisppdf/wisppdf
+          /usr/share/applications/net.glennwatson.WispPDF.desktop
+          /usr/share/metainfo/net.glennwatson.WispPDF.metainfo.xml
   verify-windows:
     name: Verify ${{ matrix.rid }} MSI and MSIX
     needs: [version, sign]
@@ -538,18 +538,18 @@ jobs:
         name: release-assets
         path: packages
     - name: Verify the MSI
-      uses: glennawatson/actions-common/.github/actions/msi-verify@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/msi-verify@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
-        package: packages\hyperpdf-${{ needs.version.outputs.version }}-${{ matrix.rid }}.msi
+        package: packages\wisppdf-${{ needs.version.outputs.version }}-${{ matrix.rid }}.msi
         expect-files: |
-          %ProgramFiles%\Glenn Watson\Hyper PDF Viewer\hyperpdf.exe
-          %ProgramFiles%\Glenn Watson\Hyper PDF Viewer\installed-by-msi
+          %ProgramFiles%\Glenn Watson\WispPDF\wisppdf.exe
+          %ProgramFiles%\Glenn Watson\WispPDF\installed-by-msi
     - name: Verify the MSIX
-      uses: glennawatson/actions-common/.github/actions/msix-verify@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/msix-verify@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
-        package: packages/hyperpdf-${{ needs.version.outputs.version }}-${{ matrix.rid }}.msix
-        identity-name: net.glennwatson.HyperPDF
-        executable: hyperpdf.exe
+        package: packages/wisppdf-${{ needs.version.outputs.version }}-${{ matrix.rid }}.msix
+        identity-name: net.glennwatson.WispPDF
+        executable: wisppdf.exe
   verify-macos:
     name: Verify ${{ matrix.rid }} DMG
     needs: [version, sign]
@@ -565,17 +565,17 @@ jobs:
         name: release-assets
         path: packages
     - name: Verify the DMG
-      uses: glennawatson/actions-common/.github/actions/dmg-verify@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+      uses: glennawatson/actions-common/.github/actions/dmg-verify@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
       with:
-        package: packages/hyperpdf-${{ needs.version.outputs.version }}-${{ matrix.rid }}.dmg
-        app: Hyper PDF Viewer.app
+        package: packages/wisppdf-${{ needs.version.outputs.version }}-${{ matrix.rid }}.dmg
+        app: WispPDF.app
         signed: 'true'
   release:
     name: Create release (${{ needs.version.outputs.version }})
     needs: [version, verify-linux, verify-rpm, verify-windows, verify-macos]
     permissions:
       contents: write
-    uses: glennawatson/actions-common/.github/workflows/workflow-common-create-release.yml@b51ee383e537ca9cde9c636d35e96b5be66e7d9a # main
+    uses: glennawatson/actions-common/.github/workflows/workflow-common-create-release.yml@3b982d5c63727f5901ee856402d4c146a7d4b660 # main
     with:
       version: ${{ needs.version.outputs.version }}
       tag: ${{ needs.version.outputs.tag }}

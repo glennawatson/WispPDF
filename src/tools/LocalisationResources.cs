@@ -6,7 +6,7 @@ using System.Text;
 using System.Text.Json;
 using System.Xml;
 
-namespace HyperPdf.Scripts;
+namespace WispPdf.Scripts;
 
 /// <summary>Generates deterministic RESX files from the application's translation catalogs.</summary>
 internal static class LocalisationResources

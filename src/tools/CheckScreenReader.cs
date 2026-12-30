@@ -9,7 +9,7 @@
 // See the LICENSE file in the project root for full license information.
 
 using System.Diagnostics;
-using HyperPdf.Scripts;
+using WispPdf.Scripts;
 
 const string Enabled = "1";
 
@@ -99,7 +99,7 @@ var minimumIndex = appIndex + 1;
 
 var minimum = args.Length > minimumIndex ? args[minimumIndex] : "25";
 
-var work = Path.Combine(Path.GetTempPath(), $"hyperpdf-accessibility-{Guid.NewGuid():N}");
+var work = Path.Combine(Path.GetTempPath(), $"wisppdf-accessibility-{Guid.NewGuid():N}");
 
 var runtime = Path.Combine(work, "runtime");
 
@@ -222,7 +222,7 @@ try
             foreach (var line in listing.Split('\n'))
             {
                 var fields = line.Split(' ', StringSplitOptions.RemoveEmptyEntries);
-                if (fields.Length < MinimumBusFields || fields[ProcessNameColumn] != "hyperpdf")
+                if (fields.Length < MinimumBusFields || fields[ProcessNameColumn] != "wisppdf")
                 {
                     continue;
                 }

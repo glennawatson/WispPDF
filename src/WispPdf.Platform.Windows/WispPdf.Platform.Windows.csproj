@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <Description>Windows desktop integration (Explorer, Jump List recent documents, single instance, GDI printing and Windows colours) for WispPDF.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HyperCodecs.Platform.Windows" />
+    <ProjectReference Include="..\WispPdf.Core\WispPdf.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WispPdf.Platform.Windows.Tests" />
+  </ItemGroup>
+</Project>

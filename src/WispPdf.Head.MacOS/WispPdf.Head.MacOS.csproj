@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\WispPdf.Desktop\Head.props" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Macs are Apple silicon only. The build writes the app bundle around the program. -->
+    <RuntimeIdentifier>osx-arm64</RuntimeIdentifier>
+    <Description>WispPDF for macOS uses HyperPresentation's Cocoa window with Metal or CPU rendering.</Description>
+    <RootNamespace>WispPdf.Head.MacOS</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Platform.MacOS\WispPdf.Platform.MacOS.csproj" />
+    <PackageReference Include="HyperPresentation.Platform.MacOS" />  </ItemGroup>
+</Project>

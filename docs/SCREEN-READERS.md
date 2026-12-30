@@ -2,9 +2,9 @@
 
 [User guide](../README.md#user-guide)
 
-HyperPDF gives names, descriptions and keyboard access to screen readers: Narrator, NVDA and JAWS on Windows, VoiceOver on macOS, and Orca on Linux.
+WispPDF gives names, descriptions and keyboard access to screen readers: Narrator, NVDA and JAWS on Windows, VoiceOver on macOS, and Orca on Linux.
 
-The names, landmarks and page text are checked by automated tests. We have not yet checked every screen reader by hand. Please [report](https://github.com/glennawatson/HyperPDF/issues/new?template=bugs.yml) anything that reads badly.
+The names, landmarks and page text are checked by automated tests. We have not yet checked every screen reader by hand. Please [report](https://github.com/glennawatson/WispPDF/issues/new?template=bugs.yml) anything that reads badly.
 
 ## Move around
 

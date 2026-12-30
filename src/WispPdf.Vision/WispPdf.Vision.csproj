@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Picture descriptions for WispPDF: the distilvit image captioning model on this computer through ONNX Runtime, used to suggest alternate text for figures.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Core\WispPdf.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WispPdf.Core.Tests" />
+    <InternalsVisibleTo Include="WispPdf.Benchmarks" />
+  </ItemGroup>
+</Project>

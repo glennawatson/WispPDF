@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <UsesRecognitionData>true</UsesRecognitionData>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CsCheck" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\WispPdf.ViewModels\WispPdf.ViewModels.csproj" />
+    <ProjectReference Include="..\WispPdf.TestAssets\WispPdf.TestAssets.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\WispPdf.Core.Tests\Fakes\FakeDocument.cs" Link="Fakes\FakeDocument.cs" />
+    <Compile Include="..\WispPdf.Core.Tests\Fakes\FakeSurface.cs" Link="Fakes\FakeSurface.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\WispPdf.WindowThreadTests\*.cs" LinkBase="WindowThread" />
+    <Using Include="WispPdf.WindowThreadTests" />
+  </ItemGroup>
+
+  <ItemGroup Label="View model namespaces">
+    <Using Include="WispPdf.ViewModels.Dialogs" />
+    <Using Include="WispPdf.ViewModels.Finding" />
+    <Using Include="WispPdf.ViewModels.FormFilling" />
+    <Using Include="WispPdf.ViewModels.Help" />
+    <Using Include="WispPdf.ViewModels.Markup" />
+    <Using Include="WispPdf.ViewModels.Output" />
+    <Using Include="WispPdf.ViewModels.Preferences" />
+    <Using Include="WispPdf.ViewModels.Reading" />
+    <Using Include="WispPdf.ViewModels.Rendering" />
+    <Using Include="WispPdf.ViewModels.Security" />
+    <Using Include="WispPdf.ViewModels.Services" />
+    <Using Include="WispPdf.ViewModels.Sidebar" />
+    <Using Include="WispPdf.ViewModels.Signing" />
+    <Using Include="WispPdf.ViewModels.Viewing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverageAttribute" />
+    <AssemblyAttribute Include="TUnit.Core.Executors.TestExecutorAttribute">
+      <_Parameter1>typeof(WispPdf.WindowThreadTests.WindowThreadExecutor)</_Parameter1>
+      <_Parameter1_IsLiteral>true</_Parameter1_IsLiteral>
+    </AssemblyAttribute>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://github.com/glennawatson/HyperPresentation/blob/main/src/HyperPresentation.Controls/Declarative/hyperpresentation-layout.schema.json",
+  "class": "WispPdf.Desktop.Views.FocusModeView",
+  "viewModel": "WispPdf.ViewModels.Reading.FocusModeViewModel",
+  "icons": {
+    "Decrease": { "file": "../Icons/Decrease.svg", "tone": "navigation" },
+    "Done": { "file": "../Icons/Done.svg", "tone": "add" },
+    "Increase": { "file": "../Icons/Increase.svg", "tone": "navigation" },
+    "PageDown": { "file": "../Icons/PageDown.svg", "tone": "navigation" },
+    "PageUp": { "file": "../Icons/PageUp.svg", "tone": "navigation" },
+    "TextSize": { "file": "../Icons/TextSize.svg", "tone": "edit" }
+  },
+  "root": {
+    "type": "Column",
+    "grow": 1,
+    "isVisible": { "bind": "IsOn" },
+    "spacing": 0,
+    "children": [
+      {
+        "type": "ToolBar",
+        "children": [
+          { "type": "ToolButton", "name": "previous", "text": "Previous page", "toolTip": "Previous page", "showText": false, "iconName": "PageUp", "clicked": { "command": "PreviousTextPageCommand" } },
+          { "type": "Label", "name": "place", "text": { "bind": "ColumnLabel" } },
+          { "type": "ToolButton", "name": "next", "text": "Next page", "toolTip": "Next page", "showText": false, "iconName": "PageDown", "clicked": { "command": "NextTextPageCommand" } },
+          { "type": "Separator" },
+          { "type": "ToolButton", "name": "smaller", "text": "Smaller", "showText": true, "iconName": "Decrease", "toolTip": "Make the text smaller.", "clicked": { "command": "SmallerCommand" } },
+          { "type": "ToolButton", "name": "larger", "text": "Larger", "showText": true, "iconName": "Increase", "toolTip": "Make the text larger.", "clicked": { "command": "LargerCommand" } },
+          { "type": "ToolButton", "name": "settings", "text": "Text settings", "showText": true, "iconName": "TextSize", "toolTip": "Change the text size, spacing, width, colour and typeface.", "clicked": { "command": "ShowSettingsCommand" } },
+          { "type": "Separator" },
+          { "type": "ToolButton", "name": "leave", "text": "Back to the pages", "showText": true, "iconName": "Done", "toolTip": "Leave Focus Mode and show the pages again. Shortcut: Ctrl+4", "clicked": { "command": "ToggleCommand" } }
+        ]
+      },
+      { "type": "Label", "name": "empty", "text": "This page has no text.", "isVisible": { "bind": "IsColumnEmpty" } },
+      {
+        "type": "BlockList",
+        "name": "column",
+        "grow": 1,
+        "label": "Focus mode text",
+        "source": { "bind": "Column" },
+        "firstVisible": { "bind": "TopBlock" },
+        "firstVisibleChanged": { "command": "ReachBlockCommand" },
+        "sentenceHighlight": { "bind": "Sentence" },
+        "wordHighlight": { "bind": "Word" },
+        "current": { "bind": "CurrentBlock" },
+        "dimming": { "bind": "Dimming" },
+        "fontFamily": { "bind": "Family" },
+        "fontSize": { "bind": "FontSize" },
+        "lineSpacing": { "bind": "LineSpacing" },
+        "paragraphSpacing": { "bind": "ParagraphSpacing" },
+        "maxLineChars": { "bind": "LineCharacters" },
+        "paper": { "bind": "Paper" },
+        "ink": { "bind": "Ink" },
+        "chosen": { "command": "ReadBlockCommand" }
+      }
+    ]
+  }
+}

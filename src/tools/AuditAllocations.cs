@@ -9,7 +9,7 @@
 // Glenn Watson and Contributors licenses this file to you under the MIT license.
 // See the LICENSE file in the project root for full license information.
 
-using HyperPdf.Scripts;
+using WispPdf.Scripts;
 
 // Build once, measure all requested filters in one process, then explain the trace.
 const string AllowedFilterCharacters = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_.*?+-";
@@ -63,12 +63,12 @@ var root = requestedRoot is null || string.Equals(requestedRoot, toolRoot, Strin
     ? toolRoot
     : await ResolveWorktreeAsync(requestedRoot);
 
-var project = Path.Combine(root, "src", "benchmarks", "HyperPdf.Benchmarks");
+var project = Path.Combine(root, "src", "benchmarks", "WispPdf.Benchmarks");
 
 var output = Path.Combine(
     Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),
     ".cache",
-    "hyperpdf",
+    "wisppdf",
     "allocation-audits",
     Guid.NewGuid().ToString("N"));
 
@@ -80,7 +80,7 @@ var build = await ScriptProcess.RunAsync(
     ScriptProcess.Dotnet,
     [
         "build",
-        Path.Combine(project, "HyperPdf.Benchmarks.csproj"),
+        Path.Combine(project, "WispPdf.Benchmarks.csproj"),
         "-c",
         "Release",
         "-f",
@@ -109,13 +109,13 @@ var environment = new Dictionary<string, string?>
 {
     ["DOTNET_EnableEventPipe"] = "1",
     ["DOTNET_EventPipeOutputPath"] = Path.Combine(output, "alloc-{pid}.nettrace"),
-    ["DOTNET_EventPipeConfig"] = "Microsoft-Windows-DotNETRuntime:0x412A0011:5,HyperPdf.AllocationHarness:0xFFFFFFFFFFFFFFFF:5",
+    ["DOTNET_EventPipeConfig"] = "Microsoft-Windows-DotNETRuntime:0x412A0011:5,WispPdf.AllocationHarness:0xFFFFFFFFFFFFFFFF:5",
 };
 
 var harness = await ScriptProcess.RunAsync(
     ScriptProcess.Dotnet,
     [
-        Path.Combine(project, "bin", "Release", Framework, "HyperPdf.Benchmarks.dll"),
+        Path.Combine(project, "bin", "Release", Framework, "WispPdf.Benchmarks.dll"),
         "--alloc",
         "--filter",
         ..filters],
@@ -188,5 +188,5 @@ async Task<string> ResolveWorktreeAsync(string candidatePath)
         }
     }
 
-    throw new ArgumentException("--root must select a worktree of this HyperPDF repository.");
+    throw new ArgumentException("--root must select a worktree of this WispPDF repository.");
 }

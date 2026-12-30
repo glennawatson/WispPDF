@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\WispPdf.Desktop\Head.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <ApplicationIcon>..\..\packaging\windows\WispPdf.ico</ApplicationIcon>
+    <Description>WispPDF for Windows uses HyperPresentation's Win32 window with Direct3D or CPU rendering.</Description>
+    <RootNamespace>WispPdf.Head.Windows</RootNamespace>
+    <BuiltInComInteropSupport>false</BuiltInComInteropSupport>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Platform.Windows\WispPdf.Platform.Windows.csproj" />
+    <PackageReference Include="HyperPresentation.Platform.Windows" />  </ItemGroup>
+</Project>

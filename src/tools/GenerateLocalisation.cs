@@ -7,7 +7,7 @@
 // See the LICENSE file in the project root for full license information.
 
 using System.Runtime.CompilerServices;
-using HyperPdf.Scripts;
+using WispPdf.Scripts;
 
 // Usage: dotnet run --file src/tools/GenerateLocalisation.cs -- [--require-complete]
 const int UsageError = 2;
@@ -21,8 +21,8 @@ if (args is not ([] or ["--require-complete"] or ["-RequireComplete"]))
 var repository = Repository();
 
 var count = LocalisationResources.Generate(
-    Path.Combine(repository, "src", "HyperPdf.Localisation", "Translations"),
-    Path.Combine(repository, "src", "HyperPdf.Localisation"),
+    Path.Combine(repository, "src", "WispPdf.Localisation", "Translations"),
+    Path.Combine(repository, "src", "WispPdf.Localisation"),
     args.Length != 0);
 
 Console.WriteLine($"Generated {count} localisation resource keys.");

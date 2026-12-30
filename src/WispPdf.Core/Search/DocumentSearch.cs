@@ -1,0 +1,111 @@
+// Copyright (c) Glenn Watson and Contributors. All rights reserved.
+// Glenn Watson and Contributors licenses this file to you under the MIT license.
+// See the LICENSE file in the project root for full license information.
+
+using System.Runtime.CompilerServices;
+using ReactiveUI.Primitives.Advanced;
+using ReactiveUI.Primitives.Signals;
+using WispPdf.Core.Documents;
+using WispPdf.Core.Geometry;
+
+namespace WispPdf.Core.Search;
+
+/// <summary>Searches a document page by page on the thread pool, yielding each page's results as soon as they are found.</summary>
+public static class DocumentSearch
+{
+    /// <summary>The most pages prepared and searched at once, which bounds memory and thread-pool use.</summary>
+    private const int MaxPagesInFlight = 6;
+
+    /// <summary>Searches every page, starting at <paramref name="startPage"/> and wrapping around.</summary>
+    /// <param name="document">The document.</param>
+    /// <param name="query">The text to find.</param>
+    /// <param name="options">The search options.</param>
+    /// <param name="startPage">The page to start from.</param>
+    /// <returns>A cold signal giving the pages with at least one hit, in search order; unsubscribing cancels the search.</returns>
+    [MethodImpl(MethodImplOptions.AggressiveInlining)]
+    public static IObservable<SearchPageResult> Search(IDocument document, string query, SearchOptions options, int startPage) =>
+        Search(document, query, options, startPage, true);
+
+    /// <summary>Searches every page, starting at <paramref name="startPage"/> and wrapping around, optionally without working out where each hit lies on the page.</summary>
+    /// <param name="document">The document.</param>
+    /// <param name="query">The text to find.</param>
+    /// <param name="options">The search options.</param>
+    /// <param name="startPage">The page to start from.</param>
+    /// <param name="includeBounds">Whether each hit carries the rectangles it covers; a caller that reads only the matches leaves them out.</param>
+    /// <returns>A cold signal giving the pages with at least one hit, in search order; unsubscribing cancels the search.</returns>
+    public static IObservable<SearchPageResult> Search(IDocument document, string query, SearchOptions options, int startPage, bool includeBounds)
+    {
+        ArgumentNullException.ThrowIfNull(document);
+        ArgumentNullException.ThrowIfNull(query);
+        return SearchCore(document, query, options, startPage, includeBounds);
+    }
+
+    /// <summary>Searches one page.</summary>
+    /// <param name="document">The document.</param>
+    /// <param name="query">The query.</param>
+    /// <param name="options">The options.</param>
+    /// <param name="page">The page.</param>
+    /// <returns>The result, or <see langword="null"/> when nothing matched or the document closed.</returns>
+    [MethodImpl(MethodImplOptions.AggressiveInlining)]
+    public static SearchPageResult? SearchPage(IDocument document, string query, SearchOptions options, int page) => SearchPage(document, query, options, page, true);
+
+    /// <summary>Searches one page, optionally without working out where each hit lies on the page.</summary>
+    /// <param name="document">The document.</param>
+    /// <param name="query">The query.</param>
+    /// <param name="options">The options.</param>
+    /// <param name="page">The page.</param>
+    /// <param name="includeBounds">Whether each hit carries the rectangles it covers.</param>
+    /// <returns>The result, or <see langword="null"/> when nothing matched or the document closed.</returns>
+    public static SearchPageResult? SearchPage(IDocument document, string query, SearchOptions options, int page, bool includeBounds)
+    {
+        ArgumentNullException.ThrowIfNull(document);
+        if (document.IsDisposed)
+        {
+            return null;
+        }
+
+        var matches = new List<TextMatch>();
+        document.Find(page, query, options, matches);
+        if (matches.Count == 0)
+        {
+            return null;
+        }
+
+        var hits = new SearchHit[matches.Count];
+        var bounds = new List<PageRect>();
+        for (var i = 0; i < matches.Count; i++)
+        {
+            bounds.Clear();
+            var match = matches[i];
+            if (includeBounds)
+            {
+                document.GetTextBounds(page, match.Start, match.Length, bounds);
+            }
+
+            hits[i] = new(match, [.. bounds]);
+        }
+
+        return new(page, hits);
+    }
+
+    /// <summary>Starts a search of the pages from the starting page, wrapping around, with some pages searched side by side.</summary>
+    /// <param name="document">The document.</param>
+    /// <param name="query">The text to find.</param>
+    /// <param name="options">The search options.</param>
+    /// <param name="startPage">The page to start from.</param>
+    /// <param name="includeBounds">Whether each hit carries the rectangles it covers.</param>
+    /// <returns>A cold signal giving each page with a hit in search order; unsubscribing stops every page still running.</returns>
+    private static IObservable<SearchPageResult> SearchCore(IDocument document, string query, SearchOptions options, int startPage, bool includeBounds)
+    {
+        if (query.Length == 0 || document.PageCount == 0)
+        {
+            return Signal.Empty<SearchPageResult>();
+        }
+
+        var first = Math.Clamp(startPage, 0, document.PageCount - 1);
+        var window = Math.Clamp(Environment.ProcessorCount, 1, MaxPagesInFlight);
+        return Signal.Using(
+            () => new SearchWindow(document, query, options, first, includeBounds, window),
+            static pages => new MaxConcurrentEnumerableBlendSignal<SearchPageResult>(pages.Pages(), 1));
+    }
+}

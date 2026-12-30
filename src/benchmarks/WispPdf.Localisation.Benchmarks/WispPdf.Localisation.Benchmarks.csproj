@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <PublishAot>false</PublishAot>
+    <Description>Isolated throughput and allocation benchmarks for generated interface resources.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\WispPdf.Localisation\WispPdf.Localisation.csproj" />
+    <ProjectReference Include="..\WispPdf.Benchmarks.Generator\WispPdf.Benchmarks.Generator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+    <PackageReference Include="BenchmarkDotNet" />
+    <Compile Include="..\WispPdf.Benchmarks\UiTextBenchmarks.cs" Link="UiTextBenchmarks.cs" />
+    <Compile Include="..\WispPdf.Benchmarks\AllocationHarness\*.cs" Link="AllocationHarness\%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverageAttribute" />
+  </ItemGroup>
+</Project>

@@ -8,7 +8,7 @@
 // Glenn Watson and Contributors licenses this file to you under the MIT license.
 // See the LICENSE file in the project root for full license information.
 
-using HyperPdf.Scripts;
+using WispPdf.Scripts;
 
 const int Usage = 2;
 
@@ -48,12 +48,12 @@ Console.CancelKeyPress += (_, e) =>
     cancellation.Cancel();
 };
 
-// Each operating system has its own head project, with its own window and render backends. It publishes as hyperpdf.
+// Each operating system has its own head project, with its own window and render backends. It publishes as wisppdf.
 var head = rid switch
 {
-    "linux-x64" or "linux-arm64" => "HyperPdf.Head.Linux",
-    "win-x64" or "win-arm64" => "HyperPdf.Head.Windows",
-    _ => "HyperPdf.Head.MacOS",
+    "linux-x64" or "linux-arm64" => "WispPdf.Head.Linux",
+    "win-x64" or "win-arm64" => "WispPdf.Head.Windows",
+    _ => "WispPdf.Head.MacOS",
 };
 
 string[] arguments = [
@@ -109,7 +109,7 @@ foreach (var registration in Directory.EnumerateFiles(output, "*.reg"))
 }
 
 // The build writes the macOS bundle around the published program, symbols included; they were kept above.
-var bundle = Path.Combine(output, "Hyper PDF Viewer.app");
+var bundle = Path.Combine(output, "WispPDF.app");
 
 if (Directory.Exists(bundle))
 {

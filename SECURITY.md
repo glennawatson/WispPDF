@@ -2,13 +2,13 @@
 
 ## Supported versions
 
-Security fixes ship in the latest release of HyperPDF. Include the version or commit you tested.
+Security fixes ship in the latest release of WispPDF. Include the version or commit you tested.
 
 ## Reporting a vulnerability
 
-Use GitHub's private vulnerability reporting form for HyperPDF. Keep security reports and sample files in the private advisory thread.
+Use GitHub's private vulnerability reporting form for WispPDF. Keep security reports and sample files in the private advisory thread.
 
-**[Report a vulnerability](https://github.com/glennawatson/HyperPDF/security/advisories/new)**
+**[Report a vulnerability](https://github.com/glennawatson/WispPDF/security/advisories/new)**
 
 Describe the steps to reproduce the issue, the environment you tested and the impact. If a small project or sample file helps reproduce it, remove credentials and personal data before attaching it.
 

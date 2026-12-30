@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- These tests run only on Linux (Directory.Build.targets). -->
+    <TestHostPlatform>Linux</TestHostPlatform>
+    <UsesRecognitionData>true</UsesRecognitionData>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\WispPdf.ViewModels\WispPdf.ViewModels.csproj" />
+    <ProjectReference Include="..\WispPdf.TestAssets\WispPdf.TestAssets.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\WispPdf.ViewModels.Tests\RecognitionSamples.cs" Link="ViewModelSupport\%(Filename)%(Extension)" />
+    <Compile Include="..\WispPdf.ViewModels.Tests\TestServices.cs" Link="ViewModelSupport\%(Filename)%(Extension)" />
+    <Compile Include="..\WispPdf.ViewModels.Tests\TestHeads.cs" Link="ViewModelSupport\%(Filename)%(Extension)" />
+    <Compile Include="..\WispPdf.ViewModels.Tests\TestWait.cs" Link="ViewModelSupport\%(Filename)%(Extension)" />
+    <Compile Include="..\WispPdf.ViewModels.Tests\Fake*.cs" Link="ViewModelSupport\%(Filename)%(Extension)" />
+    <Compile Include="..\WispPdf.Core.Tests\Fakes\FakeDocument.cs" Link="Fakes\FakeDocument.cs" />
+    <Compile Include="..\WispPdf.Core.Tests\Fakes\FakeSurface.cs" Link="Fakes\FakeSurface.cs" />
+  </ItemGroup>
+
+  <ItemGroup Label="View model namespaces">
+    <Using Include="WispPdf.ViewModels.Dialogs" />
+    <Using Include="WispPdf.ViewModels.Finding" />
+    <Using Include="WispPdf.ViewModels.FormFilling" />
+    <Using Include="WispPdf.ViewModels.Help" />
+    <Using Include="WispPdf.ViewModels.Markup" />
+    <Using Include="WispPdf.ViewModels.Output" />
+    <Using Include="WispPdf.ViewModels.Preferences" />
+    <Using Include="WispPdf.ViewModels.Reading" />
+    <Using Include="WispPdf.ViewModels.Rendering" />
+    <Using Include="WispPdf.ViewModels.Security" />
+    <Using Include="WispPdf.ViewModels.Services" />
+    <Using Include="WispPdf.ViewModels.Sidebar" />
+    <Using Include="WispPdf.ViewModels.Signing" />
+    <Using Include="WispPdf.ViewModels.Viewing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverageAttribute" />
+  </ItemGroup>
+</Project>

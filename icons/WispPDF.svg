@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="night" gradientUnits="userSpaceOnUse" x1="92" y1="4" x2="413" y2="512">
+      <stop offset="0" stop-color="#06194c"/>
+      <stop offset=".55" stop-color="#00395c"/>
+      <stop offset="1" stop-color="#007e79"/>
+    </linearGradient>
+    <linearGradient id="mint" gradientUnits="userSpaceOnUse" x1="222" y1="207" x2="160" y2="400">
+      <stop offset="0" stop-color="#20d9c2"/>
+      <stop offset="1" stop-color="#97ffca"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#night)" d="M128 0H384C466 0 512 46 512 128V384C512 466 466 512 384 512H128C46 512 0 466 0 384V128C0 46 46 0 128 0Z"/>
+  <path fill="url(#mint)" d="M126 386L193 211Q195 207 201 207H249L262 237L202 395Q200 400 194 400H144Z"/>
+  <path fill="#fff" d="M46 207H109Q125 207 131 223L199 399Q197 400 193 400H140Q121 400 115 384Z"/>
+  <path fill="#fff" d="M269 390L337 208C362 141 435 169 468 97C468 119 465 137 455 160L353 394Q350 400 343 400H286Z"/>
+  <path fill="#2ce4cb" d="M365 202C397 186 448 177 460 147L419 243Z"/>
+  <path fill="#fff" d="M195 208Q197 207 201 207H258Q274 207 280 223L350 398Q347 400 343 400H288Q270 400 264 384Z"/>
+</svg>

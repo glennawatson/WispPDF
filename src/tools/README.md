@@ -8,7 +8,7 @@ Each entry point targets .NET 11. Files named `*Builder.cs`, `ScriptProcess.cs` 
 | Measure and explain allocations for all supplied benchmark filters in one process | `AuditAllocations.cs '*Benchmark*' '*Another*'` (`--root <checkout>` audits another worktree) |
 | Compare a baseline ref with the current code using the same benchmark definitions | `CompareBenchmarks.cs <ref> '*Benchmark*' [more filters] [--leeway percent]` |
 | Read existing allocation or CPU traces | `AllocationAudit.cs`, `CpuAudit.cs` |
-| Name the source line behind each allocation or CPU sample | Set `HYPERPDF_SYMBOLS` to the folder of the built benchmark assemblies, which embed their PDB files, before `AuditAllocations.cs` or `AllocationAudit.cs` to see `File.cs:line` after each site. For CPU, run the benchmark project with `--cpu-lines --artifacts <folder>` (it traces samples from start-up with the JIT line map instead of BenchmarkDotNet's profiler), then `CpuAudit.cs <folder>` lists the busiest lines. The sampler stops threads at GC safepoints, so a line is where the thread was stopped and can sit a little after the code that cost the time; a profile with `Thread.PollGCWorker` high in it needs reading with that in mind. |
+| Name the source line behind each allocation or CPU sample | Set `WISPPDF_SYMBOLS` to the folder of the built benchmark assemblies, which embed their PDB files, before `AuditAllocations.cs` or `AllocationAudit.cs` to see `File.cs:line` after each site. For CPU, run the benchmark project with `--cpu-lines --artifacts <folder>` (it traces samples from start-up with the JIT line map instead of BenchmarkDotNet's profiler), then `CpuAudit.cs <folder>` lists the busiest lines. The sampler stops threads at GC safepoints, so a line is where the thread was stopped and can sit a little after the code that cost the time; a profile with `Thread.PollGCWorker` high in it needs reading with that in mind. |
 | Publish Native AOT and separate debug symbols | `Publish.cs <runtime identifier> [publish arguments]` |
 | Install a published Linux build and desktop integration | `InstallLinux.cs [--prefix directory] [--from directory]` |
 | Check screen reader access on a private Linux display and D-Bus session | `CheckScreenReader.cs [--wayland] <app path> [minimum controls]` |
@@ -21,7 +21,7 @@ Each entry point targets .NET 11. Files named `*Builder.cs`, `ScriptProcess.cs` 
 
 PDF/A and PDF 2.0 conformance tools are maintained in the library repo. [HyperPDFLibrary tools](https://github.com/glennawatson/HyperPDFLibrary/tree/main/src/tools)
 
-Allocation and comparison evidence stays under `~/.cache/hyperpdf`. Benchmarks run on .NET 11.
+Allocation and comparison evidence stays under `~/.cache/wisppdf`. Benchmarks run on .NET 11.
 
 Pass a viewer executable from this checkout's build output or from the standard install location to the screen-reader checks.
 

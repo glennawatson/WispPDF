@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>macOS desktop integration (Finder, the Dock's recent documents, single instance, CUPS printing and system colours) for WispPDF.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPdf.Core\WispPdf.Core.csproj" />
+    <ProjectReference Include="..\WispPdf.Platform.Cups\WispPdf.Platform.Cups.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HyperCodecs.Platform.Mac" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WispPdf.Platform.MacOS.Tests" />
+  </ItemGroup>
+</Project>

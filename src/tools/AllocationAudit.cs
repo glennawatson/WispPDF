@@ -11,7 +11,7 @@
 // See the LICENSE file in the project root for full license information.
 
 // Reads the allocation traces the benchmarks write (alloc-{pid}.nettrace, traced from start-up so every allocation is
-// sampled with its stack) and reports what HyperPDF allocates per operation of each measured benchmark. Fails on
+// sampled with its stack) and reports what WispPDF allocates per operation of each measured benchmark. Fails on
 // any allocation src/benchmarks/allocations-explained.json does not explain, and, given a baseline, on any growth at all:
 // allocations are deterministic, so memory gets no leeway. dotnet run --file src/tools/AuditAllocations.cs -- and
 // dotnet run --file src/tools/CompareBenchmarks.cs -- run it.
@@ -24,12 +24,12 @@ using Microsoft.Diagnostics.Tracing;
 using Microsoft.Diagnostics.Tracing.Etlx;
 using Microsoft.Diagnostics.Tracing.Parsers.Clr;
 
-return HyperPdf.Scripts.AllocationAudit.Run(args);
+return WispPdf.Scripts.AllocationAudit.Run(args);
 
-namespace HyperPdf.Scripts
+namespace WispPdf.Scripts
 {
     /// <summary>
-    /// Attributes the allocations in EventPipe traces to HyperPDF methods, per operation of the measured
+    /// Attributes the allocations in EventPipe traces to WispPDF methods, per operation of the measured
     /// workload. Only allocations made while BenchmarkDotNet runs its actual workload iterations count; set-up, warm-up
     /// and the harness are left out, and the operations those iterations ran turn the totals into bytes per operation.
     /// </summary>
@@ -45,7 +45,7 @@ namespace HyperPdf.Scripts
         private const int Usage = 2;
 
         /// <summary>The namespace prefix of the app code under audit.</summary>
-        private const string LibraryPrefix = "HyperPdf.";
+        private const string LibraryPrefix = "WispPdf.";
 
         /// <summary>The namespace prefix of the managed PDF engine under audit.</summary>
         private const string EnginePrefix = "HyperPdfLibrary.";
@@ -54,7 +54,7 @@ namespace HyperPdf.Scripts
         private const string UiPrefix = "HyperPresentation.";
 
         /// <summary>The benchmark entry point, which configures the measurement process rather than the workload.</summary>
-        private const string BenchmarkEntryPointPrefix = "HyperPdf.Benchmarks.Program.";
+        private const string BenchmarkEntryPointPrefix = "WispPdf.Benchmarks.Program.";
 
         /// <summary>How far from a whole count of objects per operation a site may measure and still be that count.</summary>
         private const double WholeSlack = 0.1;
@@ -379,7 +379,7 @@ namespace HyperPdf.Scripts
         }
 
         /// <summary>
-        /// Gets the innermost HyperPDF method on a stack. A benchmark method counts too: library code inlined into it
+        /// Gets the innermost WispPDF method on a stack. A benchmark method counts too: library code inlined into it
         /// allocates under its name, so leaving it out would hide that code's allocations.
         /// </summary>
         /// <param name="stack">The call stack, innermost first.</param>
@@ -412,8 +412,8 @@ namespace HyperPdf.Scripts
         {
             var wrapper = method switch
             {
-                "HyperPdf.Benchmarks.HyperPdfJpegBenchmarks.Skia()" => type == "SkiaSharp.SKCodec",
-                "HyperPdf.Benchmarks.HyperPdfJpegEncodeBenchmarks.Skia()" => type is "SkiaSharp.SKDynamicMemoryWStream" or "SkiaSharp.SKData",
+                "WispPdf.Benchmarks.WispPdfJpegBenchmarks.Skia()" => type == "SkiaSharp.SKCodec",
+                "WispPdf.Benchmarks.WispPdfJpegEncodeBenchmarks.Skia()" => type is "SkiaSharp.SKDynamicMemoryWStream" or "SkiaSharp.SKData",
                 _ => false,
             };
             if (!wrapper)
@@ -422,7 +422,7 @@ namespace HyperPdf.Scripts
             }
 
             // These two benchmark methods call only Skia APIs. Their measured wrapper costs are external workload
-            // costs, not HyperPDF allocations. Keep every other type and benchmark, including inlined product code.
+            // costs, not WispPDF allocations. Keep every other type and benchmark, including inlined product code.
             // A product frame anywhere on this stack also keeps these wrappers in the audit.
             for (var frame = stack; frame is not null; frame = frame.Caller)
             {
@@ -430,7 +430,7 @@ namespace HyperPdf.Scripts
                 if (name.StartsWith(EnginePrefix, StringComparison.Ordinal)
                     || name.StartsWith(UiPrefix, StringComparison.Ordinal)
                     || (name.StartsWith(LibraryPrefix, StringComparison.Ordinal)
-                        && !name.StartsWith("HyperPdf.Benchmarks.", StringComparison.Ordinal)))
+                        && !name.StartsWith("WispPdf.Benchmarks.", StringComparison.Ordinal)))
                 {
                     return false;
                 }
@@ -454,8 +454,8 @@ namespace HyperPdf.Scripts
             /// <summary>BenchmarkDotNet's engine event source.</summary>
             private const string EngineSource = "BenchmarkDotNet.EngineEventSource";
 
-            /// <summary>The allocation harness's event source (src/benchmarks/HyperPdf.Benchmarks/AllocationHarness).</summary>
-            private const string HarnessSource = "HyperPdf.AllocationHarness";
+            /// <summary>The allocation harness's event source (src/benchmarks/WispPdf.Benchmarks/AllocationHarness).</summary>
+            private const string HarnessSource = "WispPdf.AllocationHarness";
 
             /// <summary>BenchmarkDotNet's event starting a measured iteration.</summary>
             private const string ActualStart = "WorkloadActual/Start";
@@ -591,7 +591,7 @@ namespace HyperPdf.Scripts
                     return;
                 }
 
-                // With the build's PDB files named by HYPERPDF_SYMBOLS, each site also names its source line.
+                // With the build's PDB files named by WISPPDF_SYMBOLS, each site also names its source line.
                 if (_lines?.Find(address) is { } line)
                 {
                     frame = $"{frame} @ {line}";
@@ -625,9 +625,9 @@ namespace HyperPdf.Scripts
         [DebuggerDisplay("{Type}: {BytesPerOperation} B/op")]
         internal sealed record TypeAllocations(string Type, double ObjectsPerOperation, double BytesPerOperation, double ResolutionPerOperation, bool IsWhole);
 
-        /// <summary>Allocations of one type made by one HyperPDF method.</summary>
+        /// <summary>Allocations of one type made by one WispPDF method.</summary>
         /// <param name="Type">The allocated type.</param>
-        /// <param name="Frame">The innermost HyperPDF method on the stack.</param>
+        /// <param name="Frame">The innermost WispPDF method on the stack.</param>
         /// <param name="ObjectsPerOperation">The objects allocated per operation.</param>
         /// <param name="BytesPerOperation">The bytes allocated per operation.</param>
         /// <param name="IsWhole">Whether the site allocates a whole number of objects every operation.</param>
@@ -637,7 +637,7 @@ namespace HyperPdf.Scripts
 
         /// <summary>An allocation that is expected, with the reason it is acceptable.</summary>
         /// <param name="Type">The allocated type name, or a prefix of it.</param>
-        /// <param name="Frame">The HyperPDF method that allocates, or a prefix of it.</param>
+        /// <param name="Frame">The WispPDF method that allocates, or a prefix of it.</param>
         /// <param name="Reason">Why the allocation is acceptable.</param>
         [DebuggerDisplay("{Type} in {Frame}")]
         internal sealed record ExplainedAllocation(string Type, string Frame, string Reason);
